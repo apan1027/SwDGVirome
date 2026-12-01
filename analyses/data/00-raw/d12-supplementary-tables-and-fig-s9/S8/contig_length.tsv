@@ -1,0 +1,5 @@
+cutoff_bp	raw_annotation_rows	unique_protein_dbid_records	unique_protein_gene_records	unique_proteins	carrier_votu_n	min_length	median_length	q25_length	q75_length	iqr_length	top20_n	top20_ordered	retained_vs_primary	entered_vs_primary	exited_vs_primary
+3000	275	252	241	240	189	3050	6930	4380	12866	8486	20	cysH;mec;DNMT1;dut;rfbB;DNMT3A;lpxH;RNR;ahbD;folA;ACP5;acpP;rfbA;bchE;wbbL;phoH;ubiG;thyA;thiF;cobS	18	bchE;cobS	asnB;iscS
+5000	196	177	168	167	124	5016	10343.5	7079.75	19208.5	12128.75	20	cysH;mec;DNMT1;dut;rfbB;DNMT3A;lpxH;folA;ACP5;acpP;ahbD;RNR;rfbA;wbbL;ubiG;thiF;phoH;thyA;asnB;iscS	20		
+10000	108	102	98	97	65	10000	19084	12243	36594	24351	20	cysH;mec;dut;DNMT1;DNMT3A;lpxH;folA;ACP5;ahbD;RNR;thiF;phoH;thyA;asnB;lpxD;ubiG;dcd;lpxA;gmd;cobS	15	lpxD;dcd;lpxA;gmd;cobS	rfbB;acpP;rfbA;wbbL;iscS
+20000	57	53	50	49	29	21810	40219	32934	55150	22216	20	cysH;mec;dut;DNMT1;DNMT3A;folA;ACP5;RNR;thyA;asnB;lpxD;phoH;CMAS;glf;neuB;NAMPT;NANS;ubiG;dcd;purA	12	lpxD;CMAS;glf;neuB;NAMPT;NANS;dcd;purA	rfbB;lpxH;acpP;ahbD;rfbA;wbbL;thiF;iscS

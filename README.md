@@ -28,7 +28,7 @@ The repository tracks selected required inputs; most generated outputs and local
 
 - `analyses/data/00-raw/d00-resource/p0057v2.sqlite` and `imgvr_source.tsv`: input database and IMG/VR metadata for step 01.
 - `analyses/data/00-raw/d04-amg-curation/`: archived candidate-AMG evidence and explicit assessment records used by steps 04/06; see its README for verification limits.
-- `analyses/data/00-raw/d11-figs8-public-reference/`: the two archived CSV inputs for Figure S8 and Table S2.
+- `analyses/data/00-raw/d11-figs8-public-reference/`: the two archived CSV inputs for Figure S9 and Table S2.
 - `analyses/data/16-amg-targeted-validation/`: three archived inputs used by step 10. This historical directory is still required; there is no additional step 16 to run.
 
 Run step 01 before the analyses that use its TSE objects. Step 09 additionally requires the output of step 04. Step 04 queries KEGG online, so successful annotation requires network access to KEGG. Check the query logs as well as render completion: failed queries can produce missing annotations or fallback classifications.
@@ -38,7 +38,7 @@ quarto render analyses/01-tse-construction.qmd
 quarto render "analyses/02-fig2-viral diversity.qmd"
 ```
 
-See [analyses/README.md](analyses/README.md) for the complete 01–11 notebook list and supplementary-table mapping. For GitHub-readable reports, render the relevant notebook with `--to gfm` and include its referenced preview images.
+See [analyses/README.md](analyses/README.md) for the complete 01–12 notebook list and supplementary-table mapping. For GitHub-readable reports, render the relevant notebook with `--to gfm` and include its referenced preview images.
 
 ## Sample groups
 

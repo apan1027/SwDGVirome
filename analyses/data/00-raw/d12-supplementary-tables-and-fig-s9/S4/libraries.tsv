@@ -1,0 +1,5 @@
+run_accession	experiment_accession	sample_accession	sample_alias	library_layout	instrument_model	read_count	base_count	fastq_ftp	sample	bases_per_spot	mean_bp_per_mate
+SRR13687506	SRX10076843	SAMN17841110	Baltic Sea	PAIRED	Illumina NovaSeq 6000	5886570	1765971000	ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/006/SRR13687506/SRR13687506_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/006/SRR13687506/SRR13687506_2.fastq.gz	BS	300	150
+SRR13687507	SRX10076842	SAMN17841176	SA	PAIRED	Illumina NovaSeq 6000	5812288	1743686400	ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/007/SRR13687507/SRR13687507_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/007/SRR13687507/SRR13687507_2.fastq.gz	SA	300	150
+SRR13687508	SRX10076841	SAMN17841189	IA	PAIRED	Illumina NovaSeq 6000	5803523	1741056900	ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/008/SRR13687508/SRR13687508_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/008/SRR13687508/SRR13687508_2.fastq.gz	IA	300	150
+SRR13687509	SRX10076840	SAMN17841190	DA	PAIRED	Illumina NovaSeq 6000	3715437	1114631100	ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/009/SRR13687509/SRR13687509_1.fastq.gz;ftp.sra.ebi.ac.uk/vol1/fastq/SRR136/009/SRR13687509/SRR13687509_2.fastq.gz	DA	300	150

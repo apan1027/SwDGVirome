@@ -1,0 +1,89 @@
+{
+  "readme": [
+    [
+      "table",
+      "Table S4"
+    ],
+    [
+      "online_resource",
+      5
+    ],
+    [
+      "subject",
+      "Library, sequencing and assembly statistics"
+    ],
+    [],
+    [
+      "sheet",
+      "rows",
+      "source"
+    ],
+    [
+      "libraries",
+      4,
+      "analyses/data/31-revision-stats/S8-sequencing-runs.tsv"
+    ],
+    [
+      "assembly",
+      4,
+      "analyses/data/30-lysogeny-markers/assembly-stats.tsv"
+    ],
+    [
+      "mapping",
+      4,
+      "analyses/manuscript/review-report/revision-r1/evidence/mapping-per-library.tsv"
+    ]
+  ],
+  "columns": {
+    "libraries": [
+      "run_accession",
+      "experiment_accession",
+      "sample_accession",
+      "sample_alias",
+      "library_layout",
+      "instrument_model",
+      "read_count",
+      "base_count",
+      "fastq_ftp",
+      "sample",
+      "bases_per_spot",
+      "mean_bp_per_mate"
+    ],
+    "assembly": [
+      "sample_id",
+      "prefix",
+      "clean_read_pairs",
+      "clean_reads",
+      "contigs",
+      "total_bp",
+      "n50_bp",
+      "longest_bp",
+      "contigs_ge_1000bp",
+      "contigs_ge_2000bp",
+      "contigs_ge_3000bp",
+      "contigs_ge_5000bp",
+      "gc_pct",
+      "min_contig_bp",
+      "spades_version",
+      "assembly_mode",
+      "kmers",
+      "assembly_input",
+      "threads",
+      "memory_gb",
+      "original_command"
+    ],
+    "mapping": [
+      "sample",
+      "raw_read_pairs",
+      "clean_read_pairs",
+      "reads_into_assembly_paired",
+      "reads_into_assembly_single",
+      "bowtie2_overall_alignment_rate_pct",
+      "reads_passing_identity_filter",
+      "filtered_reads_pct_of_clean_reads",
+      "contigs",
+      "n50_bp",
+      "longest_contig_bp"
+    ]
+  }
+}

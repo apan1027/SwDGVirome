@@ -1,0 +1,114 @@
+{
+  "readme": [
+    [
+      "table",
+      "Table S6"
+    ],
+    [
+      "online_resource",
+      7
+    ],
+    [
+      "subject",
+      "Reference-associated vOTUs and recomputed quantities"
+    ],
+    [],
+    [
+      "sheet",
+      "rows",
+      "source"
+    ],
+    [
+      "inventory",
+      26,
+      "analyses/manuscript/review-report/revision-r1/evidence/cunli-26-reference-associated-votu.tsv"
+    ],
+    [
+      "hallmark",
+      3,
+      "analyses/manuscript/review-report/revision-r1/evidence/hallmark-exclusion-ppm.tsv"
+    ],
+    [
+      "host",
+      40,
+      "analyses/manuscript/review-report/revision-r1/evidence/host-phylum-reference-share.tsv"
+    ],
+    [
+      "iphop",
+      8,
+      "analyses/manuscript/review-report/revision-r1/evidence/iphop-exclusion-counts.tsv"
+    ],
+    [
+      "amg",
+      124,
+      "analyses/manuscript/review-report/revision-r1/evidence/amg-carrier-reference-split.tsv"
+    ],
+    [
+      "hallmark_by_library",
+      24,
+      "Step 30: K2-normalized-ratio.tsv and K3-viral-vs-nonviral-layer.tsv"
+    ]
+  ],
+  "columns": {
+    "inventory": [
+      "vOTU",
+      "DA TPM %",
+      "ANI %",
+      "qAF %",
+      "CheckV",
+      "Completeness %",
+      "Length bp",
+      "Best database",
+      "Best reference"
+    ],
+    "hallmark": [
+      "sample_id",
+      "marker",
+      "layer",
+      "selection",
+      "orfs",
+      "reads",
+      "mapped_reads",
+      "ppm_mapped"
+    ],
+    "host": [
+      "sample",
+      "phylum",
+      "tpm_total",
+      "tpm_from_reference_associated",
+      "pct_from_reference_associated"
+    ],
+    "iphop": [
+      "catalogue",
+      "sample",
+      "as_submitted",
+      "excl_26",
+      "excl_45"
+    ],
+    "amg": [
+      "vOTU_id",
+      "reference_associated",
+      "in_primary_26",
+      "contig_length",
+      "assembly_sample",
+      "lifestyle",
+      "gene_labels",
+      "n_gene_labels",
+      "tpm_BS",
+      "tpm_SA",
+      "tpm_IA",
+      "tpm_DA",
+      "tpm_sum"
+    ],
+    "hallmark_by_library": [
+      "sample_id",
+      "layer",
+      "marker",
+      "reads",
+      "mapped_reads",
+      "ppm_mapped",
+      "fold_vs_BS",
+      "marker_to_ribosomal"
+    ]
+  }
+}

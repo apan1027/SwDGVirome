@@ -640,7 +640,8 @@ special_map <- tribble(
   "K17398", "DNMT3A",
   "K00287", "folA",
   "K01494", "dcd",
-  "K02935", "rplL"
+  "K02935", "rplL",
+  "U69", "U69"
 )
 
 # Extract gene labels
@@ -668,6 +669,17 @@ gene_summary <- df_labeled %>%
 # Convert to wide format
 gene_matrix <- gene_summary %>%
   pivot_wider(names_from = sample_group, values_from = Total_TPM, values_fill = 0)
+
+# Step 12 ranks all labels using the original assay precision. Excel intermediates
+# used for the heatmap retain fewer digits than the TSE.
+carriers <- dplyr::distinct(df_labeled, vOTU_id, protein_id, gene_symbol)
+full_tpm <- rowsum(assay(tse, "tpm")[carriers$vOTU_id, , drop = FALSE],
+                   carriers$gene_symbol)
+colnames(full_tpm) <- as.character(colData(tse)$sample_group)
+heatmap_tpm <- as.matrix(gene_matrix[, colnames(full_tpm)])
+stopifnot(max(abs(heatmap_tpm - full_tpm[gene_matrix$gene_symbol, ])) < 1e-7)
+utils::write.csv(data.frame(gene_symbol = rownames(full_tpm), full_tpm),
+                 path_target("all_gene_TPM.csv"), row.names = FALSE)
 
 # Select Top 20
 samples <- c("BS", "SA", "IA", "DA")

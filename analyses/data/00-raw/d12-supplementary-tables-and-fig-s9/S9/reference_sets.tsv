@@ -1,0 +1,11 @@
+metric	GWVC	CZE	Holmfeldt_2021
+primary_species_votu_n	5	0	
+primary_related_votu_n	136	0	
+discovery_species_votu_n	11	0	
+discovery_related_votu_n	435	0	
+primary_species_reference_n	5	0	
+ani_min_pct	95.2649		
+ani_max_pct	99.9979		
+query_af_min_pct	86.7519		
+query_af_max_pct	100.0		
+evidence	step33_vclust	step33_vclust	Nine primary-catalogue vOTUs matched six previously deposited Äspö reference contigs (Table S2).

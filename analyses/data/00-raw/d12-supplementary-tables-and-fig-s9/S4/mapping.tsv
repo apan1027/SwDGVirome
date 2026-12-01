@@ -1,0 +1,5 @@
+sample	raw_read_pairs	clean_read_pairs	reads_into_assembly_paired	reads_into_assembly_single	bowtie2_overall_alignment_rate_pct	reads_passing_identity_filter	filtered_reads_pct_of_clean_reads	contigs	n50_bp	longest_contig_bp
+BS	5886570	5693290	11339486	172163	14.42	1630693	14.32	865643	295	98907
+SA	5812288	5654835	11115818	132177	0.75	84692	0.75	905138	264	530504
+IA	5803523	5655629	11005064	122267	0.94	105741	0.93	802989	296	224789
+DA	3715437	3647094	5010258	45989	4.73	343397	4.71	372322	305	172496

@@ -1,0 +1,2489 @@
+query_id	primary	GWVC_target_id	GWVC_ani_pct	GWVC_query_af_pct	GWVC_tier	CZE_target_id	CZE_ani_pct	CZE_query_af_pct	CZE_tier
+vOTU0019	True	k141_57518_length_15990_cov_204.2792_L13	82.1391	12.0573	below_af	H14R201um_2022-genomad-spades_NODE_1122_length_24206_cov_7.827585	71.1457	11.583599999999999	below_af
+vOTU0114	True	k141_1095656_length_65606_cov_30.8664_Ji24|provirus_18681_59753	76.7123	21.4363	below_af				no_alignment
+vOTU0163	True				no_alignment				no_alignment
+vOTU0342	True	k141_1436557_length_47393_cov_13.2003_JL24|provirus_4986_44979	75.1572	17.8571	below_af				no_alignment
+vOTU2147	False	k141_1130720_length_37402_cov_12.0003_Yu27	90.6118	50.659699999999994	related				no_alignment
+vOTU1620	False				no_alignment				no_alignment
+vOTU1435	False				no_alignment				no_alignment
+vOTU0021	True	k141_1711583_length_10212_cov_5.0000_shx24	73.0253	3.9982200000000003	below_af				no_alignment
+vOTU0064	True	k141_1521715_length_5716_cov_10.6405_shx24	80.7081	26.7104	below_af				no_alignment
+vOTU0002	True				no_alignment				no_alignment
+vOTU1698	False				no_alignment				no_alignment
+vOTU1500	False				no_alignment				no_alignment
+vOTU0056	True	k141_481078_length_138426_cov_20.9914_nx12	75.783	7.2262900000000005	below_af				no_alignment
+vOTU0052	True				no_alignment				no_alignment
+vOTU0280	True	k141_89456_length_8186_cov_9.0000_S31	79.5068	59.206	related				no_alignment
+vOTU0250	True	k141_787242_length_167592_cov_15.8961_S25	77.8789	23.9731	below_af				no_alignment
+vOTU0355	True	k141_1073114_length_5358_cov_13.5977_GX7	77.6173	19.0117	below_af				no_alignment
+vOTU0310	True				no_alignment				no_alignment
+vOTU0455	True				no_alignment				no_alignment
+vOTU0885	True	k141_398400_length_22715_cov_45.4124_S24	86.0927	3.2554600000000002	below_af				no_alignment
+vOTU0730	True				no_alignment				no_alignment
+vOTU2194	False				no_alignment				no_alignment
+vOTU1840	False				no_alignment				no_alignment
+vOTU1583	False				no_alignment				no_alignment
+vOTU2343	False	k141_390644_length_13668_cov_61.1223_GX7	79.0731	67.6689	related				no_alignment
+vOTU1816	False				no_alignment				no_alignment
+vOTU1619	False				no_alignment				no_alignment
+vOTU1680	False				no_alignment				no_alignment
+vOTU1502	False				no_alignment				no_alignment
+vOTU2175	False	k141_1355701_length_11327_cov_97.0539_B40	87.04889999999999	62.592800000000004	related				no_alignment
+vOTU2020	False				no_alignment				no_alignment
+vOTU0023	True	k141_469135_length_53952_cov_21.2287_JIN38|provirus_15521_53950	75.2512	22.6794	below_af	Hain_H52_01um_R1_2019-vs2_megahit_k141_331185||full	73.28240000000001	5.5528	below_af
+vOTU0053	True				no_alignment				no_alignment
+vOTU0077	True				no_alignment				no_alignment
+vOTU0088	True				no_alignment				no_alignment
+vOTU0095	True	k141_143173_length_62494_cov_120.0000_JL24	89.0578	34.577200000000005	below_af				no_alignment
+vOTU0113	True	k141_478739_length_10241_cov_8.0000_xin23	89.6921	62.1761	related				no_alignment
+vOTU0115	True				no_alignment				no_alignment
+vOTU0121	True	k141_599268_length_61638_cov_11.9908_L3	90.2389	54.552	related	H32R302um_2022_longread-dvf_000000004340	77.8094	3.7857000000000003	below_af
+vOTU0124	True	k141_286429_length_61397_cov_206.0028_SD4|provirus_1_41408	74.1726	10.2243	below_af				no_alignment
+vOTU0155	True	k141_377409_length_125470_cov_32.9215_xin13|provirus_278_111127	76.0673	16.649900000000002	below_af				no_alignment
+vOTU0167	True	k141_2823475_length_39928_cov_13.0000_Ji49	71.6514	16.173299999999998	below_af				no_alignment
+vOTU0173	True	k141_599268_length_61638_cov_11.9908_L3	94.7046	84.7607	related				no_alignment
+vOTU0184	True				no_alignment				no_alignment
+vOTU0202	True				no_alignment	H32R301um_2022-genomad-spades_NODE_5799_length_5832_cov_9.755236	76.5625	6.61573	below_af
+vOTU0255	True				no_alignment				no_alignment
+vOTU0362	True				no_alignment				no_alignment
+vOTU0462	True				no_alignment				no_alignment
+vOTU0478	True				no_alignment				no_alignment
+vOTU0519	True	k141_585650_length_45103_cov_26.9780_S62	82.61500000000001	38.6396	below_af				no_alignment
+vOTU0576	True	k141_276809_length_30763_cov_19.0000_H46	78.6536	43.3999	below_af				no_alignment
+vOTU0597	True				no_alignment				no_alignment
+vOTU0617	True				no_alignment				no_alignment
+vOTU0680	True	k141_2828230_length_114961_cov_26.6306_T28|provirus_30693_103515	81.19760000000001	73.5078	related				no_alignment
+vOTU0758	True				no_alignment				no_alignment
+vOTU0772	True				no_alignment				no_alignment
+vOTU0825	True				no_alignment				no_alignment
+vOTU0847	True				no_alignment				no_alignment
+vOTU0849	True				no_alignment				no_alignment
+vOTU0872	True				no_alignment				no_alignment
+vOTU0005	True				no_alignment				no_alignment
+vOTU0997	False				no_alignment				no_alignment
+vOTU1017	False	k141_2618639_length_7032_cov_46.3567_JL32	89.4761	90.0349	related				no_alignment
+vOTU1087	False				no_alignment				no_alignment
+vOTU1210	False				no_alignment				no_alignment
+vOTU1220	False				no_alignment				no_alignment
+vOTU1222	False				no_alignment				no_alignment
+vOTU1254	False				no_alignment				no_alignment
+vOTU1263	False	k141_2619746_length_21666_cov_62.0347_JL32	74.8933	65.0324	related				no_alignment
+vOTU1321	False				no_alignment				no_alignment
+vOTU1328	False	k141_132163_length_13207_cov_35.8262_JL35	76.776	32.7958	below_af				no_alignment
+vOTU1339	False				no_alignment				no_alignment
+vOTU1340	False				no_alignment				no_alignment
+vOTU1362	False				no_alignment				no_alignment
+vOTU1388	False				no_alignment				no_alignment
+vOTU1391	False	k141_161752_length_21772_cov_9.0000_GD10	76.5268	71.48780000000001	related				no_alignment
+vOTU1408	False				no_alignment				no_alignment
+vOTU1421	False				no_alignment				no_alignment
+vOTU1487	False				no_alignment				no_alignment
+vOTU1509	False				no_alignment				no_alignment
+vOTU1534	False	k141_1285591_length_14206_cov_32.0000_L7	85.9	89.13210000000001	related				no_alignment
+vOTU1608	False				no_alignment				no_alignment
+vOTU1672	False				no_alignment				no_alignment
+vOTU1697	False	k141_529676_length_41003_cov_116.2778_shx22	77.4894	57.193000000000005	related				no_alignment
+vOTU1721	False				no_alignment				no_alignment
+vOTU1750	False				no_alignment				no_alignment
+vOTU1760	False	k141_401104_length_6065_cov_75.8957_GU10	86.4294	91.2744	related				no_alignment
+vOTU1780	False	k141_219567_length_7041_cov_186.8435_Ji46	82.9541	67.7	related	Hain_H14_01um_R2_2019-genomad-spades_373_length_31938_cov_6|provirus_11354_31936_1	71.15169999999999	24.273500000000002	below_af
+vOTU1903	False				no_alignment				no_alignment
+vOTU1920	False	k141_599268_length_61638_cov_11.9908_L3	87.2157	73.5082	related				no_alignment
+vOTU1934	False				no_alignment				no_alignment
+vOTU1939	False				no_alignment				no_alignment
+vOTU1961	False	k141_982021_length_7999_cov_45.0257_JL35	75.6906	57.7979	related				no_alignment
+vOTU1982	False	k141_2102739_length_37447_cov_10.0000_JL21	85.698	51.5419	related				no_alignment
+vOTU2006	False				no_alignment				no_alignment
+vOTU2031	False				no_alignment				no_alignment
+vOTU2041	False				no_alignment				no_alignment
+vOTU2057	False				no_alignment				no_alignment
+vOTU2070	False	k141_320212_length_6884_cov_137.7325_xin26	84.717	67.9353	related				no_alignment
+vOTU2103	False				no_alignment				no_alignment
+vOTU2167	False				no_alignment				no_alignment
+vOTU2171	False				no_alignment				no_alignment
+vOTU2189	False	k141_500507_length_5033_cov_11.0000_JL32	84.5331	76.5382	related				no_alignment
+vOTU2249	False				no_alignment				no_alignment
+vOTU2261	False				no_alignment				no_alignment
+vOTU2290	False				no_alignment				no_alignment
+vOTU2303	False				no_alignment				no_alignment
+vOTU2326	False				no_alignment				no_alignment
+vOTU2413	False				no_alignment				no_alignment
+vOTU2434	False				no_alignment				no_alignment
+vOTU0012	True				no_alignment				no_alignment
+vOTU0038	True				no_alignment				no_alignment
+vOTU0086	True				no_alignment				no_alignment
+vOTU0120	True				no_alignment				no_alignment
+vOTU0133	True				no_alignment				no_alignment
+vOTU0135	True				no_alignment				no_alignment
+vOTU0154	True	k141_262713_length_29399_cov_67.7134_H30	77.1173	17.6222	below_af	H32R101um_2022-genomad-spades_NODE_7127_length_6870_cov_47.705503	77.0476	33.9815	below_af
+vOTU0166	True				no_alignment				no_alignment
+vOTU0180	True				no_alignment				no_alignment
+vOTU0189	True				no_alignment				no_alignment
+vOTU0200	True				no_alignment				no_alignment
+vOTU0205	True				no_alignment				no_alignment
+vOTU0215	True	k141_157995_length_46244_cov_9.0000_SD70	74.5508	23.508599999999998	below_af				no_alignment
+vOTU0273	True				no_alignment				no_alignment
+vOTU0316	True				no_alignment				no_alignment
+vOTU0405	True	k141_832322_length_11703_cov_12.0000_Ji20	84.7152	93.949	related				no_alignment
+vOTU0423	True				no_alignment				no_alignment
+vOTU0443	True				no_alignment				no_alignment
+vOTU0459	True				no_alignment				no_alignment
+vOTU0500	True				no_alignment				no_alignment
+vOTU0558	True				no_alignment				no_alignment
+vOTU0609	True				no_alignment				no_alignment
+vOTU0632	True				no_alignment				no_alignment
+vOTU0004	True				no_alignment				no_alignment
+vOTU0697	True				no_alignment				no_alignment
+vOTU0700	True	k141_300561_length_110440_cov_34.6782_nx14|provirus_64505_110439	91.0756	36.146	below_af				no_alignment
+vOTU0708	True				no_alignment				no_alignment
+vOTU0725	True				no_alignment				no_alignment
+vOTU0774	True				no_alignment				no_alignment
+vOTU0961	True				no_alignment				no_alignment
+vOTU0980	False				no_alignment				no_alignment
+vOTU0982	False				no_alignment				no_alignment
+vOTU0989	False				no_alignment				no_alignment
+vOTU1010	False				no_alignment				no_alignment
+vOTU1013	False	k141_59202_length_23987_cov_15.0000_Ji20	90.6223	70.8718	related				no_alignment
+vOTU1022	False				no_alignment				no_alignment
+vOTU1064	False				no_alignment				no_alignment
+vOTU1068	False				no_alignment				no_alignment
+vOTU1090	False				no_alignment				no_alignment
+vOTU1092	False				no_alignment				no_alignment
+vOTU1095	False				no_alignment				no_alignment
+vOTU1121	False				no_alignment				no_alignment
+vOTU1147	False				no_alignment				no_alignment
+vOTU1199	False				no_alignment				no_alignment
+vOTU1201	False	k141_4447_length_72452_cov_13.9881_JL24|provirus_14446_56596	78.5796	19.5872	below_af				no_alignment
+vOTU1240	False				no_alignment				no_alignment
+vOTU1264	False	k141_785522_length_5770_cov_9.0000_JIN19	89.40090000000001	35.4152	below_af				no_alignment
+vOTU1271	False				no_alignment				no_alignment
+vOTU1316	False	k141_299613_length_8701_cov_21.3432_Yu8	93.3333	3.56637	below_af				no_alignment
+vOTU1394	False				no_alignment				no_alignment
+vOTU1397	False				no_alignment				no_alignment
+vOTU1399	False				no_alignment				no_alignment
+vOTU1434	False				no_alignment				no_alignment
+vOTU1447	False				no_alignment				no_alignment
+vOTU1454	False				no_alignment				no_alignment
+vOTU1490	False				no_alignment				no_alignment
+vOTU1552	False	k141_679557_length_25034_cov_184.2684_NM23	86.45089999999999	98.6504	related				no_alignment
+vOTU1623	False				no_alignment				no_alignment
+vOTU1624	False				no_alignment				no_alignment
+vOTU1638	False				no_alignment				no_alignment
+vOTU1648	False				no_alignment				no_alignment
+vOTU1754	False				no_alignment				no_alignment
+vOTU1767	False	k141_967175_length_36774_cov_32.0114_xin26	73.913	31.0811	below_af				no_alignment
+vOTU1785	False				no_alignment				no_alignment
+vOTU1789	False				no_alignment				no_alignment
+vOTU1790	False				no_alignment				no_alignment
+vOTU1852	False				no_alignment				no_alignment
+vOTU1914	False				no_alignment				no_alignment
+vOTU1942	False				no_alignment				no_alignment
+vOTU1964	False				no_alignment				no_alignment
+vOTU1986	False				no_alignment				no_alignment
+vOTU1987	False				no_alignment				no_alignment
+vOTU1998	False				no_alignment	H53R301um_2022_vs2_megahit_k141_56314||full	81.1639	41.2736	below_af
+vOTU2039	False				no_alignment				no_alignment
+vOTU2061	False				no_alignment				no_alignment
+vOTU2062	False				no_alignment				no_alignment
+vOTU2122	False				no_alignment				no_alignment
+vOTU2124	False				no_alignment				no_alignment
+vOTU2136	False				no_alignment				no_alignment
+vOTU2141	False				no_alignment				no_alignment
+vOTU2177	False				no_alignment				no_alignment
+vOTU2208	False				no_alignment				no_alignment
+vOTU2216	False				no_alignment				no_alignment
+vOTU2270	False				no_alignment				no_alignment
+vOTU2299	False				no_alignment				no_alignment
+vOTU2314	False				no_alignment				no_alignment
+vOTU2374	False				no_alignment				no_alignment
+vOTU2380	False				no_alignment				no_alignment
+vOTU2428	False				no_alignment				no_alignment
+vOTU2437	False				no_alignment				no_alignment
+vOTU2438	False				no_alignment				no_alignment
+vOTU0007	True	k141_211244_length_7700_cov_12.3892_S45	81.4724	7.58996	below_af				no_alignment
+vOTU0010	True				no_alignment				no_alignment
+vOTU0013	True				no_alignment				no_alignment
+vOTU0014	True	k141_791861_length_6318_cov_6.0000_H21	78.9277	12.981000000000002	below_af				no_alignment
+vOTU0015	True				no_alignment				no_alignment
+vOTU0016	True				no_alignment				no_alignment
+vOTU0017	True				no_alignment				no_alignment
+vOTU0020	True				no_alignment				no_alignment
+vOTU0022	True				no_alignment				no_alignment
+vOTU0024	True	k141_800872_length_12483_cov_15.0000_GU15	86.7293	32.493100000000005	below_af				no_alignment
+vOTU0025	True	k141_287547_length_12320_cov_15.9687_Ji64	75.53	17.143	below_af				no_alignment
+vOTU0026	True	k141_1172556_length_8574_cov_410.9528_JL10	71.308	6.0661	below_af				no_alignment
+vOTU0027	True				no_alignment				no_alignment
+vOTU0028	True	k141_747034_length_19896_cov_10.0000_S37	87.0402	42.512899999999995	below_af				no_alignment
+vOTU0029	True				no_alignment				no_alignment
+vOTU0031	True	k141_1150569_length_9323_cov_9.0000_GU4	88.7209	18.4429	below_af				no_alignment
+vOTU0032	True	k141_942180_length_7628_cov_7.0000_WA36	82.0103	16.0458	below_af				no_alignment
+vOTU0033	True	k141_2437701_length_9939_cov_14.3137_SD40	77.8805	20.7288	below_af				no_alignment
+vOTU0034	True	k141_834374_length_5034_cov_30.7846_Yu31	70.7018	1.50149	below_af				no_alignment
+vOTU0035	True				no_alignment				no_alignment
+vOTU0036	True				no_alignment				no_alignment
+vOTU0037	True				no_alignment				no_alignment
+vOTU0039	True				no_alignment				no_alignment
+vOTU0040	True				no_alignment				no_alignment
+vOTU0041	True				no_alignment				no_alignment
+vOTU0042	True				no_alignment				no_alignment
+vOTU0043	True				no_alignment				no_alignment
+vOTU0044	True				no_alignment				no_alignment
+vOTU0045	True	k141_1038518_length_36347_cov_16.9881_NM13	82.50410000000001	61.250499999999995	related				no_alignment
+vOTU0046	True				no_alignment				no_alignment
+vOTU0047	True				no_alignment				no_alignment
+vOTU0048	True	k141_93055_length_7551_cov_7.9008_B46	90.6653	18.407	below_af				no_alignment
+vOTU0049	True				no_alignment				no_alignment
+vOTU0050	True	k141_90315_length_9305_cov_68.5386_WA11	72.59400000000001	10.2758	below_af				no_alignment
+vOTU0051	True				no_alignment				no_alignment
+vOTU0054	True	k141_261594_length_6491_cov_125.1553_H21	74.4711	7.89146	below_af				no_alignment
+vOTU0055	True				no_alignment				no_alignment
+vOTU0057	True				no_alignment				no_alignment
+vOTU0058	True				no_alignment				no_alignment
+vOTU0059	True				no_alignment				no_alignment
+vOTU0060	True				no_alignment				no_alignment
+vOTU0061	True				no_alignment				no_alignment
+vOTU0062	True				no_alignment				no_alignment
+vOTU0063	True				no_alignment				no_alignment
+vOTU0065	True				no_alignment				no_alignment
+vOTU0066	True	k141_2214078_length_60277_cov_13.9387_GU4	76.5324	44.6577	below_af				no_alignment
+vOTU0067	True				no_alignment				no_alignment
+vOTU0068	True				no_alignment				no_alignment
+vOTU0069	True				no_alignment				no_alignment
+vOTU0070	True	k141_306555_length_5547_cov_7.0000_Ji85	77.5168	2.30933	below_af				no_alignment
+vOTU0071	True				no_alignment				no_alignment
+vOTU0072	True				no_alignment				no_alignment
+vOTU0073	True				no_alignment				no_alignment
+vOTU0074	True				no_alignment				no_alignment
+vOTU0075	True				no_alignment				no_alignment
+vOTU0076	True				no_alignment				no_alignment
+vOTU0078	True				no_alignment				no_alignment
+vOTU0079	True				no_alignment				no_alignment
+vOTU0080	True				no_alignment				no_alignment
+vOTU0081	True				no_alignment				no_alignment
+vOTU0083	True	k141_195870_length_36389_cov_123.6457_xin26	74.3823	50.1935	related				no_alignment
+vOTU0084	True				no_alignment				no_alignment
+vOTU0087	True	k141_2043859_length_17479_cov_8.0000_GX4	73.09639999999999	1.06521	below_af	Hain_H14_01um_R1_2019-genomad-spades_1925_length_9330_cov_17	88.67920000000001	0.8813669999999999	below_af
+vOTU0089	True	k141_154609_length_15080_cov_18.2100_GX7	75.9702	34.8791	below_af				no_alignment
+vOTU0090	True				no_alignment				no_alignment
+vOTU0091	True	k141_2290763_length_7236_cov_12.0000_GS37	90.09899999999999	1.6782100000000002	below_af	H52R201um_2022_vibrant_megahit_k141_3506_flag=1_multi=17.0000_len=6017	88.09519999999999	2.56439	below_af
+vOTU0092	True	k141_261594_length_6491_cov_125.1553_H21	81.5721	22.0327	below_af				no_alignment
+vOTU0093	True	k141_284746_length_11531_cov_11.0827_S45	73.1416	33.3633	below_af				no_alignment
+vOTU0094	True				no_alignment				no_alignment
+vOTU0096	True				no_alignment				no_alignment
+vOTU0097	True				no_alignment				no_alignment
+vOTU0098	True				no_alignment				no_alignment
+vOTU0099	True				no_alignment				no_alignment
+vOTU0100	True				no_alignment				no_alignment
+vOTU0102	True				no_alignment				no_alignment
+vOTU0104	True				no_alignment				no_alignment
+vOTU0105	True				no_alignment				no_alignment
+vOTU0106	True	k141_1359869_length_14518_cov_25.5532_nx4	92.1504	59.6513	related				no_alignment
+vOTU0107	True	k141_1851658_length_36169_cov_9.0000_HuN3	80.74480000000001	65.0336	related				no_alignment
+vOTU0108	True				no_alignment				no_alignment
+vOTU0109	True	k141_745381_length_25199_cov_64.8130_GU4	91.3197	91.7431	related				no_alignment
+vOTU0110	True				no_alignment				no_alignment
+vOTU0111	True	k141_303292_length_6343_cov_10.0000_H25	78.4221	27.511799999999997	below_af				no_alignment
+vOTU0112	True				no_alignment				no_alignment
+vOTU0116	True				no_alignment				no_alignment
+vOTU0117	True				no_alignment				no_alignment
+vOTU0118	True				no_alignment				no_alignment
+vOTU0119	True				no_alignment				no_alignment
+vOTU0122	True	k141_2011183_length_20455_cov_10.9892_H21	73.1412	39.652	below_af				no_alignment
+vOTU0123	True				no_alignment				no_alignment
+vOTU0125	True				no_alignment				no_alignment
+vOTU0127	True	k141_2277083_length_18093_cov_15.1762_GX7	76.9449	56.4619	related				no_alignment
+vOTU0128	True	k141_887161_length_21614_cov_188.2172_H26	79.6736	51.4824	related				no_alignment
+vOTU0129	True				no_alignment				no_alignment
+vOTU0130	True	k141_1060585_length_42426_cov_18.0000_B35	73.7913	33.1974	below_af				no_alignment
+vOTU0131	True				no_alignment				no_alignment
+vOTU0132	True	k141_964847_length_7008_cov_9.0000_H21	82.9101	40.5518	below_af				no_alignment
+vOTU0134	True				no_alignment				no_alignment
+vOTU0136	True				no_alignment				no_alignment
+vOTU0137	True				no_alignment				no_alignment
+vOTU0138	True	k141_540621_length_5086_cov_16.1529_GX7	78.4459	17.526600000000002	below_af				no_alignment
+vOTU0139	True				no_alignment				no_alignment
+vOTU0140	True				no_alignment				no_alignment
+vOTU0141	True	k141_2010231_length_13211_cov_14.3819_Ji19	76.0331	29.2816	below_af				no_alignment
+vOTU0142	True	k141_66550_length_37036_cov_17.2180_H26	76.10810000000001	29.2276	below_af				no_alignment
+vOTU0143	True				no_alignment				no_alignment
+vOTU0144	True				no_alignment				no_alignment
+vOTU0145	True				no_alignment				no_alignment
+vOTU0147	True				no_alignment				no_alignment
+vOTU0148	True				no_alignment				no_alignment
+vOTU0149	True				no_alignment				no_alignment
+vOTU0150	True				no_alignment				no_alignment
+vOTU0151	True				no_alignment				no_alignment
+vOTU0152	True				no_alignment				no_alignment
+vOTU0153	True				no_alignment				no_alignment
+vOTU0156	True				no_alignment				no_alignment
+vOTU0157	True				no_alignment				no_alignment
+vOTU0158	True	k141_798832_length_13261_cov_13.3828_S46	70.56280000000001	1.66715	below_af				no_alignment
+vOTU0159	True				no_alignment				no_alignment
+vOTU0160	True				no_alignment				no_alignment
+vOTU0161	True				no_alignment				no_alignment
+vOTU0162	True	k141_247903_length_5110_cov_219.0000_M6	72.8199	8.23805	below_af				no_alignment
+vOTU0164	True				no_alignment				no_alignment
+vOTU0165	True				no_alignment				no_alignment
+vOTU0168	True				no_alignment				no_alignment
+vOTU0170	True	k141_2280961_length_7926_cov_12.0000_Ji64	73.1866	21.0446	below_af				no_alignment
+vOTU0171	True				no_alignment				no_alignment
+vOTU0172	True	k141_1823524_length_8995_cov_20.9910_S31	77.23400000000001	54.2141	related				no_alignment
+vOTU0174	True				no_alignment				no_alignment
+vOTU0175	True	k141_1046866_length_20434_cov_62.0863_B40	74.2581	52.4496	related				no_alignment
+vOTU0176	True				no_alignment				no_alignment
+vOTU0177	True	k141_76027_length_15474_cov_36.3795_GU4	81.6003	43.6596	below_af				no_alignment
+vOTU0178	True				no_alignment				no_alignment
+vOTU0179	True	k141_293189_length_64530_cov_27.8273_GX7	77.7645	38.9553	below_af				no_alignment
+vOTU0181	True				no_alignment				no_alignment
+vOTU0001	True	k141_1380063_length_43458_cov_11.0003_L7	73.3853	31.073800000000002	below_af				no_alignment
+vOTU0182	True				no_alignment				no_alignment
+vOTU0183	True				no_alignment				no_alignment
+vOTU0185	True				no_alignment				no_alignment
+vOTU0186	True				no_alignment				no_alignment
+vOTU0187	True				no_alignment				no_alignment
+vOTU0188	True	k141_791861_length_6318_cov_6.0000_H21	74.7607	33.0384	below_af				no_alignment
+vOTU0190	True				no_alignment				no_alignment
+vOTU0191	True				no_alignment				no_alignment
+vOTU0192	True	k141_1469976_length_5614_cov_5.9625_S45	76.14030000000001	29.930899999999998	below_af				no_alignment
+vOTU0193	True				no_alignment				no_alignment
+vOTU0194	True				no_alignment				no_alignment
+vOTU0195	True				no_alignment				no_alignment
+vOTU0196	True				no_alignment				no_alignment
+vOTU0197	True				no_alignment				no_alignment
+vOTU0198	True				no_alignment				no_alignment
+vOTU0199	True	k141_1296239_length_33299_cov_55.4532_GX7	76.10329999999999	45.240700000000004	below_af				no_alignment
+vOTU0201	True	k141_2024784_length_15344_cov_12.0000_H25	76.6737	31.828899999999997	below_af				no_alignment
+vOTU0203	True				no_alignment				no_alignment
+vOTU0204	True				no_alignment				no_alignment
+vOTU0206	True				no_alignment				no_alignment
+vOTU0208	True				no_alignment				no_alignment
+vOTU0209	True				no_alignment				no_alignment
+vOTU0210	True	k141_1381234_length_9116_cov_7.1333_GX7	77.15419999999999	51.4742	related				no_alignment
+vOTU0211	True	k141_691506_length_5760_cov_8.1361_Ji64	92.0601	32.7986	below_af				no_alignment
+vOTU0212	True				no_alignment				no_alignment
+vOTU0213	True				no_alignment				no_alignment
+vOTU0214	True	k141_1813082_length_25029_cov_20.0008_Ji64	70.7982	17.3356	below_af				no_alignment
+vOTU0216	True				no_alignment				no_alignment
+vOTU0217	True				no_alignment				no_alignment
+vOTU0218	True	k141_2329102_length_5437_cov_10.0000_Ji19	72.0227	11.9467	below_af				no_alignment
+vOTU0219	True				no_alignment				no_alignment
+vOTU0221	True				no_alignment				no_alignment
+vOTU0222	True				no_alignment				no_alignment
+vOTU0223	True				no_alignment				no_alignment
+vOTU0224	True				no_alignment				no_alignment
+vOTU0225	True				no_alignment				no_alignment
+vOTU0227	True				no_alignment				no_alignment
+vOTU0228	True	k141_1466220_length_10077_cov_10.0000_Ji64	79.5574	43.9187	below_af				no_alignment
+vOTU0229	True	k141_1191115_length_46943_cov_18.0000_HuN7	73.447	52.9922	related				no_alignment
+vOTU0230	True	k141_1137552_length_20756_cov_11.0000_GU4	76.398	37.1359	below_af				no_alignment
+vOTU0232	True				no_alignment				no_alignment
+vOTU0233	True				no_alignment				no_alignment
+vOTU0234	True				no_alignment				no_alignment
+vOTU0235	True				no_alignment				no_alignment
+vOTU0236	True				no_alignment				no_alignment
+vOTU0237	True				no_alignment				no_alignment
+vOTU0238	True				no_alignment				no_alignment
+vOTU0239	True				no_alignment				no_alignment
+vOTU0240	True				no_alignment				no_alignment
+vOTU0241	True				no_alignment				no_alignment
+vOTU0242	True				no_alignment				no_alignment
+vOTU0243	True				no_alignment				no_alignment
+vOTU0244	True	k141_673172_length_43897_cov_35.1830_S25	92.3644	94.6341	related				no_alignment
+vOTU0245	True				no_alignment				no_alignment
+vOTU0246	True	k141_921678_length_16690_cov_10.1097_GX7	91.44290000000001	92.0308	related				no_alignment
+vOTU0247	True				no_alignment				no_alignment
+vOTU0248	True				no_alignment				no_alignment
+vOTU0249	True				no_alignment				no_alignment
+vOTU0251	True				no_alignment				no_alignment
+vOTU0252	True	k141_1756860_length_9115_cov_22.2475_GX7	77.7275	23.0652	below_af				no_alignment
+vOTU0253	True	k141_429097_length_6962_cov_111.2108_Ji53	77.23400000000001	47.6689	below_af				no_alignment
+vOTU0254	True	k141_812297_length_9419_cov_68.0096_GU14	74.9867	35.6422	below_af				no_alignment
+vOTU0256	True	k141_531340_length_7833_cov_10.0000_S45	73.8574	36.2136	below_af				no_alignment
+vOTU0257	True				no_alignment				no_alignment
+vOTU0258	True				no_alignment				no_alignment
+vOTU0259	True	k141_295695_length_8790_cov_278.7617_S25	75.5642	10.9405	below_af				no_alignment
+vOTU0260	True	k141_291639_length_9578_cov_10.0000_GX7	75.1995	16.9663	below_af				no_alignment
+vOTU0261	True				no_alignment				no_alignment
+vOTU0262	True				no_alignment				no_alignment
+vOTU0263	True				no_alignment				no_alignment
+vOTU0264	True				no_alignment				no_alignment
+vOTU0265	True				no_alignment				no_alignment
+vOTU0266	True				no_alignment				no_alignment
+vOTU0268	True				no_alignment				no_alignment
+vOTU0269	True	k141_1251341_length_43011_cov_18.2054_H26	74.5093	38.9914	below_af				no_alignment
+vOTU0270	True				no_alignment				no_alignment
+vOTU0271	True				no_alignment				no_alignment
+vOTU0272	True				no_alignment				no_alignment
+vOTU0274	True	k141_162671_length_10251_cov_8.0000_S31	83.8643	24.5508	below_af				no_alignment
+vOTU0275	True				no_alignment				no_alignment
+vOTU0276	True				no_alignment				no_alignment
+vOTU0277	True				no_alignment				no_alignment
+vOTU0278	True	k141_2187291_length_5928_cov_5.0000_S5	89.7311	4.09041	below_af	H41R101um_2022-genomad-spades_NODE_361_length_49904_cov_19.716343	70.375	8.0008	below_af
+vOTU0279	True				no_alignment				no_alignment
+vOTU0281	True				no_alignment				no_alignment
+vOTU0282	True	k141_856465_length_5509_cov_10.0820_Ji64	75.6976	23.552500000000002	below_af				no_alignment
+vOTU0283	True				no_alignment				no_alignment
+vOTU0285	True				no_alignment				no_alignment
+vOTU0286	True	k141_2069697_length_5827_cov_7.0000_GX7	83.8258	58.3452	related				no_alignment
+vOTU0287	True				no_alignment				no_alignment
+vOTU0288	True				no_alignment				no_alignment
+vOTU0289	True	k141_542703_length_331671_cov_29.5213_Ji41|provirus_61008_129736	73.4982	5.81527	below_af				no_alignment
+vOTU0290	True				no_alignment				no_alignment
+vOTU0291	True	k141_62358_length_22812_cov_16.2716_Yu31	77.0672	76.9167	related				no_alignment
+vOTU0292	True	k141_1612709_length_6784_cov_13.0000_GX7	76.3633	55.7673	related				no_alignment
+vOTU0293	True				no_alignment				no_alignment
+vOTU0294	True				no_alignment				no_alignment
+vOTU0295	True	k141_648865_length_5686_cov_40.2032_H26	87.8301	60.8136	related				no_alignment
+vOTU0296	True				no_alignment				no_alignment
+vOTU0297	True	k141_194366_length_6389_cov_9.0000_JL30	76.8254	3.2949800000000002	below_af				no_alignment
+vOTU0298	True	k141_72466_length_5846_cov_153.0000_NM23	71.47059999999999	3.56319	below_af				no_alignment
+vOTU0299	True	k141_792224_length_17440_cov_79.9200_H26	77.5437	58.7396	related				no_alignment
+vOTU0300	True	k141_2095563_length_20045_cov_11.0000_H26	74.9413	53.678000000000004	related				no_alignment
+vOTU0301	True				no_alignment				no_alignment
+vOTU0302	True				no_alignment				no_alignment
+vOTU0303	True	k141_160716_length_6393_cov_9.9938_shx23	79.6452	11.079500000000001	below_af				no_alignment
+vOTU0304	True				no_alignment				no_alignment
+vOTU0305	True	k141_88856_length_15523_cov_12.0000_nx4	88.8129	77.1471	related				no_alignment
+vOTU0306	True				no_alignment				no_alignment
+vOTU0307	True				no_alignment				no_alignment
+vOTU0308	True				no_alignment				no_alignment
+vOTU0309	True	k141_575323_length_16908_cov_72.2561_S21	73.6262	53.82169999999999	related				no_alignment
+vOTU0311	True	k141_837658_length_5044_cov_6.0000_Ji64	80.4654	30.1702	below_af				no_alignment
+vOTU0313	True				no_alignment				no_alignment
+vOTU0314	True				no_alignment				no_alignment
+vOTU0315	True	k141_571769_length_8475_cov_7.0000_Ji64	88.7065	54.8494	related				no_alignment
+vOTU0317	True	k141_515280_length_109337_cov_38.7628_H53	78.00829999999999	33.7462	below_af				no_alignment
+vOTU0319	True				no_alignment				no_alignment
+vOTU0320	True	k141_1153855_length_43343_cov_11.5863_nx12	79.00890000000001	57.4724	related				no_alignment
+vOTU0321	True				no_alignment				no_alignment
+vOTU0322	True				no_alignment				no_alignment
+vOTU0323	True	k141_66550_length_37036_cov_17.2180_H26	82.05630000000001	78.9174	related				no_alignment
+vOTU0324	True				no_alignment				no_alignment
+vOTU0325	True	k141_2363947_length_10949_cov_17.9953_Ji64	79.6571	15.4772	below_af				no_alignment
+vOTU0326	True				no_alignment				no_alignment
+vOTU0327	True				no_alignment				no_alignment
+vOTU0328	True	k141_686222_length_23117_cov_19.3747_CQ2	73.8408	37.6565	below_af				no_alignment
+vOTU0329	True				no_alignment				no_alignment
+vOTU0330	True				no_alignment				no_alignment
+vOTU0331	True	k141_703741_length_8470_cov_11.9374_B46	78.79660000000001	53.947199999999995	related				no_alignment
+vOTU0332	True				no_alignment				no_alignment
+vOTU0333	True				no_alignment				no_alignment
+vOTU0334	True				no_alignment				no_alignment
+vOTU0335	True				no_alignment				no_alignment
+vOTU0336	True				no_alignment				no_alignment
+vOTU0337	True				no_alignment				no_alignment
+vOTU0338	True	k141_1169722_length_37856_cov_36.5966_Ji64	84.95660000000001	67.2876	related				no_alignment
+vOTU0339	True				no_alignment				no_alignment
+vOTU0340	True				no_alignment				no_alignment
+vOTU0341	True				no_alignment				no_alignment
+vOTU0343	True	k141_1207307_length_56970_cov_55.0223_GS41	79.3921	18.506	below_af				no_alignment
+vOTU0344	True				no_alignment				no_alignment
+vOTU0345	True	k141_2296932_length_14500_cov_109.2431_Ji64	75.098	42.1937	below_af				no_alignment
+vOTU0346	True	k141_2130722_length_6902_cov_5.0000_S25	75.9643	29.093400000000003	below_af				no_alignment
+vOTU0347	True	k141_2225384_length_41430_cov_17.0000_S21	83.1528	84.3465	related				no_alignment
+vOTU0348	True	k141_203455_length_40192_cov_10.9316_HuN7	75.81599999999999	51.6111	related				no_alignment
+vOTU0349	True				no_alignment				no_alignment
+vOTU0350	True	k141_136046_length_18309_cov_12.9502_GS41	75.90259999999999	52.001799999999996	related				no_alignment
+vOTU0351	True	k141_1035191_length_9527_cov_141.3730_Ji64	74.4207	37.1293	below_af				no_alignment
+vOTU0352	True				no_alignment				no_alignment
+vOTU0353	True				no_alignment				no_alignment
+vOTU0354	True				no_alignment				no_alignment
+vOTU0356	True				no_alignment				no_alignment
+vOTU0357	True				no_alignment				no_alignment
+vOTU0359	True				no_alignment				no_alignment
+vOTU0360	True				no_alignment				no_alignment
+vOTU0361	True	k141_1214884_length_5607_cov_9.9310_GX7	82.6038	51.373599999999996	related				no_alignment
+vOTU0363	True	k141_81036_length_156984_cov_37.7999_Ji64	79.1776	57.5589	related				no_alignment
+vOTU0364	True				no_alignment				no_alignment
+vOTU0365	True	k141_1740387_length_35537_cov_58.8307_H25	74.984	18.165899999999997	below_af				no_alignment
+vOTU0366	True				no_alignment				no_alignment
+vOTU0367	True				no_alignment				no_alignment
+vOTU0368	True				no_alignment				no_alignment
+vOTU0369	True	k141_2433120_length_28302_cov_59.6940_GX7	77.4481	70.86449999999999	related				no_alignment
+vOTU0370	True	k141_747566_length_18680_cov_79.3173_H26	77.8448	29.057100000000002	below_af				no_alignment
+vOTU0371	True				no_alignment				no_alignment
+vOTU0372	True	k141_718725_length_6095_cov_188.8077_H26	75.3745	51.646899999999995	related				no_alignment
+vOTU0373	True	k141_180902_length_16281_cov_12.0000_WA17	71.4228	27.6449	below_af				no_alignment
+vOTU0374	True	k141_523066_length_9301_cov_454.7067_Ji64	96.4208	86.7519	species				no_alignment
+vOTU0375	True	k141_93055_length_7551_cov_7.9008_B46	72.9097	38.4751	below_af				no_alignment
+vOTU0376	True				no_alignment				no_alignment
+vOTU0377	True				no_alignment				no_alignment
+vOTU0378	True				no_alignment				no_alignment
+vOTU0379	True				no_alignment				no_alignment
+vOTU0380	True	k141_609281_length_68266_cov_19.0000_GX10	76.087	21.2107	below_af				no_alignment
+vOTU0381	True				no_alignment				no_alignment
+vOTU0382	True				no_alignment				no_alignment
+vOTU0383	True	k141_959912_length_5922_cov_19.7646_GX10	85.9045	52.0123	related				no_alignment
+vOTU0384	True				no_alignment				no_alignment
+vOTU0385	True				no_alignment				no_alignment
+vOTU0386	True				no_alignment				no_alignment
+vOTU0387	True				no_alignment				no_alignment
+vOTU0388	True				no_alignment				no_alignment
+vOTU0389	True				no_alignment				no_alignment
+vOTU0390	True	k141_3386071_length_29170_cov_15.0000_L38	76.9067	39.3896	below_af				no_alignment
+vOTU0391	True				no_alignment				no_alignment
+vOTU0392	True				no_alignment				no_alignment
+vOTU0393	True	k141_2082718_length_14112_cov_28.2308_H26	81.3616	67.9524	related				no_alignment
+vOTU0394	True	k141_1623569_length_35672_cov_30.0252_HuN7	81.4006	69.414	related				no_alignment
+vOTU0395	True				no_alignment				no_alignment
+vOTU0396	True	k141_1989706_length_8015_cov_7.0000_H21	76.20559999999999	67.3056	related				no_alignment
+vOTU0397	True				no_alignment				no_alignment
+vOTU0398	True				no_alignment				no_alignment
+vOTU0399	True	k141_1212611_length_42152_cov_11.0000_Yu50	71.3433	12.156799999999999	below_af				no_alignment
+vOTU0400	True				no_alignment				no_alignment
+vOTU0401	True	k141_428370_length_21397_cov_14.4256_HuN7	74.0484	2.78484	below_af				no_alignment
+vOTU0402	True				no_alignment				no_alignment
+vOTU0403	True				no_alignment				no_alignment
+vOTU0404	True				no_alignment				no_alignment
+vOTU0406	True	k141_2009103_length_14311_cov_20.3510_S31	85.8203	86.8044	related				no_alignment
+vOTU0407	True				no_alignment				no_alignment
+vOTU0408	True				no_alignment				no_alignment
+vOTU0409	True				no_alignment				no_alignment
+vOTU0410	True	k141_1166151_length_49192_cov_24.0000_GX7	80.9688	84.8001	related				no_alignment
+vOTU0411	True				no_alignment				no_alignment
+vOTU0412	True				no_alignment				no_alignment
+vOTU0413	True	k141_479621_length_42753_cov_107.0000_Ji34	74.9595	15.074499999999999	below_af				no_alignment
+vOTU0414	True				no_alignment				no_alignment
+vOTU0415	True				no_alignment				no_alignment
+vOTU0416	True				no_alignment				no_alignment
+vOTU0417	True				no_alignment				no_alignment
+vOTU0418	True				no_alignment				no_alignment
+vOTU0419	True	k141_745889_length_41259_cov_22.4184_HuN7	77.6071	60.696799999999996	related				no_alignment
+vOTU0420	True				no_alignment				no_alignment
+vOTU0421	True				no_alignment				no_alignment
+vOTU0422	True				no_alignment				no_alignment
+vOTU0424	True				no_alignment				no_alignment
+vOTU0425	True	k141_1319221_length_8855_cov_8.0000_S31	84.3118	50.0556	related				no_alignment
+vOTU0427	True	k141_276259_length_15712_cov_10.0000_Ji64	95.31349999999999	99.9753	species				no_alignment
+vOTU0428	True				no_alignment				no_alignment
+vOTU0429	True				no_alignment				no_alignment
+vOTU0430	True				no_alignment				no_alignment
+vOTU0431	True				no_alignment				no_alignment
+vOTU0432	True	k141_2062745_length_6441_cov_11.1065_H21	87.9952	55.8769	related				no_alignment
+vOTU0433	True				no_alignment				no_alignment
+vOTU0434	True				no_alignment				no_alignment
+vOTU0435	True				no_alignment				no_alignment
+vOTU0436	True				no_alignment				no_alignment
+vOTU0437	True	k141_538495_length_58054_cov_16.7110_H26	77.1385	24.657899999999998	below_af				no_alignment
+vOTU0438	True	k141_2248016_length_56960_cov_15.4461_H26	70.26639999999999	35.3954	below_af				no_alignment
+vOTU0439	True				no_alignment				no_alignment
+vOTU0442	True	k141_1808183_length_39604_cov_18.0005_Ji64	77.0051	24.9178	below_af				no_alignment
+vOTU0444	True	k141_354441_length_9270_cov_23.0000_Ji19	76.5113	69.9618	related				no_alignment
+vOTU0445	True				no_alignment				no_alignment
+vOTU0447	True				no_alignment				no_alignment
+vOTU0448	True				no_alignment				no_alignment
+vOTU0449	True				no_alignment				no_alignment
+vOTU0450	True				no_alignment				no_alignment
+vOTU0451	True	k141_1801597_length_63126_cov_129.0020_Ji64	79.1592	72.5136	related				no_alignment
+vOTU0452	True				no_alignment				no_alignment
+vOTU0454	True				no_alignment				no_alignment
+vOTU0456	True	k141_1397945_length_31307_cov_8.9975_Ji64	83.7019	54.293899999999994	related				no_alignment
+vOTU0457	True	k141_530406_length_10862_cov_72.7100_S25	88.1265	80.5777	related				no_alignment
+vOTU0458	True	k141_2037500_length_28694_cov_11.0000_Ji64	76.1372	72.5511	related				no_alignment
+vOTU0460	True				no_alignment				no_alignment
+vOTU0461	True	k141_869297_length_13874_cov_8.9942_Ji64	94.1606	95.4892	related				no_alignment
+vOTU0463	True				no_alignment				no_alignment
+vOTU0464	True	k141_362269_length_5105_cov_12.7776_H26	79.18690000000001	30.882700000000003	below_af				no_alignment
+vOTU0465	True				no_alignment				no_alignment
+vOTU0466	True	k141_846745_length_44691_cov_12.3998_H26	78.8022	78.4479	related				no_alignment
+vOTU0467	True	k141_100525_length_28869_cov_51.3157_HuN7	82.138	88.1949	related				no_alignment
+vOTU0468	True				no_alignment				no_alignment
+vOTU0469	True				no_alignment				no_alignment
+vOTU0470	True				no_alignment				no_alignment
+vOTU0471	True	k141_1231132_length_153129_cov_98.2077_H26	79.0795	12.6472	below_af				no_alignment
+vOTU0472	True				no_alignment				no_alignment
+vOTU0473	True				no_alignment				no_alignment
+vOTU0474	True				no_alignment				no_alignment
+vOTU0475	True				no_alignment				no_alignment
+vOTU0476	True				no_alignment				no_alignment
+vOTU0477	True				no_alignment				no_alignment
+vOTU0479	True				no_alignment				no_alignment
+vOTU0480	True				no_alignment				no_alignment
+vOTU0481	True	k141_2769819_length_8114_cov_9.0000_H26	74.0333	37.838899999999995	below_af				no_alignment
+vOTU0482	True				no_alignment				no_alignment
+vOTU0483	True	k141_359773_length_64885_cov_78.8344_S21	84.5011	66.904	related				no_alignment
+vOTU0484	True	k141_1253007_length_18789_cov_44.5150_HuN7	90.3207	67.89410000000001	related				no_alignment
+vOTU0485	True				no_alignment				no_alignment
+vOTU0486	True				no_alignment				no_alignment
+vOTU0487	True				no_alignment				no_alignment
+vOTU0488	True				no_alignment				no_alignment
+vOTU0489	True	k141_279510_length_5022_cov_236.9137_H25	70.72540000000001	6.583410000000001	below_af				no_alignment
+vOTU0490	True	k141_2550512_length_5628_cov_8.0000_nx17	83.9345	58.276700000000005	related				no_alignment
+vOTU0491	True	k141_1038072_length_14344_cov_30.2904_Ji53	78.98960000000001	62.7568	related				no_alignment
+vOTU0492	True				no_alignment				no_alignment
+vOTU0493	True				no_alignment				no_alignment
+vOTU0494	True	k141_2010231_length_13211_cov_14.3819_Ji19	74.5125	49.686099999999996	below_af				no_alignment
+vOTU0495	True				no_alignment				no_alignment
+vOTU0496	True	k141_2779063_length_5680_cov_5.0000_JL6	83.8655	9.4079	below_af				no_alignment
+vOTU0497	True				no_alignment				no_alignment
+vOTU0498	True	k141_1474059_length_19700_cov_36.7578_H25	70.6168	19.7482	below_af				no_alignment
+vOTU0499	True	k141_1372289_length_7656_cov_194.0000_GU4	77.4697	33.841100000000004	below_af				no_alignment
+vOTU0501	True				no_alignment				no_alignment
+vOTU0502	True	k141_1571971_length_37900_cov_22.0389_CQ2	82.3977	14.4368	below_af				no_alignment
+vOTU0503	True	k141_1406046_length_7431_cov_7.0000_GX7	91.1628	88.7941	related				no_alignment
+vOTU0504	True				no_alignment				no_alignment
+vOTU0505	True				no_alignment				no_alignment
+vOTU0506	True				no_alignment				no_alignment
+vOTU0507	True				no_alignment				no_alignment
+vOTU0508	True				no_alignment				no_alignment
+vOTU0509	True	k141_1089882_length_11500_cov_68.6420_nx10	91.5885	83.2125	related				no_alignment
+vOTU0510	True				no_alignment				no_alignment
+vOTU0511	True	k141_1137037_length_6167_cov_13.0007_Ji64	78.5253	25.9787	below_af				no_alignment
+vOTU0512	True				no_alignment				no_alignment
+vOTU0513	True				no_alignment				no_alignment
+vOTU0514	True	k141_1348240_length_10546_cov_9.0000_Ji19	88.985	95.745	related				no_alignment
+vOTU0515	True				no_alignment				no_alignment
+vOTU0517	True	k141_789554_length_6789_cov_12.0000_nx4	76.4365	37.296	below_af				no_alignment
+vOTU0520	True				no_alignment				no_alignment
+vOTU0521	True				no_alignment				no_alignment
+vOTU0522	True				no_alignment				no_alignment
+vOTU0523	True	k141_625936_length_11264_cov_9.0000_GX7	75.19980000000001	50.31250000000001	related				no_alignment
+vOTU0524	True				no_alignment				no_alignment
+vOTU0525	True	k141_1177849_length_14162_cov_6.0000_GU15	75.8021	67.8958	related				no_alignment
+vOTU0526	True				no_alignment				no_alignment
+vOTU0527	True	k141_2781616_length_7152_cov_7.0000_H26	82.9325	71.3449	related				no_alignment
+vOTU0528	True				no_alignment				no_alignment
+vOTU0529	True				no_alignment				no_alignment
+vOTU0530	True	k141_1255694_length_39624_cov_53.0000_nx12	87.1274	96.6323	related				no_alignment
+vOTU0531	True				no_alignment				no_alignment
+vOTU0532	True	k141_2044278_length_37014_cov_13.0004_Ji85	77.301	50.854299999999995	related				no_alignment
+vOTU0533	True	k141_716129_length_8786_cov_17.9567_Ji19	74.7525	5.3579099999999995	below_af				no_alignment
+vOTU0534	True				no_alignment				no_alignment
+vOTU0535	True				no_alignment				no_alignment
+vOTU0536	True	k141_1608670_length_11875_cov_149.1218_GU4	74.7926	34.8341	below_af				no_alignment
+vOTU0537	True				no_alignment				no_alignment
+vOTU0538	True				no_alignment				no_alignment
+vOTU0539	True				no_alignment				no_alignment
+vOTU0540	True				no_alignment				no_alignment
+vOTU0541	True	k141_118618_length_23369_cov_23.4022_nx4	89.5205	50.50750000000001	related				no_alignment
+vOTU0542	True				no_alignment				no_alignment
+vOTU0543	True				no_alignment				no_alignment
+vOTU0544	True				no_alignment				no_alignment
+vOTU0545	True	k141_881037_length_5861_cov_209.9528_Ji19	77.2213	42.4309	below_af				no_alignment
+vOTU0546	True				no_alignment				no_alignment
+vOTU0547	True				no_alignment				no_alignment
+vOTU0548	True	k141_232963_length_9410_cov_6.0000_S51	80.2513	77.8963	related				no_alignment
+vOTU0549	True				no_alignment				no_alignment
+vOTU0550	True				no_alignment				no_alignment
+vOTU0551	True				no_alignment				no_alignment
+vOTU0552	True				no_alignment				no_alignment
+vOTU0553	True				no_alignment				no_alignment
+vOTU0554	True				no_alignment				no_alignment
+vOTU0555	True				no_alignment				no_alignment
+vOTU0556	True				no_alignment				no_alignment
+vOTU0557	True	k141_3386071_length_29170_cov_15.0000_L38	77.7466	58.01539999999999	related				no_alignment
+vOTU0559	True				no_alignment				no_alignment
+vOTU0560	True	k141_3103061_length_7980_cov_6.0000_SD21	94.1996	84.2668	related				no_alignment
+vOTU0561	True				no_alignment				no_alignment
+vOTU0562	True				no_alignment				no_alignment
+vOTU0563	True	k141_2249015_length_43254_cov_12.0000_Ji64	76.5931	47.1937	below_af				no_alignment
+vOTU0564	True				no_alignment				no_alignment
+vOTU0565	True				no_alignment				no_alignment
+vOTU0566	True				no_alignment				no_alignment
+vOTU0567	True				no_alignment				no_alignment
+vOTU0568	True	k141_459813_length_5856_cov_8.0000_S45	88.4632	69.4054	related				no_alignment
+vOTU0569	True	k141_1285700_length_23024_cov_11.0000_Ji64	89.4713	97.0381	related				no_alignment
+vOTU0570	True				no_alignment				no_alignment
+vOTU0571	True				no_alignment				no_alignment
+vOTU0572	True				no_alignment				no_alignment
+vOTU0573	True				no_alignment				no_alignment
+vOTU0574	True				no_alignment				no_alignment
+vOTU0575	True	k141_2049953_length_6496_cov_9.0000_S31	74.4266	29.0201	below_af				no_alignment
+vOTU0577	True				no_alignment				no_alignment
+vOTU0578	True				no_alignment				no_alignment
+vOTU0579	True	k141_2005400_length_7574_cov_168.0000_GS37	76.5421	16.2318	below_af				no_alignment
+vOTU0580	True				no_alignment				no_alignment
+vOTU0581	True				no_alignment				no_alignment
+vOTU0582	True				no_alignment				no_alignment
+vOTU0583	True				no_alignment				no_alignment
+vOTU0584	True	k141_276259_length_15712_cov_10.0000_Ji64	74.4548	53.6953	related				no_alignment
+vOTU0585	True	k141_1067608_length_27142_cov_9.9407_H25	81.2263	64.4394	related				no_alignment
+vOTU0586	True	k141_799953_length_7842_cov_13.0378_YN25	73.4513	10.3464	below_af				no_alignment
+vOTU0587	True				no_alignment				no_alignment
+vOTU0588	True				no_alignment				no_alignment
+vOTU0589	True				no_alignment				no_alignment
+vOTU0590	True	k141_852359_length_9374_cov_120.3877_GX7	77.12790000000001	42.2263	below_af				no_alignment
+vOTU0591	True				no_alignment				no_alignment
+vOTU0592	True				no_alignment				no_alignment
+vOTU0593	True				no_alignment				no_alignment
+vOTU0594	True				no_alignment				no_alignment
+vOTU0595	True				no_alignment				no_alignment
+vOTU0596	True				no_alignment				no_alignment
+vOTU0598	True				no_alignment				no_alignment
+vOTU0599	True	k141_333555_length_23188_cov_16.3559_H25	79.67349999999999	18.9775	below_af				no_alignment
+vOTU0600	True	k141_370955_length_14587_cov_35.9624_GX7	79.2491	61.14469999999999	related				no_alignment
+vOTU0601	True				no_alignment				no_alignment
+vOTU0602	True				no_alignment				no_alignment
+vOTU0603	True				no_alignment				no_alignment
+vOTU0604	True				no_alignment				no_alignment
+vOTU0605	True				no_alignment				no_alignment
+vOTU0606	True				no_alignment				no_alignment
+vOTU0607	True				no_alignment				no_alignment
+vOTU0608	True	k141_1107900_length_62228_cov_27.1956_Ji64	73.50290000000001	29.3925	below_af				no_alignment
+vOTU0610	True				no_alignment				no_alignment
+vOTU0611	True				no_alignment				no_alignment
+vOTU0612	True				no_alignment				no_alignment
+vOTU0613	True				no_alignment				no_alignment
+vOTU0614	True				no_alignment				no_alignment
+vOTU0615	True				no_alignment				no_alignment
+vOTU0616	True				no_alignment				no_alignment
+vOTU0618	True				no_alignment				no_alignment
+vOTU0619	True				no_alignment				no_alignment
+vOTU0620	True				no_alignment				no_alignment
+vOTU0621	True				no_alignment				no_alignment
+vOTU0622	True				no_alignment				no_alignment
+vOTU0623	True				no_alignment				no_alignment
+vOTU0003	True	k141_659086_length_37566_cov_46.7707_GS55	74.4824	28.410200000000003	below_af				no_alignment
+vOTU0624	True				no_alignment				no_alignment
+vOTU0625	True				no_alignment				no_alignment
+vOTU0626	True				no_alignment				no_alignment
+vOTU0627	True				no_alignment				no_alignment
+vOTU0628	True	k141_1587822_length_12554_cov_8.2128_GX7	77.935	52.974	related				no_alignment
+vOTU0629	True	k141_1940444_length_23110_cov_18.0000_GU4	78.92099999999999	54.1161	related				no_alignment
+vOTU0630	True				no_alignment				no_alignment
+vOTU0631	True				no_alignment				no_alignment
+vOTU0633	True				no_alignment				no_alignment
+vOTU0634	True				no_alignment				no_alignment
+vOTU0635	True				no_alignment				no_alignment
+vOTU0636	True				no_alignment				no_alignment
+vOTU0637	True	k141_159812_length_5319_cov_195.8019_Ji19	79.47959999999999	54.495599999999996	related				no_alignment
+vOTU0638	True				no_alignment				no_alignment
+vOTU0639	True	k141_1813980_length_6056_cov_11.8259_Ji64	77.0733	64.3548	related				no_alignment
+vOTU0640	True	k141_2164551_length_5253_cov_10.0000_H26	76.3169	37.6674	below_af				no_alignment
+vOTU0641	True				no_alignment				no_alignment
+vOTU0642	True	k141_1111396_length_112986_cov_18.0000_GS41	77.05539999999999	8.44229	below_af				no_alignment
+vOTU0644	True				no_alignment				no_alignment
+vOTU0645	True				no_alignment				no_alignment
+vOTU0646	True				no_alignment				no_alignment
+vOTU0647	True				no_alignment				no_alignment
+vOTU0648	True				no_alignment				no_alignment
+vOTU0649	True				no_alignment				no_alignment
+vOTU0650	True	k141_159315_length_6716_cov_12.4916_S25	82.4818	2.55036	below_af				no_alignment
+vOTU0651	True				no_alignment				no_alignment
+vOTU0652	True				no_alignment				no_alignment
+vOTU0653	True				no_alignment				no_alignment
+vOTU0654	True				no_alignment				no_alignment
+vOTU0655	True				no_alignment				no_alignment
+vOTU0656	True				no_alignment				no_alignment
+vOTU0657	True				no_alignment				no_alignment
+vOTU0658	True				no_alignment				no_alignment
+vOTU0659	True				no_alignment				no_alignment
+vOTU0660	True				no_alignment				no_alignment
+vOTU0661	True				no_alignment				no_alignment
+vOTU0662	True				no_alignment				no_alignment
+vOTU0663	True				no_alignment				no_alignment
+vOTU0665	True	k141_822070_length_40230_cov_16.0000_Yu27	76.081	54.4362	related				no_alignment
+vOTU0666	True				no_alignment				no_alignment
+vOTU0667	True				no_alignment				no_alignment
+vOTU0668	True				no_alignment				no_alignment
+vOTU0669	True				no_alignment				no_alignment
+vOTU0670	True	k141_1785177_length_10560_cov_28.6221_S25	95.2649	99.9504	species				no_alignment
+vOTU0671	True	k141_1115413_length_7932_cov_10.3327_B40	77.2554	14.382700000000002	below_af				no_alignment
+vOTU0672	True				no_alignment				no_alignment
+vOTU0673	True				no_alignment				no_alignment
+vOTU0674	True				no_alignment				no_alignment
+vOTU0675	True	k141_865521_length_27103_cov_24.8889_S25	80.7238	22.517899999999997	below_af				no_alignment
+vOTU0676	True				no_alignment				no_alignment
+vOTU0677	True				no_alignment				no_alignment
+vOTU0678	True				no_alignment				no_alignment
+vOTU0679	True				no_alignment				no_alignment
+vOTU0681	True				no_alignment				no_alignment
+vOTU0682	True				no_alignment				no_alignment
+vOTU0683	True				no_alignment				no_alignment
+vOTU0684	True	k141_300426_length_6275_cov_66.0000_Ji64	76.435	5.5323400000000005	below_af				no_alignment
+vOTU0685	True	k141_12954_length_8655_cov_20.9752_GS41	72.35770000000001	47.4829	below_af				no_alignment
+vOTU0686	True	k141_233864_length_5119_cov_106.8423_Ji53	75.6768	40.7829	below_af				no_alignment
+vOTU0687	True	k141_1678478_length_5932_cov_8.0000_H26	85.1418	86.1827	related				no_alignment
+vOTU0688	True				no_alignment				no_alignment
+vOTU0689	True				no_alignment				no_alignment
+vOTU0690	True	k141_1771968_length_14760_cov_39.0000_Ji64	74.7106	28.9836	below_af				no_alignment
+vOTU0691	True				no_alignment				no_alignment
+vOTU0692	True	k141_2317338_length_10068_cov_44.1872_GX7	79.3888	77.63759999999999	related				no_alignment
+vOTU0693	True				no_alignment				no_alignment
+vOTU0694	True				no_alignment				no_alignment
+vOTU0695	True				no_alignment				no_alignment
+vOTU0696	True	k141_747237_length_11333_cov_8.0000_H26	85.48599999999999	63.4934	related				no_alignment
+vOTU0698	True	k141_287132_length_10021_cov_76.7942_Ji85	76.8792	53.486	related				no_alignment
+vOTU0699	True	k141_244112_length_10502_cov_11.0000_CQ2	81.8021	94.9101	related				no_alignment
+vOTU0701	True				no_alignment				no_alignment
+vOTU0702	True				no_alignment				no_alignment
+vOTU0703	True				no_alignment				no_alignment
+vOTU0704	True				no_alignment				no_alignment
+vOTU0705	True				no_alignment				no_alignment
+vOTU0706	True				no_alignment				no_alignment
+vOTU0707	True	k141_1496246_length_13500_cov_80.8257_Ji64	77.61630000000001	72.3604	related				no_alignment
+vOTU0709	True	k141_1940444_length_23110_cov_18.0000_GU4	86.5377	90.7944	related				no_alignment
+vOTU0710	True	k141_2009436_length_62290_cov_311.2707_GU4	78.17490000000001	49.1725	below_af				no_alignment
+vOTU0711	True				no_alignment				no_alignment
+vOTU0712	True	k141_683248_length_5356_cov_13.9083_Ji49	72.1212	8.45576	below_af				no_alignment
+vOTU0713	True				no_alignment				no_alignment
+vOTU0714	True				no_alignment				no_alignment
+vOTU0715	True				no_alignment				no_alignment
+vOTU0716	True				no_alignment				no_alignment
+vOTU0717	True				no_alignment				no_alignment
+vOTU0718	True				no_alignment				no_alignment
+vOTU0719	True				no_alignment				no_alignment
+vOTU0720	True	k141_502031_length_23299_cov_9.0000_SD27	83.0475	87.1649	related				no_alignment
+vOTU0721	True				no_alignment				no_alignment
+vOTU0722	True	k141_687578_length_5983_cov_48.0341_H25	77.58460000000001	19.5805	below_af				no_alignment
+vOTU0723	True				no_alignment				no_alignment
+vOTU0724	True	k141_2173161_length_7738_cov_35.9606_GX7	71.2198	27.1239	below_af				no_alignment
+vOTU0726	True				no_alignment				no_alignment
+vOTU0727	True				no_alignment				no_alignment
+vOTU0728	True				no_alignment				no_alignment
+vOTU0729	True				no_alignment				no_alignment
+vOTU0731	True				no_alignment				no_alignment
+vOTU0732	True				no_alignment				no_alignment
+vOTU0733	True				no_alignment				no_alignment
+vOTU0735	True				no_alignment				no_alignment
+vOTU0736	True				no_alignment				no_alignment
+vOTU0737	True				no_alignment				no_alignment
+vOTU0738	True	k141_570589_length_25745_cov_46.2594_S25	86.8206	95.7862	related				no_alignment
+vOTU0739	True				no_alignment				no_alignment
+vOTU0740	True				no_alignment				no_alignment
+vOTU0741	True				no_alignment				no_alignment
+vOTU0742	True				no_alignment				no_alignment
+vOTU0743	True				no_alignment				no_alignment
+vOTU0744	True	k141_1571115_length_18668_cov_12.9872_Ji64	82.0225	69.96860000000001	related				no_alignment
+vOTU0745	True				no_alignment				no_alignment
+vOTU0746	True				no_alignment				no_alignment
+vOTU0747	True				no_alignment				no_alignment
+vOTU0748	True	k141_435286_length_8578_cov_98.7420_Ji64	86.26129999999999	83.3129	related				no_alignment
+vOTU0749	True	k141_570589_length_25745_cov_46.2594_S25	70.12049999999999	7.276870000000001	below_af				no_alignment
+vOTU0750	True				no_alignment				no_alignment
+vOTU0751	True				no_alignment				no_alignment
+vOTU0752	True	k141_1641495_length_12388_cov_10.6229_S45	83.93979999999999	55.998599999999996	related				no_alignment
+vOTU0753	True				no_alignment				no_alignment
+vOTU0754	True	k141_2044258_length_6854_cov_8.0000_nx12	82.8098	71.6596	related				no_alignment
+vOTU0755	True				no_alignment				no_alignment
+vOTU0756	True				no_alignment				no_alignment
+vOTU0757	True	k141_1122703_length_5791_cov_19.7658_GX7	83.48020000000001	9.61538	below_af				no_alignment
+vOTU0759	True				no_alignment				no_alignment
+vOTU0760	True				no_alignment				no_alignment
+vOTU0761	True				no_alignment				no_alignment
+vOTU0762	True				no_alignment				no_alignment
+vOTU0763	True				no_alignment				no_alignment
+vOTU0764	True				no_alignment				no_alignment
+vOTU0765	True				no_alignment				no_alignment
+vOTU0766	True				no_alignment				no_alignment
+vOTU0767	True				no_alignment				no_alignment
+vOTU0768	True	k141_1245521_length_13735_cov_7.0000_HuN7	78.2247	51.252900000000004	related				no_alignment
+vOTU0769	True				no_alignment				no_alignment
+vOTU0770	True	k141_1292248_length_18779_cov_9.0000_Ji64	80.0782	72.8974	related				no_alignment
+vOTU0771	True	k141_2459651_length_7665_cov_7.0000_S25	76.2706	50.837500000000006	related				no_alignment
+vOTU0773	True				no_alignment				no_alignment
+vOTU0775	True				no_alignment				no_alignment
+vOTU0776	True				no_alignment				no_alignment
+vOTU0777	True				no_alignment				no_alignment
+vOTU0778	True				no_alignment				no_alignment
+vOTU0779	True				no_alignment				no_alignment
+vOTU0780	True				no_alignment				no_alignment
+vOTU0781	True				no_alignment				no_alignment
+vOTU0782	True				no_alignment				no_alignment
+vOTU0783	True				no_alignment				no_alignment
+vOTU0784	True	k141_720374_length_8474_cov_19.3558_GX7	75.1497	11.9907	below_af				no_alignment
+vOTU0785	True	k141_235525_length_11309_cov_16.3733_WA10	74.8899	4.5781	below_af				no_alignment
+vOTU0786	True				no_alignment				no_alignment
+vOTU0787	True				no_alignment				no_alignment
+vOTU0788	True				no_alignment				no_alignment
+vOTU0789	True	k141_2082718_length_14112_cov_28.2308_H26	80.02359999999999	45.721000000000004	below_af				no_alignment
+vOTU0790	True	k141_20905_length_8016_cov_25.9148_Ji64	82.6701	63.723	related				no_alignment
+vOTU0791	True				no_alignment				no_alignment
+vOTU0792	True				no_alignment				no_alignment
+vOTU0794	True				no_alignment				no_alignment
+vOTU0795	True				no_alignment				no_alignment
+vOTU0796	True				no_alignment				no_alignment
+vOTU0798	True				no_alignment				no_alignment
+vOTU0799	True				no_alignment				no_alignment
+vOTU0800	True				no_alignment				no_alignment
+vOTU0801	True				no_alignment				no_alignment
+vOTU0802	True				no_alignment				no_alignment
+vOTU0803	True				no_alignment				no_alignment
+vOTU0804	True				no_alignment				no_alignment
+vOTU0805	True	k141_673172_length_43897_cov_35.1830_S25	91.41120000000001	98.09750000000001	related				no_alignment
+vOTU0806	True				no_alignment				no_alignment
+vOTU0807	True				no_alignment				no_alignment
+vOTU0808	True				no_alignment				no_alignment
+vOTU0809	True				no_alignment				no_alignment
+vOTU0810	True				no_alignment				no_alignment
+vOTU0811	True	k141_403375_length_9652_cov_28.6949_Ji53	73.7207	20.9408	below_af				no_alignment
+vOTU0812	True				no_alignment				no_alignment
+vOTU0813	True				no_alignment				no_alignment
+vOTU0814	True				no_alignment				no_alignment
+vOTU0815	True	k141_693032_length_9962_cov_9.9908_H26	79.8857	82.8145	related				no_alignment
+vOTU0816	True				no_alignment				no_alignment
+vOTU0817	True				no_alignment				no_alignment
+vOTU0818	True				no_alignment				no_alignment
+vOTU0819	True				no_alignment				no_alignment
+vOTU0820	True				no_alignment				no_alignment
+vOTU0821	True	k141_851953_length_11592_cov_12.0000_Ji19	72.4513	57.1194	related				no_alignment
+vOTU0822	True				no_alignment				no_alignment
+vOTU0823	True				no_alignment				no_alignment
+vOTU0824	True				no_alignment				no_alignment
+vOTU0826	True	k141_80668_length_6825_cov_10.0000_H26	74.0473	48.160399999999996	below_af				no_alignment
+vOTU0827	True	k141_975105_length_6852_cov_19.9984_GS41	76.9363	63.834500000000006	related				no_alignment
+vOTU0828	True				no_alignment				no_alignment
+vOTU0829	True				no_alignment				no_alignment
+vOTU0830	True				no_alignment				no_alignment
+vOTU0831	True	k141_485177_length_6762_cov_68.0000_H28	81.1821	69.2548	related				no_alignment
+vOTU0832	True	k141_1496246_length_13500_cov_80.8257_Ji64	89.4146	99.7246	related				no_alignment
+vOTU0833	True	k141_1345178_length_9956_cov_26.4065_Ji85	92.4187	95.4454	related				no_alignment
+vOTU0834	True				no_alignment				no_alignment
+vOTU0835	True	k141_1214883_length_6629_cov_107.3417_GX4	77.2622	12.2054	below_af				no_alignment
+vOTU0836	True				no_alignment				no_alignment
+vOTU0837	True				no_alignment				no_alignment
+vOTU0838	True				no_alignment				no_alignment
+vOTU0839	True				no_alignment				no_alignment
+vOTU0840	True				no_alignment				no_alignment
+vOTU0841	True				no_alignment				no_alignment
+vOTU0842	True	k141_1207307_length_56970_cov_55.0223_GS41	82.0024	62.2057	related				no_alignment
+vOTU0844	True				no_alignment				no_alignment
+vOTU0845	True				no_alignment				no_alignment
+vOTU0846	True				no_alignment				no_alignment
+vOTU0848	True	k141_2825648_length_7492_cov_10.4602_S25	83.7007	83.6624	related				no_alignment
+vOTU0850	True				no_alignment				no_alignment
+vOTU0851	True				no_alignment				no_alignment
+vOTU0852	True				no_alignment				no_alignment
+vOTU0853	True				no_alignment				no_alignment
+vOTU0854	True				no_alignment				no_alignment
+vOTU0855	True				no_alignment				no_alignment
+vOTU0856	True				no_alignment				no_alignment
+vOTU0857	True	k141_1263350_length_18619_cov_295.7870_S31	80.6969	80.6935	related				no_alignment
+vOTU0858	True				no_alignment				no_alignment
+vOTU0859	True				no_alignment				no_alignment
+vOTU0860	True				no_alignment				no_alignment
+vOTU0861	True				no_alignment				no_alignment
+vOTU0862	True	k141_1593001_length_5429_cov_8.0000_GX7	79.1223	59.167899999999996	related				no_alignment
+vOTU0863	True				no_alignment				no_alignment
+vOTU0864	True				no_alignment				no_alignment
+vOTU0865	True				no_alignment				no_alignment
+vOTU0866	True				no_alignment				no_alignment
+vOTU0867	True				no_alignment				no_alignment
+vOTU0868	True				no_alignment				no_alignment
+vOTU0869	True				no_alignment				no_alignment
+vOTU0870	True				no_alignment				no_alignment
+vOTU0871	True				no_alignment				no_alignment
+vOTU0873	True				no_alignment				no_alignment
+vOTU0874	True				no_alignment				no_alignment
+vOTU0876	True				no_alignment				no_alignment
+vOTU0877	True				no_alignment				no_alignment
+vOTU0878	True	k141_2296932_length_14500_cov_109.2431_Ji64	76.2043	57.18919999999999	related				no_alignment
+vOTU0879	True				no_alignment				no_alignment
+vOTU0880	True				no_alignment				no_alignment
+vOTU0881	True	k141_613201_length_5637_cov_8.0000_GX7	81.8333	69.0176	related				no_alignment
+vOTU0882	True	k141_1840684_length_11019_cov_8.0000_B46	78.5362	73.6993	related				no_alignment
+vOTU0883	True				no_alignment				no_alignment
+vOTU0884	True	k141_1002356_length_5725_cov_22.8807_shx23	78.5296	35.937200000000004	below_af				no_alignment
+vOTU0886	True	k141_767909_length_33020_cov_40.3519_Ji64	75.28960000000001	9.92527	below_af				no_alignment
+vOTU0887	True				no_alignment				no_alignment
+vOTU0888	True				no_alignment				no_alignment
+vOTU0889	True				no_alignment				no_alignment
+vOTU0890	True	k141_349415_length_8875_cov_9.7762_nx12	77.35340000000001	71.308	related				no_alignment
+vOTU0891	True	k141_760725_length_12444_cov_8.0000_H26	88.6099	93.99459999999999	related				no_alignment
+vOTU0892	True				no_alignment				no_alignment
+vOTU0893	True				no_alignment				no_alignment
+vOTU0894	True	k141_801463_length_12763_cov_67.4183_Ji19	92.2059	92.96560000000001	related				no_alignment
+vOTU0895	True				no_alignment				no_alignment
+vOTU0896	True	k141_1906179_length_17591_cov_20.8202_S25	77.5	11.5407	below_af				no_alignment
+vOTU0897	True				no_alignment				no_alignment
+vOTU0899	True				no_alignment				no_alignment
+vOTU0900	True	k141_465480_length_40390_cov_15.0000_Ji53	80.1669	51.0058	related				no_alignment
+vOTU0901	True	k141_429097_length_6962_cov_111.2108_Ji53	75.4668	53.51129999999999	related				no_alignment
+vOTU0902	True				no_alignment				no_alignment
+vOTU0903	True	k141_1808183_length_39604_cov_18.0005_Ji64	76.4853	38.780300000000004	below_af				no_alignment
+vOTU0904	True	k141_1312127_length_15064_cov_12.0000_Ji64	86.7309	52.2666	related				no_alignment
+vOTU0905	True				no_alignment				no_alignment
+vOTU0906	True	k141_1688826_length_13470_cov_11.2657_GX7	77.6637	69.845	related				no_alignment
+vOTU0907	True	k141_727671_length_50600_cov_23.4544_S24	78.2535	34.3992	below_af				no_alignment
+vOTU0908	True				no_alignment				no_alignment
+vOTU0909	True				no_alignment				no_alignment
+vOTU0910	True	k141_62749_length_9809_cov_46.2391_H26	72.4303	22.703400000000002	below_af				no_alignment
+vOTU0911	True				no_alignment				no_alignment
+vOTU0912	True	k141_877632_length_8654_cov_7.0000_Ji85	93.8874	92.8655	related				no_alignment
+vOTU0913	True	k141_1339514_length_5718_cov_35.0224_Ji64	74.5797	50.612500000000004	related				no_alignment
+vOTU0914	True				no_alignment				no_alignment
+vOTU0915	True	k141_627471_length_10012_cov_9.0000_nx12	91.0651	87.622	related				no_alignment
+vOTU0916	True				no_alignment				no_alignment
+vOTU0917	True				no_alignment				no_alignment
+vOTU0918	True	k141_1597724_length_7560_cov_10.2388_GX10	79.3875	19.166800000000002	below_af				no_alignment
+vOTU0919	True				no_alignment				no_alignment
+vOTU0920	True	k141_1319221_length_8855_cov_8.0000_S31	80.6277	50.5484	related				no_alignment
+vOTU0921	True				no_alignment				no_alignment
+vOTU0922	True				no_alignment				no_alignment
+vOTU0923	True	k141_1230473_length_7942_cov_20.0581_GX4	80.1092	57.470600000000005	related				no_alignment
+vOTU0924	True				no_alignment				no_alignment
+vOTU0925	True				no_alignment				no_alignment
+vOTU0926	True				no_alignment				no_alignment
+vOTU0927	True				no_alignment				no_alignment
+vOTU0928	True	k141_1571115_length_18668_cov_12.9872_Ji64	80.496	70.5663	related				no_alignment
+vOTU0929	True				no_alignment				no_alignment
+vOTU0930	True				no_alignment				no_alignment
+vOTU0931	True	k141_673172_length_43897_cov_35.1830_S25	90.0835	99.1332	related				no_alignment
+vOTU0932	True	k141_1561200_length_5808_cov_6.0000_S51	79.2507	75.5468	related				no_alignment
+vOTU0933	True				no_alignment				no_alignment
+vOTU0934	True				no_alignment				no_alignment
+vOTU0935	True				no_alignment				no_alignment
+vOTU0937	True	k141_646163_length_10219_cov_10.0000_H25	76.2336	58.896800000000006	related				no_alignment
+vOTU0938	True				no_alignment				no_alignment
+vOTU0939	True				no_alignment				no_alignment
+vOTU0940	True				no_alignment				no_alignment
+vOTU0941	True				no_alignment				no_alignment
+vOTU0942	True				no_alignment				no_alignment
+vOTU0943	True				no_alignment				no_alignment
+vOTU0944	True				no_alignment				no_alignment
+vOTU0946	True				no_alignment				no_alignment
+vOTU0947	True	k141_2255817_length_5115_cov_120.9154_Ji85	80.39460000000001	53.82019999999999	related				no_alignment
+vOTU0948	True				no_alignment				no_alignment
+vOTU0949	True				no_alignment				no_alignment
+vOTU0950	True	k141_486990_length_44319_cov_11.0000_Ji64	72.82610000000001	34.765299999999996	below_af				no_alignment
+vOTU0951	True				no_alignment				no_alignment
+vOTU0952	True				no_alignment				no_alignment
+vOTU0953	True	k141_159567_length_34993_cov_30.7371_S50	77.5686	50.7463	related				no_alignment
+vOTU0954	True				no_alignment				no_alignment
+vOTU0955	True				no_alignment				no_alignment
+vOTU0956	True				no_alignment				no_alignment
+vOTU0957	True				no_alignment				no_alignment
+vOTU0958	True				no_alignment				no_alignment
+vOTU0959	True				no_alignment				no_alignment
+vOTU0960	True				no_alignment				no_alignment
+vOTU0962	True				no_alignment				no_alignment
+vOTU0963	False				no_alignment				no_alignment
+vOTU0964	False				no_alignment				no_alignment
+vOTU0965	False	k141_233864_length_5119_cov_106.8423_Ji53	77.6844	52.3819	related				no_alignment
+vOTU0966	False				no_alignment				no_alignment
+vOTU0967	False	k141_1021326_length_7925_cov_78.0627_nx12	92.715	47.2862	below_af				no_alignment
+vOTU0968	False				no_alignment				no_alignment
+vOTU0969	False				no_alignment				no_alignment
+vOTU0970	False	k141_363674_length_6405_cov_22.7779_GX7	74.2731	45.564	below_af				no_alignment
+vOTU0971	False				no_alignment				no_alignment
+vOTU0972	False				no_alignment				no_alignment
+vOTU0973	False				no_alignment				no_alignment
+vOTU0974	False	k141_1799372_length_9524_cov_13.3708_GU4	71.2288	20.116600000000002	below_af				no_alignment
+vOTU0975	False				no_alignment				no_alignment
+vOTU0976	False				no_alignment				no_alignment
+vOTU0977	False				no_alignment				no_alignment
+vOTU0978	False				no_alignment				no_alignment
+vOTU0979	False				no_alignment				no_alignment
+vOTU0981	False				no_alignment				no_alignment
+vOTU0983	False				no_alignment				no_alignment
+vOTU0984	False				no_alignment				no_alignment
+vOTU0985	False	k141_875657_length_100020_cov_18.0013_JIN13|provirus_1_84146	78.92620000000001	30.161900000000003	below_af				no_alignment
+vOTU0986	False	k141_2911913_length_60560_cov_20.0003_SD5	71.8964	26.5897	below_af				no_alignment
+vOTU0987	False				no_alignment				no_alignment
+vOTU0988	False				no_alignment				no_alignment
+vOTU0990	False				no_alignment				no_alignment
+vOTU0991	False				no_alignment				no_alignment
+vOTU0992	False				no_alignment				no_alignment
+vOTU0993	False	k141_2735430_length_26360_cov_12.6019_GS37	79.745	55.7813	related				no_alignment
+vOTU0994	False				no_alignment				no_alignment
+vOTU0995	False				no_alignment				no_alignment
+vOTU0996	False				no_alignment				no_alignment
+vOTU0998	False				no_alignment				no_alignment
+vOTU0999	False				no_alignment				no_alignment
+vOTU1000	False				no_alignment				no_alignment
+vOTU1001	False				no_alignment				no_alignment
+vOTU1002	False				no_alignment				no_alignment
+vOTU1003	False				no_alignment				no_alignment
+vOTU1005	False				no_alignment				no_alignment
+vOTU1006	False				no_alignment				no_alignment
+vOTU1007	False	k141_1799970_length_43194_cov_20.0005_Ji64	80.66929999999999	57.4438	related				no_alignment
+vOTU1008	False				no_alignment				no_alignment
+vOTU1009	False				no_alignment				no_alignment
+vOTU1011	False				no_alignment				no_alignment
+vOTU1012	False	k141_727671_length_50600_cov_23.4544_S24	77.7778	55.3392	related				no_alignment
+vOTU1014	False				no_alignment				no_alignment
+vOTU1015	False				no_alignment				no_alignment
+vOTU1016	False	k141_649411_length_5054_cov_8.0000_WA34	77.92569999999999	54.72280000000001	related				no_alignment
+vOTU1018	False				no_alignment				no_alignment
+vOTU1019	False				no_alignment				no_alignment
+vOTU1020	False				no_alignment				no_alignment
+vOTU1021	False	k141_1574676_length_39858_cov_12.0003_CQ2	78.0764	58.177299999999995	related				no_alignment
+vOTU1023	False				no_alignment				no_alignment
+vOTU1024	False				no_alignment				no_alignment
+vOTU1025	False				no_alignment				no_alignment
+vOTU1027	False				no_alignment				no_alignment
+vOTU1028	False				no_alignment				no_alignment
+vOTU1029	False				no_alignment				no_alignment
+vOTU1030	False				no_alignment				no_alignment
+vOTU1032	False	k141_121907_length_10436_cov_9.4987_HuN7	77.20129999999999	27.4307	below_af				no_alignment
+vOTU1033	False				no_alignment				no_alignment
+vOTU1034	False				no_alignment				no_alignment
+vOTU1035	False				no_alignment				no_alignment
+vOTU1036	False				no_alignment				no_alignment
+vOTU1037	False				no_alignment				no_alignment
+vOTU1038	False	k141_2458974_length_6728_cov_9.0000_GU4	75.93180000000001	64.7315	related				no_alignment
+vOTU1039	False	k141_1117436_length_23162_cov_10.9404_H26	73.4861	50.758	related				no_alignment
+vOTU1040	False				no_alignment				no_alignment
+vOTU1041	False	k141_2433120_length_28302_cov_59.6940_GX7	78.5613	73.3943	related				no_alignment
+vOTU1042	False				no_alignment				no_alignment
+vOTU1043	False				no_alignment				no_alignment
+vOTU1044	False				no_alignment				no_alignment
+vOTU1045	False				no_alignment				no_alignment
+vOTU1046	False	k141_433385_length_19620_cov_19.4891_Ji64	81.8871	85.3003	related				no_alignment
+vOTU1047	False				no_alignment				no_alignment
+vOTU1048	False	k141_1107900_length_62228_cov_27.1956_Ji64	91.2715	91.1083	related				no_alignment
+vOTU1049	False				no_alignment				no_alignment
+vOTU1050	False				no_alignment				no_alignment
+vOTU1051	False				no_alignment				no_alignment
+vOTU1052	False				no_alignment				no_alignment
+vOTU1053	False				no_alignment				no_alignment
+vOTU1054	False				no_alignment				no_alignment
+vOTU1055	False				no_alignment				no_alignment
+vOTU1056	False				no_alignment				no_alignment
+vOTU1057	False				no_alignment				no_alignment
+vOTU1059	False	k141_189202_length_9701_cov_16.8962_Ji64	76.7136	51.4166	related				no_alignment
+vOTU1060	False				no_alignment				no_alignment
+vOTU1061	False				no_alignment				no_alignment
+vOTU1062	False	k141_2305617_length_16709_cov_16.4743_GX7	81.41239999999999	88.8562	related				no_alignment
+vOTU1063	False				no_alignment				no_alignment
+vOTU1065	False	k141_12014_length_6507_cov_8.0000_nx4	91.7174	96.65899999999999	related				no_alignment
+vOTU1066	False	k141_1037226_length_31883_cov_16.0088_GS41	79.3963	48.106100000000005	below_af				no_alignment
+vOTU1067	False				no_alignment				no_alignment
+vOTU1069	False	k141_706978_length_31531_cov_15.5150_H25	80.612	73.8387	related				no_alignment
+vOTU1070	False	k141_2308547_length_6017_cov_9.0000_Ji19	87.7524	66.0752	related				no_alignment
+vOTU1071	False				no_alignment				no_alignment
+vOTU1072	False				no_alignment				no_alignment
+vOTU1073	False	k141_1639751_length_6050_cov_12.0000_Ji19	77.0934	52.571400000000004	related				no_alignment
+vOTU1074	False	k141_467716_length_6784_cov_16.2433_GD11	80.7921	12.3543	below_af				no_alignment
+vOTU1075	False				no_alignment				no_alignment
+vOTU1076	False				no_alignment				no_alignment
+vOTU1077	False	k141_1067608_length_27142_cov_9.9407_H25	82.3584	92.0891	related				no_alignment
+vOTU1078	False				no_alignment				no_alignment
+vOTU1079	False				no_alignment				no_alignment
+vOTU1080	False	k141_1664425_length_5009_cov_7.0000_GS57	75.13159999999999	16.1462	below_af				no_alignment
+vOTU1081	False				no_alignment				no_alignment
+vOTU1082	False	k141_1174234_length_5147_cov_8.0000_GX7	89.60040000000001	93.6224	related				no_alignment
+vOTU1083	False				no_alignment				no_alignment
+vOTU1084	False				no_alignment				no_alignment
+vOTU1085	False	k141_465480_length_40390_cov_15.0000_Ji53	82.2962	68.5142	related				no_alignment
+vOTU1086	False	k141_243342_length_28161_cov_32.6663_GX7	78.18119999999999	60.4904	related				no_alignment
+vOTU1088	False	k141_1169722_length_37856_cov_36.5966_Ji64	85.8028	82.6365	related				no_alignment
+vOTU1089	False				no_alignment				no_alignment
+vOTU1091	False	k141_1353591_length_6351_cov_22.0000_HuN7	84.9918	26.179799999999997	below_af				no_alignment
+vOTU1093	False	k141_221027_length_7116_cov_11.0000_Ji64	84.5916	96.8363	related				no_alignment
+vOTU1094	False	k141_674631_length_7633_cov_14.9664_Ji64	83.0357	70.3252	related				no_alignment
+vOTU1096	False				no_alignment				no_alignment
+vOTU1098	False				no_alignment				no_alignment
+vOTU1099	False				no_alignment				no_alignment
+vOTU1100	False				no_alignment				no_alignment
+vOTU1101	False				no_alignment				no_alignment
+vOTU1102	False				no_alignment				no_alignment
+vOTU1103	False				no_alignment				no_alignment
+vOTU1104	False				no_alignment				no_alignment
+vOTU1105	False				no_alignment				no_alignment
+vOTU1107	False				no_alignment				no_alignment
+vOTU1108	False				no_alignment				no_alignment
+vOTU1109	False				no_alignment				no_alignment
+vOTU1110	False				no_alignment				no_alignment
+vOTU1111	False				no_alignment				no_alignment
+vOTU1112	False	k141_500379_length_24533_cov_44.0987_HuN7	75.9931	24.913899999999998	below_af				no_alignment
+vOTU1113	False	k141_1799970_length_43194_cov_20.0005_Ji64	84.0307	92.5958	related				no_alignment
+vOTU1114	False	k141_1480_length_41639_cov_37.1693_GX7	81.9068	50.8073	related				no_alignment
+vOTU1115	False				no_alignment				no_alignment
+vOTU1116	False				no_alignment				no_alignment
+vOTU1117	False	k141_1466940_length_6432_cov_24.6907_nx4	79.7521	26.0832	below_af				no_alignment
+vOTU1118	False	k141_518541_length_9129_cov_56.3293_S25	90.9562	100.0	related				no_alignment
+vOTU1119	False				no_alignment				no_alignment
+vOTU1120	False				no_alignment				no_alignment
+vOTU1122	False				no_alignment				no_alignment
+vOTU1123	False				no_alignment				no_alignment
+vOTU1124	False				no_alignment				no_alignment
+vOTU1125	False				no_alignment				no_alignment
+vOTU1126	False				no_alignment				no_alignment
+vOTU1127	False				no_alignment				no_alignment
+vOTU1128	False				no_alignment				no_alignment
+vOTU1129	False				no_alignment				no_alignment
+vOTU1130	False				no_alignment				no_alignment
+vOTU1131	False				no_alignment				no_alignment
+vOTU1132	False	k141_1597081_length_18144_cov_10.9878_Ji64	78.7908	66.5073	related				no_alignment
+vOTU1133	False				no_alignment				no_alignment
+vOTU1134	False	k141_1608670_length_11875_cov_149.1218_GU4	75.1658	52.469	related				no_alignment
+vOTU1135	False				no_alignment				no_alignment
+vOTU1136	False				no_alignment				no_alignment
+vOTU1137	False	k141_2426852_length_5253_cov_279.5567_S25	85.7878	64.55199999999999	related				no_alignment
+vOTU1138	False				no_alignment				no_alignment
+vOTU1139	False	k141_21458_length_36020_cov_79.3770_nx12	72.2924	32.860299999999995	below_af				no_alignment
+vOTU1140	False	k141_1989706_length_8015_cov_7.0000_H21	89.5861	100.0	related				no_alignment
+vOTU1141	False	k141_1623569_length_35672_cov_30.0252_HuN7	91.3898	96.679	related				no_alignment
+vOTU1142	False	k141_128630_length_33116_cov_45.8578_B46	86.1244	91.3262	related				no_alignment
+vOTU1143	False	k141_871799_length_19389_cov_8.0000_SD40	82.38210000000001	8.80682	below_af	H14R202um_2022_vibrant_megahit_k141_823668_flag=0_multi=125.6658_len=5721	85.7778	10.533199999999999	below_af
+vOTU1144	False				no_alignment				no_alignment
+vOTU1145	False				no_alignment				no_alignment
+vOTU1146	False				no_alignment				no_alignment
+vOTU1148	False				no_alignment				no_alignment
+vOTU1149	False				no_alignment				no_alignment
+vOTU1150	False	k141_1285700_length_23024_cov_11.0000_Ji64	87.4723	39.500800000000005	below_af				no_alignment
+vOTU1151	False				no_alignment				no_alignment
+vOTU1152	False				no_alignment				no_alignment
+vOTU1153	False	k141_433385_length_19620_cov_19.4891_Ji64	71.02619999999999	38.513799999999996	below_af				no_alignment
+vOTU1154	False				no_alignment				no_alignment
+vOTU1155	False				no_alignment				no_alignment
+vOTU1156	False				no_alignment				no_alignment
+vOTU1157	False				no_alignment				no_alignment
+vOTU1158	False				no_alignment				no_alignment
+vOTU1159	False				no_alignment				no_alignment
+vOTU1160	False				no_alignment				no_alignment
+vOTU1161	False				no_alignment				no_alignment
+vOTU1162	False				no_alignment				no_alignment
+vOTU1163	False				no_alignment				no_alignment
+vOTU1164	False				no_alignment				no_alignment
+vOTU1165	False				no_alignment				no_alignment
+vOTU1166	False				no_alignment				no_alignment
+vOTU1167	False				no_alignment				no_alignment
+vOTU1168	False				no_alignment				no_alignment
+vOTU1169	False	k141_1767690_length_18885_cov_15.3528_S31	83.6842	84.0708	related				no_alignment
+vOTU1170	False				no_alignment				no_alignment
+vOTU1171	False	k141_2049491_length_6202_cov_12.0000_nx4	89.3204	3.78486	below_af				no_alignment
+vOTU1172	False	k141_1905633_length_8173_cov_178.5961_GU4	75.91940000000001	25.282300000000003	below_af				no_alignment
+vOTU1173	False				no_alignment				no_alignment
+vOTU1174	False				no_alignment				no_alignment
+vOTU1175	False	k141_1406046_length_7431_cov_7.0000_GX7	82.8398	26.4686	below_af				no_alignment
+vOTU1176	False				no_alignment				no_alignment
+vOTU1177	False	k141_1523405_length_5120_cov_14.7210_Ji85	89.9119	93.3348	related				no_alignment
+vOTU1178	False	k141_2166361_length_40634_cov_58.6278_S31	77.02250000000001	79.1287	related				no_alignment
+vOTU1179	False				no_alignment				no_alignment
+vOTU1180	False				no_alignment				no_alignment
+vOTU1181	False	k141_1069190_length_8057_cov_7.0000_GX7	78.4567	53.825599999999994	related				no_alignment
+vOTU1182	False				no_alignment				no_alignment
+vOTU1183	False	k141_465480_length_40390_cov_15.0000_Ji53	82.17790000000001	70.372	related				no_alignment
+vOTU1184	False	k141_885124_length_7337_cov_9.4311_GX7	77.3771	76.6266	related				no_alignment
+vOTU1185	False				no_alignment				no_alignment
+vOTU1186	False				no_alignment				no_alignment
+vOTU1187	False				no_alignment				no_alignment
+vOTU1188	False				no_alignment				no_alignment
+vOTU1189	False				no_alignment				no_alignment
+vOTU1190	False	k141_1496246_length_13500_cov_80.8257_Ji64	77.2822	43.0549	below_af				no_alignment
+vOTU1191	False				no_alignment				no_alignment
+vOTU1192	False	k141_665349_length_5922_cov_18.7743_S45	85.9774	78.2842	related				no_alignment
+vOTU1193	False				no_alignment				no_alignment
+vOTU1194	False				no_alignment				no_alignment
+vOTU1195	False				no_alignment				no_alignment
+vOTU1196	False	k141_1983319_length_12150_cov_188.0000_Ji64	77.34440000000001	75.19590000000001	related				no_alignment
+vOTU1198	False				no_alignment				no_alignment
+vOTU1200	False	k141_996839_length_7320_cov_7.0000_nx12	81.6112	89.5787	related				no_alignment
+vOTU1202	False				no_alignment				no_alignment
+vOTU1203	False	k141_438793_length_11798_cov_213.3069_S25	84.6552	91.17450000000001	related				no_alignment
+vOTU1204	False				no_alignment				no_alignment
+vOTU1205	False				no_alignment				no_alignment
+vOTU1206	False				no_alignment				no_alignment
+vOTU1207	False				no_alignment				no_alignment
+vOTU1208	False				no_alignment				no_alignment
+vOTU1209	False	k141_1176634_length_9835_cov_11.2626_H21	76.5509	54.4717	related				no_alignment
+vOTU1211	False				no_alignment				no_alignment
+vOTU1212	False	k141_1668482_length_24541_cov_15.0000_B46	79.48809999999999	66.0952	related				no_alignment
+vOTU1213	False				no_alignment				no_alignment
+vOTU1214	False				no_alignment				no_alignment
+vOTU1215	False				no_alignment				no_alignment
+vOTU1216	False				no_alignment				no_alignment
+vOTU1217	False				no_alignment				no_alignment
+vOTU1218	False	k141_508975_length_37215_cov_12.9932_xin22	87.946	70.4165	related				no_alignment
+vOTU1219	False	k141_674027_length_8455_cov_10.0000_M6	76.558	54.868700000000004	related				no_alignment
+vOTU1221	False				no_alignment				no_alignment
+vOTU1223	False				no_alignment				no_alignment
+vOTU1224	False	k141_1561059_length_5130_cov_8.0000_H25	83.61110000000001	40.862700000000004	below_af				no_alignment
+vOTU1225	False	k141_518541_length_9129_cov_56.3293_S25	94.3073	90.16579999999999	related				no_alignment
+vOTU1226	False	k141_388143_length_6068_cov_21.0000_S31	77.8732	47.6374	below_af				no_alignment
+vOTU1227	False				no_alignment				no_alignment
+vOTU1228	False	k141_1167894_length_18940_cov_9.0000_CQ2	77.52289999999999	4.9522900000000005	below_af				no_alignment
+vOTU1229	False				no_alignment				no_alignment
+vOTU1230	False				no_alignment				no_alignment
+vOTU1231	False				no_alignment				no_alignment
+vOTU1232	False				no_alignment				no_alignment
+vOTU1233	False				no_alignment				no_alignment
+vOTU1234	False	k141_570589_length_25745_cov_46.2594_S25	85.617	53.518600000000006	related				no_alignment
+vOTU1235	False	k141_208451_length_10680_cov_123.7436_B40	77.5342	80.0	related				no_alignment
+vOTU1236	False				no_alignment				no_alignment
+vOTU1237	False	k141_55980_length_14904_cov_8.0000_Ji64	77.1429	30.2968	below_af				no_alignment
+vOTU1238	False	k141_209130_length_5426_cov_6.9217_S45	83.265	66.4384	related				no_alignment
+vOTU1239	False				no_alignment				no_alignment
+vOTU1241	False	k141_237499_length_8248_cov_19.5743_WA10	81.6598	77.069	related				no_alignment
+vOTU1242	False				no_alignment				no_alignment
+vOTU1243	False	k141_1030354_length_10518_cov_59.1395_S31	85.1453	91.3292	related				no_alignment
+vOTU1244	False				no_alignment				no_alignment
+vOTU1245	False				no_alignment				no_alignment
+vOTU1246	False				no_alignment				no_alignment
+vOTU1247	False	k141_83681_length_5764_cov_26.4177_GX7	86.19069999999999	53.870799999999996	related				no_alignment
+vOTU1248	False				no_alignment				no_alignment
+vOTU1249	False				no_alignment				no_alignment
+vOTU1250	False				no_alignment				no_alignment
+vOTU1251	False	k141_467933_length_19071_cov_166.3161_HuN7	77.8924	51.229	related				no_alignment
+vOTU1252	False				no_alignment				no_alignment
+vOTU1253	False				no_alignment				no_alignment
+vOTU1255	False				no_alignment				no_alignment
+vOTU1256	False				no_alignment				no_alignment
+vOTU1257	False	k141_841467_length_8132_cov_82.0000_S6	85.5769	13.1046	below_af				no_alignment
+vOTU1258	False	k141_2083001_length_6512_cov_20.9576_H2	91.649	24.654400000000003	below_af				no_alignment
+vOTU1259	False	k141_1637646_length_8307_cov_16.5636_JX15	87.6601	68.341	related				no_alignment
+vOTU1260	False	k141_1258176_length_14539_cov_7.8094_S25	89.47739999999999	98.8469	related				no_alignment
+vOTU1261	False	k141_359773_length_64885_cov_78.8344_S21	74.0061	7.55022	below_af				no_alignment
+vOTU1262	False				no_alignment				no_alignment
+vOTU1265	False	k141_978291_length_6188_cov_27.0000_Ji85	90.1586	86.0481	related				no_alignment
+vOTU1266	False				no_alignment				no_alignment
+vOTU1267	False				no_alignment				no_alignment
+vOTU1268	False				no_alignment				no_alignment
+vOTU1269	False				no_alignment				no_alignment
+vOTU1270	False	k141_1722643_length_6146_cov_7.0000_H26	80.73949999999999	80.8575	related				no_alignment
+vOTU1272	False				no_alignment				no_alignment
+vOTU1273	False				no_alignment				no_alignment
+vOTU1274	False				no_alignment				no_alignment
+vOTU1275	False				no_alignment				no_alignment
+vOTU1276	False	k141_4082_length_24028_cov_19.1075_H25	79.12700000000001	58.495799999999996	related				no_alignment
+vOTU1277	False				no_alignment				no_alignment
+vOTU1278	False				no_alignment				no_alignment
+vOTU1279	False				no_alignment				no_alignment
+vOTU1280	False				no_alignment				no_alignment
+vOTU1281	False				no_alignment				no_alignment
+vOTU1282	False				no_alignment				no_alignment
+vOTU1283	False				no_alignment				no_alignment
+vOTU1284	False				no_alignment				no_alignment
+vOTU1285	False				no_alignment				no_alignment
+vOTU1286	False				no_alignment				no_alignment
+vOTU1287	False	k141_1650365_length_30623_cov_15.9481_GU12	73.75	13.0627	below_af				no_alignment
+vOTU1288	False				no_alignment				no_alignment
+vOTU1289	False				no_alignment				no_alignment
+vOTU1290	False				no_alignment				no_alignment
+vOTU1291	False				no_alignment				no_alignment
+vOTU1292	False				no_alignment				no_alignment
+vOTU1293	False				no_alignment				no_alignment
+vOTU1294	False	k141_1377479_length_60831_cov_18.5852_Ji19	79.785	67.4462	related				no_alignment
+vOTU1295	False				no_alignment				no_alignment
+vOTU1296	False				no_alignment				no_alignment
+vOTU1297	False				no_alignment				no_alignment
+vOTU1298	False	k141_1969883_length_5283_cov_159.1402_nx12	92.109	99.4845	related				no_alignment
+vOTU1299	False				no_alignment				no_alignment
+vOTU1300	False				no_alignment				no_alignment
+vOTU1301	False				no_alignment				no_alignment
+vOTU1302	False				no_alignment				no_alignment
+vOTU1303	False	k141_552464_length_16183_cov_15.0000_S50	74.2052	39.1315	below_af				no_alignment
+vOTU1304	False				no_alignment				no_alignment
+vOTU1305	False				no_alignment				no_alignment
+vOTU1306	False				no_alignment				no_alignment
+vOTU1307	False				no_alignment				no_alignment
+vOTU1308	False	k141_1422515_length_22845_cov_33.6991_Ji64	84.19640000000001	61.384499999999996	related				no_alignment
+vOTU1309	False				no_alignment				no_alignment
+vOTU1310	False				no_alignment				no_alignment
+vOTU1311	False	k141_109198_length_14621_cov_12.0000_Ji19	83.6057	93.73089999999999	related				no_alignment
+vOTU1312	False				no_alignment				no_alignment
+vOTU1313	False				no_alignment				no_alignment
+vOTU1314	False				no_alignment				no_alignment
+vOTU1315	False				no_alignment				no_alignment
+vOTU1317	False				no_alignment				no_alignment
+vOTU1318	False				no_alignment				no_alignment
+vOTU1319	False				no_alignment				no_alignment
+vOTU1320	False				no_alignment				no_alignment
+vOTU1322	False	k141_128630_length_33116_cov_45.8578_B46	88.3618	91.3136	related				no_alignment
+vOTU1323	False				no_alignment				no_alignment
+vOTU1324	False				no_alignment				no_alignment
+vOTU1325	False				no_alignment				no_alignment
+vOTU1326	False				no_alignment				no_alignment
+vOTU1327	False	k141_378648_length_29963_cov_29.3774_H25	81.0414	35.5145	below_af				no_alignment
+vOTU1329	False				no_alignment				no_alignment
+vOTU1330	False				no_alignment				no_alignment
+vOTU1331	False				no_alignment				no_alignment
+vOTU1332	False				no_alignment				no_alignment
+vOTU1333	False				no_alignment				no_alignment
+vOTU1334	False				no_alignment				no_alignment
+vOTU1335	False	k141_100525_length_28869_cov_51.3157_HuN7	80.8899	59.8858	related				no_alignment
+vOTU1336	False				no_alignment				no_alignment
+vOTU1337	False				no_alignment				no_alignment
+vOTU1338	False	k141_576438_length_6459_cov_17.4505_WA10	75.5145	33.6116	below_af				no_alignment
+vOTU1341	False				no_alignment				no_alignment
+vOTU1342	False	k141_1058386_length_14013_cov_81.2120_GU4	89.05720000000001	56.7878	related				no_alignment
+vOTU1343	False	k141_408407_length_73298_cov_39.2578_S21	82.4704	76.6252	related				no_alignment
+vOTU1344	False	k141_433385_length_19620_cov_19.4891_Ji64	79.7988	59.4355	related				no_alignment
+vOTU1345	False	k141_514939_length_31083_cov_16.4184_shx19	78.47319999999999	69.5527	related				no_alignment
+vOTU1346	False	k141_508975_length_37215_cov_12.9932_xin22	92.4408	63.6277	related				no_alignment
+vOTU1347	False				no_alignment				no_alignment
+vOTU1348	False				no_alignment				no_alignment
+vOTU1349	False				no_alignment				no_alignment
+vOTU1350	False				no_alignment				no_alignment
+vOTU1351	False				no_alignment				no_alignment
+vOTU1352	False				no_alignment				no_alignment
+vOTU1353	False	k141_359773_length_64885_cov_78.8344_S21	90.5697	99.03960000000001	related				no_alignment
+vOTU1354	False	k141_1392804_length_31467_cov_17.9865_GX7	86.4918	73.2821	related				no_alignment
+vOTU1355	False				no_alignment				no_alignment
+vOTU1356	False				no_alignment				no_alignment
+vOTU1357	False				no_alignment				no_alignment
+vOTU1358	False				no_alignment				no_alignment
+vOTU1359	False	k141_1902346_length_17380_cov_97.5240_GX7	80.0775	62.0491	related				no_alignment
+vOTU1360	False				no_alignment				no_alignment
+vOTU1361	False				no_alignment				no_alignment
+vOTU1363	False	k141_81036_length_156984_cov_37.7999_Ji64	80.8044	52.6594	related				no_alignment
+vOTU1364	False	k141_1959324_length_5243_cov_82.0000_GU4	75.4491	51.8055	related				no_alignment
+vOTU1365	False				no_alignment				no_alignment
+vOTU1366	False	k141_273070_length_11927_cov_56.4117_SH14	81.20490000000001	66.8758	related				no_alignment
+vOTU1367	False				no_alignment				no_alignment
+vOTU1368	False				no_alignment				no_alignment
+vOTU1369	False				no_alignment				no_alignment
+vOTU1370	False				no_alignment				no_alignment
+vOTU1371	False				no_alignment				no_alignment
+vOTU1372	False				no_alignment				no_alignment
+vOTU1373	False	k141_1392804_length_31467_cov_17.9865_GX7	89.2948	94.747	related				no_alignment
+vOTU1374	False				no_alignment				no_alignment
+vOTU1375	False				no_alignment				no_alignment
+vOTU1376	False	k141_2280961_length_7926_cov_12.0000_Ji64	97.37740000000001	99.8061	species				no_alignment
+vOTU1379	False				no_alignment				no_alignment
+vOTU1380	False				no_alignment				no_alignment
+vOTU1381	False	k141_2203278_length_6796_cov_180.0000_H25	76.6534	54.7376	related				no_alignment
+vOTU1382	False	k141_2483799_length_8301_cov_14.1995_H26	79.2199	36.162499999999994	below_af				no_alignment
+vOTU1383	False				no_alignment				no_alignment
+vOTU1384	False	k141_530406_length_10862_cov_72.7100_S25	87.6992	97.7367	related				no_alignment
+vOTU1385	False				no_alignment				no_alignment
+vOTU1386	False				no_alignment				no_alignment
+vOTU1387	False				no_alignment				no_alignment
+vOTU1389	False				no_alignment				no_alignment
+vOTU1390	False				no_alignment				no_alignment
+vOTU1392	False				no_alignment				no_alignment
+vOTU1393	False				no_alignment				no_alignment
+vOTU1395	False				no_alignment				no_alignment
+vOTU1396	False				no_alignment				no_alignment
+vOTU1398	False				no_alignment				no_alignment
+vOTU1400	False	k141_188521_length_5240_cov_7.0000_S31	74.44720000000001	19.9119	below_af				no_alignment
+vOTU1401	False				no_alignment				no_alignment
+vOTU1402	False				no_alignment				no_alignment
+vOTU1403	False	k141_1355701_length_11327_cov_97.0539_B40	80.6147	70.0685	related				no_alignment
+vOTU1404	False				no_alignment				no_alignment
+vOTU1405	False				no_alignment				no_alignment
+vOTU1406	False				no_alignment				no_alignment
+vOTU1407	False				no_alignment				no_alignment
+vOTU1409	False				no_alignment				no_alignment
+vOTU1410	False	k141_2454160_length_6226_cov_6.0000_GS37	79.1892	9.10657	below_af				no_alignment
+vOTU1411	False				no_alignment				no_alignment
+vOTU1412	False	k141_2345933_length_5743_cov_30.3392_shx23	77.6901	43.6977	below_af				no_alignment
+vOTU1413	False				no_alignment				no_alignment
+vOTU1414	False				no_alignment				no_alignment
+vOTU1415	False				no_alignment				no_alignment
+vOTU1416	False				no_alignment				no_alignment
+vOTU1417	False				no_alignment				no_alignment
+vOTU1418	False				no_alignment				no_alignment
+vOTU1419	False	k141_2020658_length_5404_cov_7.0156_Ji64	84.10640000000001	72.3772	related				no_alignment
+vOTU1420	False	k141_1639751_length_6437_cov_13.3116_GU12	83.4356	4.61842	below_af				no_alignment
+vOTU1422	False				no_alignment				no_alignment
+vOTU1423	False				no_alignment				no_alignment
+vOTU1424	False	k141_2559617_length_18156_cov_45.5712_S31	83.6001	88.0782	related				no_alignment
+vOTU1425	False				no_alignment				no_alignment
+vOTU1426	False				no_alignment				no_alignment
+vOTU1427	False				no_alignment				no_alignment
+vOTU1428	False				no_alignment				no_alignment
+vOTU1429	False				no_alignment				no_alignment
+vOTU1430	False				no_alignment				no_alignment
+vOTU1431	False				no_alignment				no_alignment
+vOTU1432	False				no_alignment				no_alignment
+vOTU1433	False				no_alignment				no_alignment
+vOTU1436	False	k141_2115175_length_23770_cov_85.0000_GX7	79.0146	54.5409	related				no_alignment
+vOTU1437	False				no_alignment				no_alignment
+vOTU1438	False	k141_181556_length_16829_cov_226.6909_JL27	77.2043	11.5758	below_af				no_alignment
+vOTU1439	False				no_alignment				no_alignment
+vOTU1440	False				no_alignment				no_alignment
+vOTU1441	False				no_alignment				no_alignment
+vOTU1442	False				no_alignment				no_alignment
+vOTU1443	False				no_alignment				no_alignment
+vOTU1444	False				no_alignment				no_alignment
+vOTU1445	False				no_alignment				no_alignment
+vOTU1446	False				no_alignment				no_alignment
+vOTU1448	False				no_alignment				no_alignment
+vOTU1449	False	k141_402476_length_21696_cov_7.9962_HuN7	77.7148	57.325	related				no_alignment
+vOTU1450	False				no_alignment				no_alignment
+vOTU1451	False				no_alignment				no_alignment
+vOTU1452	False	k141_129740_length_9050_cov_265.4638_HuN7	72.6336	27.85	below_af				no_alignment
+vOTU1453	False				no_alignment				no_alignment
+vOTU1455	False				no_alignment				no_alignment
+vOTU1456	False				no_alignment				no_alignment
+vOTU1457	False	k141_221027_length_7116_cov_11.0000_Ji64	77.2997	84.3132	related				no_alignment
+vOTU1458	False	k141_70089_length_12341_cov_143.6962_Ji64	87.5145	65.4991	related				no_alignment
+vOTU1459	False				no_alignment				no_alignment
+vOTU1460	False				no_alignment				no_alignment
+vOTU1461	False				no_alignment				no_alignment
+vOTU1462	False	k141_239017_length_6749_cov_33.0000_GS41	77.6631	82.54010000000001	related				no_alignment
+vOTU1463	False				no_alignment				no_alignment
+vOTU1464	False				no_alignment				no_alignment
+vOTU1465	False				no_alignment				no_alignment
+vOTU1466	False				no_alignment				no_alignment
+vOTU1467	False				no_alignment				no_alignment
+vOTU1468	False	k141_348712_length_38602_cov_56.4981_H21	89.0446	68.0643	related				no_alignment
+vOTU1469	False				no_alignment				no_alignment
+vOTU1470	False				no_alignment				no_alignment
+vOTU1471	False				no_alignment				no_alignment
+vOTU1472	False	k141_1571971_length_37900_cov_22.0389_CQ2	88.08500000000001	87.6006	related				no_alignment
+vOTU1473	False	k141_465480_length_40390_cov_15.0000_Ji53	82.807	71.6801	related				no_alignment
+vOTU1474	False	k141_397865_length_5293_cov_24.0000_GX7	74.4656	82.8133	related				no_alignment
+vOTU1475	False				no_alignment				no_alignment
+vOTU1476	False				no_alignment				no_alignment
+vOTU1477	False				no_alignment				no_alignment
+vOTU1478	False				no_alignment				no_alignment
+vOTU1480	False				no_alignment				no_alignment
+vOTU1481	False				no_alignment				no_alignment
+vOTU1482	False				no_alignment				no_alignment
+vOTU1483	False				no_alignment				no_alignment
+vOTU1484	False				no_alignment				no_alignment
+vOTU1485	False				no_alignment				no_alignment
+vOTU1486	False				no_alignment				no_alignment
+vOTU1488	False				no_alignment				no_alignment
+vOTU1489	False				no_alignment				no_alignment
+vOTU1491	False	k141_357411_length_7903_cov_6.1424_S45	77.7567	43.5443	below_af				no_alignment
+vOTU1492	False				no_alignment				no_alignment
+vOTU1493	False				no_alignment				no_alignment
+vOTU1494	False				no_alignment				no_alignment
+vOTU1495	False	k141_2296932_length_14500_cov_109.2431_Ji64	86.4892	100.0	related				no_alignment
+vOTU1497	False				no_alignment				no_alignment
+vOTU1498	False	k141_432978_length_7892_cov_7.0000_GX4	75.37310000000001	41.9142	below_af				no_alignment
+vOTU1499	False				no_alignment				no_alignment
+vOTU1501	False	k141_1245521_length_13735_cov_7.0000_HuN7	79.5077	41.2961	below_af				no_alignment
+vOTU1503	False				no_alignment				no_alignment
+vOTU1504	False				no_alignment				no_alignment
+vOTU1505	False				no_alignment				no_alignment
+vOTU1506	False	k141_1281790_length_5083_cov_9.0000_Ji19	76.5882	57.7982	related				no_alignment
+vOTU1507	False				no_alignment				no_alignment
+vOTU1508	False				no_alignment				no_alignment
+vOTU1510	False				no_alignment				no_alignment
+vOTU1511	False				no_alignment				no_alignment
+vOTU1512	False				no_alignment				no_alignment
+vOTU1513	False				no_alignment				no_alignment
+vOTU1514	False				no_alignment				no_alignment
+vOTU1516	False				no_alignment				no_alignment
+vOTU1517	False				no_alignment				no_alignment
+vOTU1518	False				no_alignment				no_alignment
+vOTU1519	False				no_alignment				no_alignment
+vOTU1520	False	k141_1680698_length_5520_cov_10.0000_Ji85	90.1725	78.7747	related				no_alignment
+vOTU1521	False				no_alignment				no_alignment
+vOTU1522	False				no_alignment				no_alignment
+vOTU1523	False				no_alignment				no_alignment
+vOTU1524	False	k141_44555_length_6200_cov_108.0167_Ji64	77.69470000000001	65.2967	related				no_alignment
+vOTU1525	False	k141_1469976_length_5614_cov_5.9625_S45	78.4992	66.0843	related				no_alignment
+vOTU1526	False				no_alignment				no_alignment
+vOTU1527	False	k141_1794344_length_11907_cov_8.0000_H26	75.0194	33.1192	below_af				no_alignment
+vOTU1528	False	k141_1262450_length_6791_cov_50.3254_Ji64	79.2321	14.7377	below_af				no_alignment
+vOTU1529	False				no_alignment				no_alignment
+vOTU1530	False				no_alignment				no_alignment
+vOTU1531	False	k141_476366_length_22828_cov_45.9036_H25	84.2869	92.2265	related				no_alignment
+vOTU1532	False				no_alignment				no_alignment
+vOTU1533	False				no_alignment				no_alignment
+vOTU1535	False				no_alignment				no_alignment
+vOTU1536	False	k141_2874270_length_6958_cov_10.8636_S25	75.495	52.088699999999996	related				no_alignment
+vOTU1537	False	k141_465480_length_40390_cov_15.0000_Ji53	77.5985	54.402300000000004	related				no_alignment
+vOTU1538	False				no_alignment				no_alignment
+vOTU1539	False				no_alignment				no_alignment
+vOTU1540	False	k141_747237_length_11333_cov_8.0000_H26	85.2148	87.18679999999999	related				no_alignment
+vOTU1541	False				no_alignment				no_alignment
+vOTU1542	False				no_alignment				no_alignment
+vOTU1543	False				no_alignment				no_alignment
+vOTU1544	False				no_alignment				no_alignment
+vOTU1545	False	k141_118618_length_23369_cov_23.4022_nx4	93.1939	72.9695	related				no_alignment
+vOTU1546	False				no_alignment				no_alignment
+vOTU1547	False				no_alignment				no_alignment
+vOTU1548	False				no_alignment				no_alignment
+vOTU1549	False				no_alignment				no_alignment
+vOTU1550	False				no_alignment				no_alignment
+vOTU1551	False				no_alignment				no_alignment
+vOTU1553	False				no_alignment				no_alignment
+vOTU1554	False				no_alignment				no_alignment
+vOTU1555	False				no_alignment				no_alignment
+vOTU1556	False	k141_1153553_length_18508_cov_19.9900_S31	90.24839999999999	99.37650000000001	related				no_alignment
+vOTU1557	False				no_alignment				no_alignment
+vOTU1558	False				no_alignment				no_alignment
+vOTU1559	False				no_alignment				no_alignment
+vOTU1560	False				no_alignment				no_alignment
+vOTU1561	False				no_alignment				no_alignment
+vOTU1562	False				no_alignment				no_alignment
+vOTU1563	False	k141_587568_length_15089_cov_25.0177_GX18	84.3442	81.9839	related				no_alignment
+vOTU1564	False	k141_2698166_length_16103_cov_80.6204_H26	74.3918	61.015600000000006	related				no_alignment
+vOTU1565	False	k141_118618_length_23369_cov_23.4022_nx4	80.9756	21.354200000000002	below_af				no_alignment
+vOTU1566	False				no_alignment				no_alignment
+vOTU1567	False				no_alignment				no_alignment
+vOTU1568	False	k141_523066_length_9301_cov_454.7067_Ji64	95.7882	43.3943	below_af				no_alignment
+vOTU1569	False	k141_1377479_length_60831_cov_18.5852_Ji19	75.5121	57.362899999999996	related				no_alignment
+vOTU1570	False				no_alignment				no_alignment
+vOTU1571	False				no_alignment				no_alignment
+vOTU1572	False				no_alignment				no_alignment
+vOTU1573	False				no_alignment				no_alignment
+vOTU1574	False				no_alignment				no_alignment
+vOTU1575	False	k141_1859820_length_9876_cov_7.0000_S25	92.39840000000001	99.7646	related				no_alignment
+vOTU1576	False				no_alignment				no_alignment
+vOTU1577	False				no_alignment				no_alignment
+vOTU1578	False				no_alignment				no_alignment
+vOTU1579	False				no_alignment				no_alignment
+vOTU1581	False				no_alignment				no_alignment
+vOTU1582	False				no_alignment				no_alignment
+vOTU1584	False				no_alignment				no_alignment
+vOTU1585	False				no_alignment				no_alignment
+vOTU1586	False				no_alignment				no_alignment
+vOTU1587	False				no_alignment				no_alignment
+vOTU1588	False				no_alignment				no_alignment
+vOTU1589	False				no_alignment				no_alignment
+vOTU1590	False	k141_1169900_length_5857_cov_23.9981_GX7	87.2496	97.0828	related				no_alignment
+vOTU1591	False				no_alignment				no_alignment
+vOTU1592	False				no_alignment				no_alignment
+vOTU1593	False	k141_1899626_length_6994_cov_7.2783_S31	76.6962	44.5818	below_af				no_alignment
+vOTU1594	False				no_alignment				no_alignment
+vOTU1595	False				no_alignment				no_alignment
+vOTU1596	False				no_alignment				no_alignment
+vOTU1597	False				no_alignment				no_alignment
+vOTU1598	False				no_alignment				no_alignment
+vOTU1599	False				no_alignment				no_alignment
+vOTU1600	False				no_alignment				no_alignment
+vOTU1601	False	k141_21365_length_6068_cov_15.8029_S25	82.684	30.4428	below_af				no_alignment
+vOTU1602	False				no_alignment				no_alignment
+vOTU1603	False				no_alignment				no_alignment
+vOTU1604	False	k141_1106144_length_11093_cov_101.7692_GX4	72.6396	38.2648	below_af				no_alignment
+vOTU1605	False	k141_264022_length_35889_cov_15.0000_S31	77.0616	27.8291	below_af				no_alignment
+vOTU1606	False				no_alignment				no_alignment
+vOTU1607	False	k141_2173161_length_7738_cov_35.9606_GX7	83.82469999999999	64.4667	related				no_alignment
+vOTU1609	False				no_alignment				no_alignment
+vOTU1610	False	k141_2454160_length_6226_cov_6.0000_GS37	77.4505	60.0739	related				no_alignment
+vOTU1611	False				no_alignment				no_alignment
+vOTU1612	False				no_alignment				no_alignment
+vOTU1613	False				no_alignment				no_alignment
+vOTU1614	False				no_alignment				no_alignment
+vOTU1615	False				no_alignment				no_alignment
+vOTU1616	False	k141_1224654_length_5099_cov_11.7977_GX7	80.9031	91.9841	related				no_alignment
+vOTU1617	False				no_alignment				no_alignment
+vOTU1618	False				no_alignment				no_alignment
+vOTU1621	False				no_alignment				no_alignment
+vOTU1622	False	k141_1713680_length_12886_cov_18.8698_GX10	79.72449999999999	75.053	related				no_alignment
+vOTU1625	False				no_alignment				no_alignment
+vOTU1626	False				no_alignment				no_alignment
+vOTU1627	False				no_alignment				no_alignment
+vOTU1628	False				no_alignment				no_alignment
+vOTU1629	False	k141_1649134_length_5259_cov_13.0000_Ji64	93.1558	78.7782	related				no_alignment
+vOTU1630	False				no_alignment				no_alignment
+vOTU1631	False				no_alignment				no_alignment
+vOTU1632	False				no_alignment				no_alignment
+vOTU1633	False				no_alignment				no_alignment
+vOTU1634	False	k141_2245469_length_5219_cov_12.0878_S25	80.4444	17.9474	below_af				no_alignment
+vOTU1635	False				no_alignment				no_alignment
+vOTU1636	False				no_alignment				no_alignment
+vOTU1637	False	k141_2018085_length_31538_cov_12.5811_GX7	85.7527	98.96249999999999	related				no_alignment
+vOTU1639	False				no_alignment				no_alignment
+vOTU1640	False				no_alignment				no_alignment
+vOTU1641	False				no_alignment				no_alignment
+vOTU1642	False				no_alignment				no_alignment
+vOTU1643	False				no_alignment				no_alignment
+vOTU1644	False				no_alignment				no_alignment
+vOTU1645	False	k141_1417906_length_7824_cov_12.0000_HuN7	72.3256	12.316699999999999	below_af				no_alignment
+vOTU1646	False				no_alignment				no_alignment
+vOTU1647	False				no_alignment				no_alignment
+vOTU1649	False				no_alignment				no_alignment
+vOTU1650	False	k141_1304064_length_9132_cov_142.0000_CQ2	79.3561	80.411	related				no_alignment
+vOTU1651	False				no_alignment				no_alignment
+vOTU1652	False				no_alignment				no_alignment
+vOTU1653	False				no_alignment				no_alignment
+vOTU1654	False				no_alignment				no_alignment
+vOTU1655	False	k141_1756815_length_9926_cov_84.0764_S21	87.9585	72.3438	related				no_alignment
+vOTU1656	False				no_alignment				no_alignment
+vOTU1657	False				no_alignment				no_alignment
+vOTU1658	False	k141_64945_length_33715_cov_255.9714_HuN7	73.3668	26.597199999999997	below_af				no_alignment
+vOTU1659	False				no_alignment				no_alignment
+vOTU1660	False				no_alignment				no_alignment
+vOTU1661	False				no_alignment				no_alignment
+vOTU1662	False				no_alignment				no_alignment
+vOTU1663	False	k141_2180940_length_30977_cov_12.0000_GU4	79.2012	74.3446	related				no_alignment
+vOTU1664	False	k141_2561207_length_13143_cov_24.9562_H26	79.28269999999999	50.0	related				no_alignment
+vOTU1665	False				no_alignment				no_alignment
+vOTU1666	False	k141_1355673_length_42184_cov_12.3854_HuN7	79.65379999999999	94.3507	related				no_alignment
+vOTU1667	False	k141_1355701_length_11327_cov_97.0539_B40	76.8155	57.739700000000006	related				no_alignment
+vOTU1668	False				no_alignment				no_alignment
+vOTU1669	False				no_alignment				no_alignment
+vOTU1670	False	k141_531340_length_7833_cov_10.0000_S45	74.7636	56.806	related				no_alignment
+vOTU1671	False				no_alignment				no_alignment
+vOTU1673	False				no_alignment				no_alignment
+vOTU1674	False				no_alignment				no_alignment
+vOTU1675	False	k141_3142566_length_5438_cov_7.0000_Ji85	74.8596	85.1355	related				no_alignment
+vOTU1676	False	k141_1592080_length_12392_cov_10.9807_Ji64	81.88680000000001	92.5329	related				no_alignment
+vOTU1677	False				no_alignment				no_alignment
+vOTU1678	False				no_alignment				no_alignment
+vOTU1679	False				no_alignment				no_alignment
+vOTU1681	False	k141_2398921_length_23168_cov_10.1768_H26	87.9671	84.9153	related				no_alignment
+vOTU1682	False	k141_745889_length_41259_cov_22.4184_HuN7	84.3732	94.8104	related				no_alignment
+vOTU1683	False				no_alignment				no_alignment
+vOTU1684	False				no_alignment				no_alignment
+vOTU1685	False				no_alignment				no_alignment
+vOTU1686	False	k141_1547917_length_8829_cov_8.0000_H26	71.2213	44.4863	below_af				no_alignment
+vOTU1687	False				no_alignment				no_alignment
+vOTU1688	False	k141_134388_length_13716_cov_90.7372_H25	84.506	70.27170000000001	related				no_alignment
+vOTU1689	False				no_alignment				no_alignment
+vOTU1690	False	k141_1048562_length_38754_cov_14.9562_GS41	79.6666	90.4416	related				no_alignment
+vOTU1691	False	k141_1480_length_41639_cov_37.1693_GX7	78.22099999999999	49.9461	below_af				no_alignment
+vOTU1692	False	k141_508975_length_37215_cov_12.9932_xin22	89.9437	66.972	related				no_alignment
+vOTU1693	False				no_alignment				no_alignment
+vOTU1694	False				no_alignment				no_alignment
+vOTU1695	False				no_alignment				no_alignment
+vOTU1696	False	k141_1505620_length_25298_cov_13.4030_S31	84.8847	63.160700000000006	related				no_alignment
+vOTU1699	False				no_alignment				no_alignment
+vOTU1700	False				no_alignment				no_alignment
+vOTU1701	False				no_alignment				no_alignment
+vOTU1702	False				no_alignment				no_alignment
+vOTU1703	False				no_alignment				no_alignment
+vOTU1704	False	k141_2090169_length_11002_cov_11.5135_GU4	83.9547	57.3167	related				no_alignment
+vOTU1705	False				no_alignment				no_alignment
+vOTU1706	False	k141_1847362_length_35373_cov_19.9867_Ji19	79.7665	55.672900000000006	related				no_alignment
+vOTU1707	False				no_alignment				no_alignment
+vOTU1708	False				no_alignment				no_alignment
+vOTU1709	False	k141_2308547_length_6017_cov_9.0000_Ji19	92.6409	70.7621	related				no_alignment
+vOTU1710	False	k141_2272910_length_5129_cov_9.1530_Ji19	80.9809	46.8928	below_af				no_alignment
+vOTU1711	False				no_alignment				no_alignment
+vOTU1712	False				no_alignment				no_alignment
+vOTU1713	False				no_alignment				no_alignment
+vOTU1714	False				no_alignment				no_alignment
+vOTU1715	False	k141_688242_length_5063_cov_286.1152_HuN7	75.4967	8.21322	below_af				no_alignment
+vOTU1716	False				no_alignment				no_alignment
+vOTU1717	False				no_alignment				no_alignment
+vOTU1718	False				no_alignment				no_alignment
+vOTU1719	False	k141_1397945_length_31307_cov_8.9975_Ji64	91.669	99.4007	related				no_alignment
+vOTU1720	False				no_alignment				no_alignment
+vOTU1722	False				no_alignment				no_alignment
+vOTU1723	False	k141_740018_length_58442_cov_12.5289_HuN7	81.7893	77.1413	related				no_alignment
+vOTU1724	False	k141_35495_length_17729_cov_181.3527_GX7	75.2696	75.9487	related				no_alignment
+vOTU1725	False				no_alignment				no_alignment
+vOTU1726	False				no_alignment				no_alignment
+vOTU1727	False	k141_837667_length_10202_cov_119.5076_CQ2	71.6129	25.4029	below_af				no_alignment
+vOTU1728	False	k141_887142_length_7755_cov_85.6942_H26	81.5616	87.13109999999999	related				no_alignment
+vOTU1729	False				no_alignment				no_alignment
+vOTU1730	False				no_alignment				no_alignment
+vOTU1731	False	k141_2230795_length_5504_cov_7.9461_S31	84.4444	3.68953	below_af				no_alignment
+vOTU1732	False				no_alignment				no_alignment
+vOTU1733	False	k141_1808183_length_39604_cov_18.0005_Ji64	78.5336	72.33460000000001	related				no_alignment
+vOTU1734	False				no_alignment				no_alignment
+vOTU1735	False				no_alignment				no_alignment
+vOTU1736	False	k141_508975_length_37215_cov_12.9932_xin22	89.5208	85.58930000000001	related				no_alignment
+vOTU1737	False				no_alignment				no_alignment
+vOTU1738	False				no_alignment				no_alignment
+vOTU1739	False				no_alignment				no_alignment
+vOTU1740	False				no_alignment				no_alignment
+vOTU1741	False	k141_411178_length_21392_cov_12.0000_GX7	84.4902	82.42540000000001	related				no_alignment
+vOTU1742	False				no_alignment				no_alignment
+vOTU1743	False				no_alignment				no_alignment
+vOTU1744	False				no_alignment				no_alignment
+vOTU1745	False	k141_1395342_length_14179_cov_23.6952_L37	88.0	4.82588	below_af	H51R201um_2022-genomad-megahit_k141_1379027	76.5432	4.44201	below_af
+vOTU1746	False				no_alignment				no_alignment
+vOTU1747	False				no_alignment				no_alignment
+vOTU1748	False				no_alignment				no_alignment
+vOTU1749	False	k141_383523_length_22296_cov_11.8301_S31	77.0053	25.6586	below_af				no_alignment
+vOTU1751	False	k141_1022008_length_9275_cov_102.9344_GX7	79.253	80.84	related				no_alignment
+vOTU1752	False				no_alignment				no_alignment
+vOTU1753	False	k141_502031_length_23299_cov_9.0000_SD27	83.3333	77.7808	related				no_alignment
+vOTU1755	False				no_alignment				no_alignment
+vOTU1756	False				no_alignment				no_alignment
+vOTU1757	False				no_alignment				no_alignment
+vOTU1758	False	k141_1001635_length_12638_cov_9.0000_Ji64	80.8688	32.9208	below_af				no_alignment
+vOTU1759	False				no_alignment				no_alignment
+vOTU1761	False				no_alignment				no_alignment
+vOTU1762	False				no_alignment				no_alignment
+vOTU1763	False				no_alignment				no_alignment
+vOTU1764	False				no_alignment				no_alignment
+vOTU1765	False	k141_1153553_length_18508_cov_19.9900_S31	85.2307	74.0904	related				no_alignment
+vOTU1766	False				no_alignment				no_alignment
+vOTU1768	False	k141_2825648_length_7492_cov_10.4602_S25	79.5733	78.8472	related				no_alignment
+vOTU1769	False				no_alignment				no_alignment
+vOTU1770	False				no_alignment				no_alignment
+vOTU1771	False				no_alignment				no_alignment
+vOTU1772	False				no_alignment				no_alignment
+vOTU1773	False	k141_726239_length_6464_cov_45.7503_HuN7	90.5616	81.6575	related				no_alignment
+vOTU1774	False				no_alignment				no_alignment
+vOTU1775	False	k141_264022_length_35889_cov_15.0000_S31	73.4258	47.8573	below_af				no_alignment
+vOTU1776	False	k141_1623569_length_35672_cov_30.0252_HuN7	87.7227	99.3363	related				no_alignment
+vOTU1777	False				no_alignment				no_alignment
+vOTU1778	False				no_alignment				no_alignment
+vOTU1779	False				no_alignment				no_alignment
+vOTU1781	False				no_alignment				no_alignment
+vOTU1782	False				no_alignment				no_alignment
+vOTU1783	False				no_alignment				no_alignment
+vOTU1784	False				no_alignment				no_alignment
+vOTU1786	False	k141_552464_length_16183_cov_15.0000_S50	83.8513	95.50619999999999	related				no_alignment
+vOTU1787	False	k141_403375_length_9652_cov_28.6949_Ji53	72.7322	51.6926	related				no_alignment
+vOTU1788	False				no_alignment				no_alignment
+vOTU1791	False				no_alignment				no_alignment
+vOTU1792	False				no_alignment				no_alignment
+vOTU1793	False	k141_2424385_length_125713_cov_33.4245_GU4	87.7367	58.666700000000006	related				no_alignment
+vOTU1794	False	k141_2174023_length_7171_cov_8.0000_H26	84.2907	94.7778	related				no_alignment
+vOTU1795	False	k141_777955_length_7086_cov_155.6441_S21	90.7834	72.3333	related				no_alignment
+vOTU1796	False	k141_1938479_length_8405_cov_7.1784_nx12	86.2013	18.532899999999998	below_af				no_alignment
+vOTU1797	False				no_alignment				no_alignment
+vOTU1798	False	k141_2231626_length_30947_cov_16.1564_H53	72.5824	26.153399999999998	below_af				no_alignment
+vOTU1799	False	k141_2658082_length_9240_cov_44.1173_H26	78.0656	84.7929	related				no_alignment
+vOTU1800	False				no_alignment				no_alignment
+vOTU1801	False	k141_1137552_length_20756_cov_11.0000_GU4	90.9121	84.4315	related				no_alignment
+vOTU1802	False	k141_1169722_length_37856_cov_36.5966_Ji64	89.3216	88.6168	related				no_alignment
+vOTU1803	False				no_alignment				no_alignment
+vOTU1804	False	k141_2293884_length_9483_cov_8.0000_Ji64	92.6479	98.8583	related				no_alignment
+vOTU1805	False				no_alignment				no_alignment
+vOTU1806	False				no_alignment				no_alignment
+vOTU1807	False				no_alignment				no_alignment
+vOTU1808	False				no_alignment				no_alignment
+vOTU1809	False	k141_1084442_length_30319_cov_94.6837_S25	94.00739999999999	90.7671	related				no_alignment
+vOTU1810	False				no_alignment				no_alignment
+vOTU1811	False	k141_1068465_length_24748_cov_43.6688_H21	90.0999	97.8231	related				no_alignment
+vOTU1812	False				no_alignment				no_alignment
+vOTU1813	False	k141_2110363_length_6131_cov_6.0000_GS37	85.5808	20.9043	below_af				no_alignment
+vOTU1814	False				no_alignment				no_alignment
+vOTU1815	False	k141_235868_length_16707_cov_16.7355_Ji64	75.1422	34.3951	below_af				no_alignment
+vOTU1817	False				no_alignment				no_alignment
+vOTU1818	False	k141_1048562_length_38754_cov_14.9562_GS41	77.9923	65.16629999999999	related				no_alignment
+vOTU1819	False	k141_1184820_length_11376_cov_9.6109_C3	71.56320000000001	44.7552	below_af				no_alignment
+vOTU1820	False	k141_66232_length_13769_cov_20.2689_nx4	84.3673	67.6643	related				no_alignment
+vOTU1821	False				no_alignment				no_alignment
+vOTU1822	False				no_alignment				no_alignment
+vOTU1823	False				no_alignment				no_alignment
+vOTU1824	False				no_alignment				no_alignment
+vOTU1825	False				no_alignment				no_alignment
+vOTU1826	False				no_alignment				no_alignment
+vOTU1827	False				no_alignment				no_alignment
+vOTU1828	False				no_alignment				no_alignment
+vOTU1829	False				no_alignment				no_alignment
+vOTU1830	False				no_alignment				no_alignment
+vOTU1831	False				no_alignment				no_alignment
+vOTU1832	False				no_alignment				no_alignment
+vOTU1833	False	k141_1397945_length_31307_cov_8.9975_Ji64	86.9274	83.852	related				no_alignment
+vOTU1834	False	k141_777029_length_5416_cov_30.6590_Ji64	96.776	100.0	species				no_alignment
+vOTU1835	False				no_alignment				no_alignment
+vOTU1836	False				no_alignment				no_alignment
+vOTU1837	False				no_alignment				no_alignment
+vOTU1839	False				no_alignment				no_alignment
+vOTU1841	False				no_alignment				no_alignment
+vOTU1842	False				no_alignment				no_alignment
+vOTU1843	False				no_alignment				no_alignment
+vOTU1844	False	k141_12358_length_8305_cov_12.0000_Ji19	80.61970000000001	92.60199999999999	related				no_alignment
+vOTU1845	False				no_alignment				no_alignment
+vOTU1846	False				no_alignment				no_alignment
+vOTU1847	False				no_alignment				no_alignment
+vOTU1848	False				no_alignment				no_alignment
+vOTU1849	False	k141_189202_length_9701_cov_16.8962_Ji64	79.2208	82.4225	related				no_alignment
+vOTU1850	False	k141_921678_length_16690_cov_10.1097_GX7	88.8693	95.662	related				no_alignment
+vOTU1851	False	k141_486361_length_33738_cov_35.0000_HuN7	84.6803	46.7042	below_af				no_alignment
+vOTU1853	False				no_alignment				no_alignment
+vOTU1854	False				no_alignment				no_alignment
+vOTU1855	False	k141_56959_length_22267_cov_10.0000_JL37	80.8605	51.171299999999995	related				no_alignment
+vOTU1856	False				no_alignment				no_alignment
+vOTU1857	False				no_alignment				no_alignment
+vOTU1858	False				no_alignment				no_alignment
+vOTU1859	False				no_alignment				no_alignment
+vOTU1860	False				no_alignment				no_alignment
+vOTU1861	False				no_alignment				no_alignment
+vOTU1862	False				no_alignment				no_alignment
+vOTU1863	False	k141_102990_length_7318_cov_8.0000_H26	76.0906	51.2161	related	Hain_H52_02um_R3_vibrant_spades_11530_length_6073_cov_4	80.8511	3.9875599999999998	below_af
+vOTU1864	False	k141_2658082_length_9240_cov_44.1173_H26	78.0778	88.0057	related				no_alignment
+vOTU1865	False				no_alignment				no_alignment
+vOTU1866	False				no_alignment				no_alignment
+vOTU1867	False				no_alignment				no_alignment
+vOTU1868	False				no_alignment				no_alignment
+vOTU1869	False				no_alignment				no_alignment
+vOTU1870	False				no_alignment				no_alignment
+vOTU1871	False	k141_2574204_length_41280_cov_58.0014_GS37	82.6353	32.501400000000004	below_af				no_alignment
+vOTU1872	False	k141_2149038_length_16557_cov_63.0326_Ji64	95.7114	99.8582	species				no_alignment
+vOTU1873	False				no_alignment				no_alignment
+vOTU1874	False				no_alignment				no_alignment
+vOTU1875	False				no_alignment				no_alignment
+vOTU1876	False				no_alignment				no_alignment
+vOTU1877	False				no_alignment				no_alignment
+vOTU1878	False				no_alignment				no_alignment
+vOTU1879	False				no_alignment				no_alignment
+vOTU1880	False				no_alignment				no_alignment
+vOTU1881	False				no_alignment				no_alignment
+vOTU1882	False	k141_1740351_length_5708_cov_8.9987_GX7	88.1927	81.3656	related				no_alignment
+vOTU1883	False	k141_1301947_length_6125_cov_141.7050_Ji64	81.9139	34.765299999999996	below_af				no_alignment
+vOTU1884	False				no_alignment				no_alignment
+vOTU1885	False				no_alignment				no_alignment
+vOTU1886	False				no_alignment				no_alignment
+vOTU1887	False				no_alignment				no_alignment
+vOTU1888	False				no_alignment				no_alignment
+vOTU1889	False				no_alignment				no_alignment
+vOTU1890	False				no_alignment				no_alignment
+vOTU1891	False				no_alignment				no_alignment
+vOTU1892	False				no_alignment				no_alignment
+vOTU1894	False				no_alignment				no_alignment
+vOTU1895	False				no_alignment				no_alignment
+vOTU1896	False				no_alignment				no_alignment
+vOTU1897	False				no_alignment				no_alignment
+vOTU1899	False	k141_1397945_length_31307_cov_8.9975_Ji64	95.426	100.0	species				no_alignment
+vOTU1900	False	k141_2445621_length_6614_cov_6.0000_SD21	96.2801	13.068299999999999	below_af				no_alignment
+vOTU1901	False				no_alignment				no_alignment
+vOTU1902	False	k141_36872_length_34418_cov_507.0000_GU4	87.153	80.3546	related				no_alignment
+vOTU1904	False				no_alignment				no_alignment
+vOTU1906	False				no_alignment				no_alignment
+vOTU1907	False				no_alignment				no_alignment
+vOTU1908	False	k141_514257_length_16380_cov_109.1374_GS41	76.11280000000001	58.003400000000006	related				no_alignment
+vOTU1909	False				no_alignment				no_alignment
+vOTU1910	False				no_alignment				no_alignment
+vOTU1911	False	k141_365513_length_5716_cov_6.0000_GU4	75.7475	65.125	related				no_alignment
+vOTU1912	False	k141_2130988_length_5377_cov_31.9146_GX7	86.5866	58.62070000000001	related				no_alignment
+vOTU1913	False	k141_1178976_length_6313_cov_59.7148_S25	80.0969	83.065	related				no_alignment
+vOTU1915	False	k141_402476_length_21696_cov_7.9962_HuN7	75.3697	50.56079999999999	related				no_alignment
+vOTU1916	False				no_alignment				no_alignment
+vOTU1917	False				no_alignment				no_alignment
+vOTU1918	False				no_alignment				no_alignment
+vOTU1919	False	k141_2220565_length_9252_cov_15.1552_GX7	79.2308	26.2248	below_af				no_alignment
+vOTU1921	False				no_alignment				no_alignment
+vOTU1922	False				no_alignment				no_alignment
+vOTU1923	False	k141_1442169_length_14343_cov_11.0000_Ji64	77.6463	90.16720000000001	related				no_alignment
+vOTU1924	False				no_alignment				no_alignment
+vOTU1925	False				no_alignment				no_alignment
+vOTU1927	False	k141_21365_length_6068_cov_15.8029_S25	78.0892	25.9676	below_af				no_alignment
+vOTU1928	False				no_alignment				no_alignment
+vOTU1929	False				no_alignment				no_alignment
+vOTU1930	False				no_alignment				no_alignment
+vOTU1931	False				no_alignment				no_alignment
+vOTU1932	False	k141_187430_length_41679_cov_14.1110_Yu31	76.8629	55.5427	related				no_alignment
+vOTU1933	False				no_alignment				no_alignment
+vOTU1935	False	k141_939374_length_9856_cov_24.7840_GX7	84.4851	84.6221	related				no_alignment
+vOTU1936	False				no_alignment				no_alignment
+vOTU1937	False				no_alignment				no_alignment
+vOTU1938	False	k141_1397945_length_31307_cov_8.9975_Ji64	84.3978	95.2767	related				no_alignment
+vOTU1940	False	k141_1107900_length_62228_cov_27.1956_Ji64	92.0257	90.17110000000001	related				no_alignment
+vOTU1941	False				no_alignment				no_alignment
+vOTU1943	False				no_alignment				no_alignment
+vOTU1944	False				no_alignment				no_alignment
+vOTU1945	False				no_alignment				no_alignment
+vOTU1946	False				no_alignment				no_alignment
+vOTU1947	False				no_alignment				no_alignment
+vOTU1948	False	k141_1392804_length_31467_cov_17.9865_GX7	89.0979	99.0108	related				no_alignment
+vOTU1949	False				no_alignment				no_alignment
+vOTU1950	False				no_alignment				no_alignment
+vOTU1951	False				no_alignment				no_alignment
+vOTU1952	False				no_alignment				no_alignment
+vOTU1953	False				no_alignment				no_alignment
+vOTU1954	False				no_alignment				no_alignment
+vOTU1955	False				no_alignment				no_alignment
+vOTU1956	False	k141_104433_length_32093_cov_49.9012_GU14	77.661	63.819199999999995	related				no_alignment
+vOTU1957	False	k141_1397945_length_31307_cov_8.9975_Ji64	77.9567	63.3712	related				no_alignment
+vOTU1958	False				no_alignment				no_alignment
+vOTU1959	False				no_alignment				no_alignment
+vOTU1960	False				no_alignment				no_alignment
+vOTU1962	False				no_alignment				no_alignment
+vOTU1963	False				no_alignment				no_alignment
+vOTU1965	False				no_alignment				no_alignment
+vOTU1966	False				no_alignment				no_alignment
+vOTU1967	False	k141_1940444_length_23110_cov_18.0000_GU4	86.478	65.1258	related				no_alignment
+vOTU1968	False				no_alignment				no_alignment
+vOTU1969	False				no_alignment				no_alignment
+vOTU1970	False				no_alignment				no_alignment
+vOTU1971	False				no_alignment				no_alignment
+vOTU1972	False				no_alignment				no_alignment
+vOTU1973	False				no_alignment				no_alignment
+vOTU1974	False				no_alignment				no_alignment
+vOTU1975	False	k141_143290_length_8804_cov_12.0037_Ji64	97.1236	99.8535	species				no_alignment
+vOTU1976	False				no_alignment				no_alignment
+vOTU1977	False				no_alignment				no_alignment
+vOTU1978	False	k141_1965065_length_5839_cov_17.2562_S25	91.88929999999999	62.5293	related				no_alignment
+vOTU1980	False	k141_2226412_length_31006_cov_51.0000_H26	82.6812	86.2636	related				no_alignment
+vOTU1981	False				no_alignment				no_alignment
+vOTU1983	False	k141_2009103_length_14311_cov_20.3510_S31	83.1785	31.6593	below_af				no_alignment
+vOTU1984	False				no_alignment				no_alignment
+vOTU1985	False	k141_1859820_length_9876_cov_7.0000_S25	80.60730000000001	42.5801	below_af				no_alignment
+vOTU1988	False				no_alignment				no_alignment
+vOTU1989	False				no_alignment				no_alignment
+vOTU1990	False				no_alignment				no_alignment
+vOTU1991	False				no_alignment				no_alignment
+vOTU1992	False				no_alignment				no_alignment
+vOTU1993	False				no_alignment				no_alignment
+vOTU1994	False	k141_264022_length_35889_cov_15.0000_S31	76.40259999999999	17.839299999999998	below_af				no_alignment
+vOTU1995	False				no_alignment				no_alignment
+vOTU1996	False				no_alignment				no_alignment
+vOTU1997	False				no_alignment				no_alignment
+vOTU1999	False				no_alignment				no_alignment
+vOTU2000	False				no_alignment				no_alignment
+vOTU2001	False				no_alignment				no_alignment
+vOTU2002	False	k141_2384778_length_11463_cov_8.0000_S25	83.3871	36.589	below_af				no_alignment
+vOTU2003	False				no_alignment				no_alignment
+vOTU2004	False				no_alignment				no_alignment
+vOTU2005	False				no_alignment				no_alignment
+vOTU2007	False				no_alignment				no_alignment
+vOTU2008	False	k141_2571087_length_6250_cov_15.9484_H26	89.4293	73.60950000000001	related				no_alignment
+vOTU2009	False	k141_673172_length_43897_cov_35.1830_S25	89.2943	98.1355	related				no_alignment
+vOTU2010	False	k141_706978_length_31531_cov_15.5150_H25	85.33420000000001	93.48530000000001	related				no_alignment
+vOTU2011	False				no_alignment				no_alignment
+vOTU2012	False	k141_2633041_length_5210_cov_9.0000_S30	78.8069	56.6055	related				no_alignment
+vOTU2013	False				no_alignment				no_alignment
+vOTU2014	False				no_alignment				no_alignment
+vOTU2015	False				no_alignment				no_alignment
+vOTU2016	False				no_alignment				no_alignment
+vOTU2017	False				no_alignment				no_alignment
+vOTU2018	False				no_alignment				no_alignment
+vOTU2019	False				no_alignment				no_alignment
+vOTU2021	False				no_alignment				no_alignment
+vOTU2022	False	k141_794979_length_12113_cov_18.7247_Ji64	82.5	46.3045	below_af				no_alignment
+vOTU2023	False				no_alignment				no_alignment
+vOTU2024	False				no_alignment				no_alignment
+vOTU2025	False	k141_972287_length_12337_cov_7.0000_H26	84.6288	68.0333	related				no_alignment
+vOTU2026	False				no_alignment				no_alignment
+vOTU2027	False	k141_540621_length_5086_cov_16.1529_GX7	80.4983	62.0208	related				no_alignment
+vOTU2028	False				no_alignment				no_alignment
+vOTU2030	False				no_alignment				no_alignment
+vOTU2032	False				no_alignment				no_alignment
+vOTU2033	False				no_alignment				no_alignment
+vOTU2034	False				no_alignment				no_alignment
+vOTU2035	False	k141_596574_length_9569_cov_8.0000_M6	75.6757	24.2487	below_af				no_alignment
+vOTU2036	False				no_alignment				no_alignment
+vOTU2037	False				no_alignment				no_alignment
+vOTU2040	False	k141_1043053_length_9303_cov_13.5968_S28	78.3287	74.47890000000001	related				no_alignment
+vOTU2042	False				no_alignment				no_alignment
+vOTU2043	False				no_alignment				no_alignment
+vOTU2044	False				no_alignment				no_alignment
+vOTU2045	False				no_alignment				no_alignment
+vOTU2046	False				no_alignment				no_alignment
+vOTU2047	False				no_alignment				no_alignment
+vOTU2048	False	k141_385623_length_8869_cov_24.6638_nx4	83.2333	69.5497	related				no_alignment
+vOTU2049	False				no_alignment				no_alignment
+vOTU2050	False				no_alignment				no_alignment
+vOTU2051	False				no_alignment				no_alignment
+vOTU2052	False				no_alignment				no_alignment
+vOTU2053	False	k141_146648_length_5800_cov_24.1907_H25	76.8463	49.8207	below_af				no_alignment
+vOTU2054	False				no_alignment				no_alignment
+vOTU2055	False				no_alignment				no_alignment
+vOTU2056	False	k141_1599806_length_5558_cov_21.6792_S21	89.6116	99.31219999999999	related				no_alignment
+vOTU2058	False				no_alignment				no_alignment
+vOTU2059	False				no_alignment				no_alignment
+vOTU2060	False				no_alignment				no_alignment
+vOTU2063	False				no_alignment				no_alignment
+vOTU2064	False				no_alignment				no_alignment
+vOTU2065	False	k141_133602_length_172482_cov_22.9963_HuN7	81.0248	53.189600000000006	related				no_alignment
+vOTU2066	False	k141_2412180_length_25139_cov_9.0002_GX7	76.3216	67.4154	related				no_alignment
+vOTU2067	False				no_alignment				no_alignment
+vOTU2068	False				no_alignment				no_alignment
+vOTU2069	False				no_alignment				no_alignment
+vOTU2071	False				no_alignment				no_alignment
+vOTU2072	False				no_alignment				no_alignment
+vOTU2073	False	k141_714348_length_11346_cov_82.2975_Ji64	79.6911	52.4138	related				no_alignment
+vOTU2074	False				no_alignment				no_alignment
+vOTU2075	False	k141_911105_length_13674_cov_72.8147_H25	80.0693	86.50670000000001	related				no_alignment
+vOTU2076	False	k141_570661_length_46611_cov_19.3610_Ji53	83.97200000000001	64.1872	related				no_alignment
+vOTU2077	False				no_alignment				no_alignment
+vOTU2078	False				no_alignment				no_alignment
+vOTU2079	False				no_alignment				no_alignment
+vOTU2080	False				no_alignment				no_alignment
+vOTU2081	False				no_alignment				no_alignment
+vOTU2082	False				no_alignment				no_alignment
+vOTU2083	False				no_alignment				no_alignment
+vOTU2084	False				no_alignment				no_alignment
+vOTU2085	False				no_alignment				no_alignment
+vOTU2086	False				no_alignment				no_alignment
+vOTU2087	False				no_alignment				no_alignment
+vOTU2088	False	k141_1767690_length_18885_cov_15.3528_S31	76.9646	89.1193	related				no_alignment
+vOTU2089	False	k141_837295_length_59702_cov_9.7329_H26	88.2151	69.9038	related				no_alignment
+vOTU2090	False	k141_1123471_length_33976_cov_17.9950_S21	78.9536	76.4281	related				no_alignment
+vOTU2091	False	k141_2096376_length_37260_cov_52.0000_GX7	81.5107	95.1293	related				no_alignment
+vOTU2092	False				no_alignment				no_alignment
+vOTU2093	False				no_alignment				no_alignment
+vOTU2094	False				no_alignment				no_alignment
+vOTU2095	False				no_alignment				no_alignment
+vOTU2096	False				no_alignment				no_alignment
+vOTU2097	False				no_alignment				no_alignment
+vOTU2098	False				no_alignment				no_alignment
+vOTU2099	False	k141_822283_length_11048_cov_27.4030_CQ2	81.7642	96.44040000000001	related				no_alignment
+vOTU2100	False	k141_2280961_length_7926_cov_12.0000_Ji64	75.5814	65.8419	related				no_alignment
+vOTU2101	False				no_alignment				no_alignment
+vOTU2102	False				no_alignment				no_alignment
+vOTU2105	False				no_alignment				no_alignment
+vOTU2106	False				no_alignment				no_alignment
+vOTU2107	False				no_alignment				no_alignment
+vOTU2108	False	k141_806667_length_10747_cov_29.3911_S45	78.8041	59.6491	related				no_alignment
+vOTU2109	False				no_alignment				no_alignment
+vOTU2110	False				no_alignment				no_alignment
+vOTU2111	False				no_alignment				no_alignment
+vOTU2112	False	k141_348712_length_38602_cov_56.4981_H21	87.7016	60.121199999999995	related				no_alignment
+vOTU2113	False				no_alignment				no_alignment
+vOTU2114	False				no_alignment				no_alignment
+vOTU2115	False	k141_1397945_length_31307_cov_8.9975_Ji64	75.7161	48.725699999999996	below_af				no_alignment
+vOTU2116	False				no_alignment				no_alignment
+vOTU2117	False	k141_143290_length_8804_cov_12.0037_Ji64	76.8984	66.3631	related				no_alignment
+vOTU2118	False	k141_1597724_length_7560_cov_10.2388_GX10	81.877	64.9666	related				no_alignment
+vOTU2119	False	k141_1021326_length_7925_cov_78.0627_nx12	80.1288	61.2815	related				no_alignment
+vOTU2120	False	k141_923622_length_5093_cov_6.0000_S25	80.7284	20.0182	below_af				no_alignment
+vOTU2121	False				no_alignment				no_alignment
+vOTU2123	False				no_alignment				no_alignment
+vOTU2125	False				no_alignment				no_alignment
+vOTU2126	False				no_alignment				no_alignment
+vOTU2127	False				no_alignment				no_alignment
+vOTU2128	False	k141_2063448_length_35905_cov_9.0000_S31	83.4979	95.5847	related				no_alignment
+vOTU2129	False				no_alignment				no_alignment
+vOTU2130	False				no_alignment				no_alignment
+vOTU2131	False				no_alignment				no_alignment
+vOTU2132	False				no_alignment				no_alignment
+vOTU2133	False	k141_1999124_length_11530_cov_9.5194_H26	85.788	76.8691	related				no_alignment
+vOTU2134	False				no_alignment				no_alignment
+vOTU2135	False				no_alignment				no_alignment
+vOTU2137	False				no_alignment				no_alignment
+vOTU2138	False	k141_465480_length_40390_cov_15.0000_Ji53	78.777	25.481199999999998	below_af				no_alignment
+vOTU2139	False				no_alignment				no_alignment
+vOTU2140	False				no_alignment				no_alignment
+vOTU2142	False				no_alignment				no_alignment
+vOTU2143	False				no_alignment				no_alignment
+vOTU2144	False				no_alignment				no_alignment
+vOTU2145	False	k141_924630_length_18166_cov_56.3486_S31	81.7262	51.5337	related				no_alignment
+vOTU2146	False				no_alignment				no_alignment
+vOTU2148	False	k141_948764_length_14790_cov_66.5293_GX7	83.3182	67.54679999999999	related				no_alignment
+vOTU2149	False	k141_856465_length_5509_cov_10.0820_Ji64	78.2099	53.6076	related				no_alignment
+vOTU2150	False				no_alignment				no_alignment
+vOTU2151	False				no_alignment				no_alignment
+vOTU2152	False				no_alignment				no_alignment
+vOTU2153	False				no_alignment				no_alignment
+vOTU2154	False				no_alignment				no_alignment
+vOTU2155	False				no_alignment				no_alignment
+vOTU2156	False				no_alignment				no_alignment
+vOTU2157	False				no_alignment				no_alignment
+vOTU2158	False				no_alignment				no_alignment
+vOTU2159	False				no_alignment				no_alignment
+vOTU2160	False				no_alignment				no_alignment
+vOTU2161	False				no_alignment				no_alignment
+vOTU2162	False				no_alignment				no_alignment
+vOTU2163	False				no_alignment				no_alignment
+vOTU2164	False				no_alignment				no_alignment
+vOTU2165	False				no_alignment				no_alignment
+vOTU2166	False				no_alignment				no_alignment
+vOTU2168	False				no_alignment				no_alignment
+vOTU2169	False	k141_1617434_length_10000_cov_13.4469_GX7	79.4508	69.7559	related				no_alignment
+vOTU2170	False	k141_118397_length_5760_cov_11.0000_Ji19	86.4035	7.04574	below_af				no_alignment
+vOTU2172	False	k141_972287_length_12337_cov_7.0000_H26	82.0457	27.9134	below_af				no_alignment
+vOTU2173	False				no_alignment				no_alignment
+vOTU2174	False	k141_182628_length_5522_cov_6.0000_SD21	86.9485	34.673700000000004	below_af				no_alignment
+vOTU2176	False				no_alignment				no_alignment
+vOTU2178	False				no_alignment				no_alignment
+vOTU2179	False				no_alignment				no_alignment
+vOTU2180	False				no_alignment				no_alignment
+vOTU2181	False				no_alignment				no_alignment
+vOTU2182	False				no_alignment				no_alignment
+vOTU2183	False	k141_505837_length_5032_cov_59.7551_GX10	85.8537	19.0875	below_af				no_alignment
+vOTU2184	False				no_alignment				no_alignment
+vOTU2185	False				no_alignment				no_alignment
+vOTU2186	False	k141_609059_length_5953_cov_5.0000_GU14	76.3797	14.0683	below_af				no_alignment
+vOTU2187	False				no_alignment				no_alignment
+vOTU2188	False				no_alignment				no_alignment
+vOTU2190	False				no_alignment				no_alignment
+vOTU2191	False	k141_1368968_length_33588_cov_37.0798_Ji19	75.9289	38.4831	below_af				no_alignment
+vOTU2192	False	k141_1107900_length_62228_cov_27.1956_Ji64	89.2846	98.6323	related				no_alignment
+vOTU2193	False				no_alignment				no_alignment
+vOTU2195	False	k141_1989388_length_14047_cov_10.5649_S31	75.2739	39.738800000000005	below_af				no_alignment
+vOTU2196	False				no_alignment				no_alignment
+vOTU2197	False				no_alignment				no_alignment
+vOTU2198	False				no_alignment				no_alignment
+vOTU2199	False				no_alignment				no_alignment
+vOTU2200	False				no_alignment				no_alignment
+vOTU2201	False				no_alignment				no_alignment
+vOTU2202	False	k141_1418520_length_8650_cov_9.0000_H26	75.63029999999999	66.70819999999999	related				no_alignment
+vOTU2203	False				no_alignment				no_alignment
+vOTU2204	False				no_alignment				no_alignment
+vOTU2205	False				no_alignment				no_alignment
+vOTU2206	False				no_alignment				no_alignment
+vOTU2207	False				no_alignment				no_alignment
+vOTU2210	False	k141_1096811_length_7761_cov_14.4067_H25	83.0171	98.8456	related				no_alignment
+vOTU2211	False				no_alignment				no_alignment
+vOTU2212	False	k141_1176634_length_9835_cov_11.2626_H21	77.31710000000001	12.804499999999999	below_af				no_alignment
+vOTU2213	False				no_alignment				no_alignment
+vOTU2214	False				no_alignment				no_alignment
+vOTU2215	False	k141_2424385_length_125713_cov_33.4245_GU4	77.3092	31.1153	below_af				no_alignment
+vOTU2217	False				no_alignment				no_alignment
+vOTU2218	False				no_alignment				no_alignment
+vOTU2219	False	k141_109198_length_14621_cov_12.0000_Ji19	79.1704	70.12819999999999	related				no_alignment
+vOTU2220	False				no_alignment				no_alignment
+vOTU2221	False				no_alignment				no_alignment
+vOTU2222	False	k141_504308_length_20638_cov_13.0512_Ji48	80.58370000000001	52.567299999999996	related				no_alignment
+vOTU2223	False				no_alignment				no_alignment
+vOTU2224	False				no_alignment				no_alignment
+vOTU2225	False				no_alignment				no_alignment
+vOTU2226	False	k141_717783_length_6154_cov_17.9661_Ji64	73.7764	53.195499999999996	related				no_alignment
+vOTU2227	False				no_alignment				no_alignment
+vOTU2228	False				no_alignment				no_alignment
+vOTU2229	False	k141_1087973_length_13702_cov_8.0000_H21	78.3597	77.21000000000001	related				no_alignment
+vOTU2230	False				no_alignment				no_alignment
+vOTU2231	False				no_alignment				no_alignment
+vOTU2232	False				no_alignment				no_alignment
+vOTU2233	False				no_alignment				no_alignment
+vOTU2234	False				no_alignment				no_alignment
+vOTU2235	False				no_alignment				no_alignment
+vOTU2236	False				no_alignment				no_alignment
+vOTU2238	False				no_alignment				no_alignment
+vOTU2239	False				no_alignment				no_alignment
+vOTU2240	False	k141_745889_length_41259_cov_22.4184_HuN7	77.6172	80.5792	related				no_alignment
+vOTU2241	False	k141_854235_length_55550_cov_123.9937_HuN7	75.35079999999999	51.5895	related				no_alignment
+vOTU2242	False				no_alignment				no_alignment
+vOTU2243	False	k141_1030354_length_10518_cov_59.1395_S31	80.7729	65.0504	related				no_alignment
+vOTU2244	False				no_alignment				no_alignment
+vOTU2245	False				no_alignment				no_alignment
+vOTU2246	False				no_alignment				no_alignment
+vOTU2247	False				no_alignment				no_alignment
+vOTU2248	False				no_alignment				no_alignment
+vOTU2250	False	k141_1397945_length_31307_cov_8.9975_Ji64	82.1624	75.0553	related				no_alignment
+vOTU2251	False				no_alignment				no_alignment
+vOTU2252	False				no_alignment				no_alignment
+vOTU2253	False	k141_851742_length_22570_cov_69.3255_nx4	97.5313	85.8318	species				no_alignment
+vOTU2254	False				no_alignment				no_alignment
+vOTU2255	False				no_alignment				no_alignment
+vOTU2256	False				no_alignment				no_alignment
+vOTU2257	False	k141_1469976_length_5614_cov_5.9625_S45	79.4288	87.58709999999999	related				no_alignment
+vOTU2258	False				no_alignment				no_alignment
+vOTU2259	False	k141_912154_length_34946_cov_13.0004_GU4	84.4262	3.8681	below_af				no_alignment
+vOTU2260	False				no_alignment				no_alignment
+vOTU2262	False				no_alignment				no_alignment
+vOTU2263	False	k141_1015489_length_22703_cov_87.5013_S25	79.7945	27.7831	below_af				no_alignment
+vOTU2264	False				no_alignment				no_alignment
+vOTU2265	False				no_alignment				no_alignment
+vOTU2266	False				no_alignment				no_alignment
+vOTU2267	False				no_alignment				no_alignment
+vOTU2268	False				no_alignment				no_alignment
+vOTU2269	False				no_alignment				no_alignment
+vOTU2271	False	k141_2044258_length_6854_cov_8.0000_nx12	84.43650000000001	17.7799	below_af				no_alignment
+vOTU2272	False				no_alignment				no_alignment
+vOTU2273	False	k141_745889_length_41259_cov_22.4184_HuN7	81.0058	82.2986	related				no_alignment
+vOTU2274	False				no_alignment				no_alignment
+vOTU2275	False				no_alignment				no_alignment
+vOTU2276	False				no_alignment				no_alignment
+vOTU2277	False				no_alignment				no_alignment
+vOTU2278	False				no_alignment				no_alignment
+vOTU2279	False	k141_645157_length_10071_cov_26.9652_NM8	93.3916	98.2808	related				no_alignment
+vOTU2280	False				no_alignment				no_alignment
+vOTU2281	False				no_alignment				no_alignment
+vOTU2282	False	k141_1676154_length_10038_cov_7.0000_CQ2	77.44680000000001	59.853500000000004	related				no_alignment
+vOTU2283	False				no_alignment				no_alignment
+vOTU2284	False	k141_235868_length_16707_cov_16.7355_Ji64	82.67219999999999	85.1498	related				no_alignment
+vOTU2285	False				no_alignment				no_alignment
+vOTU2286	False	k141_411178_length_21392_cov_12.0000_GX7	88.9706	91.0424	related				no_alignment
+vOTU2287	False				no_alignment				no_alignment
+vOTU2288	False				no_alignment				no_alignment
+vOTU2291	False				no_alignment				no_alignment
+vOTU2292	False				no_alignment				no_alignment
+vOTU2293	False				no_alignment				no_alignment
+vOTU2294	False				no_alignment				no_alignment
+vOTU2295	False	k141_422693_length_5549_cov_66.1304_GU15	82.36280000000001	57.0789	related				no_alignment
+vOTU2296	False				no_alignment				no_alignment
+vOTU2297	False				no_alignment				no_alignment
+vOTU2298	False	k141_165412_length_6553_cov_21.6971_S24	81.3531	38.784	below_af				no_alignment
+vOTU2300	False				no_alignment				no_alignment
+vOTU2301	False				no_alignment				no_alignment
+vOTU2302	False				no_alignment				no_alignment
+vOTU2304	False	k141_1084442_length_30319_cov_94.6837_S25	92.81089999999999	98.9744	related				no_alignment
+vOTU2305	False				no_alignment				no_alignment
+vOTU2306	False	k141_180771_length_10618_cov_18.1314_HuN7	81.2882	89.1562	related				no_alignment
+vOTU2307	False				no_alignment				no_alignment
+vOTU2308	False				no_alignment				no_alignment
+vOTU2309	False				no_alignment				no_alignment
+vOTU2310	False				no_alignment				no_alignment
+vOTU2311	False				no_alignment				no_alignment
+vOTU2312	False				no_alignment				no_alignment
+vOTU2313	False				no_alignment				no_alignment
+vOTU2315	False	k141_1339514_length_5718_cov_35.0224_Ji64	74.3026	59.935700000000004	related				no_alignment
+vOTU2316	False				no_alignment				no_alignment
+vOTU2317	False	k141_934781_length_7329_cov_173.0000_GX7	73.8916	39.1766	below_af				no_alignment
+vOTU2318	False				no_alignment				no_alignment
+vOTU2319	False				no_alignment				no_alignment
+vOTU2320	False	k141_118268_length_37933_cov_33.3028_H25	86.5186	81.1715	related				no_alignment
+vOTU2321	False				no_alignment				no_alignment
+vOTU2322	False	k141_1119071_length_23041_cov_12.3242_Ji64	84.06	68.6735	related				no_alignment
+vOTU2323	False				no_alignment				no_alignment
+vOTU2324	False				no_alignment				no_alignment
+vOTU2325	False				no_alignment				no_alignment
+vOTU2327	False	k141_2100169_length_15189_cov_93.2221_H26	82.3348	72.2849	related				no_alignment
+vOTU2328	False	k141_484617_length_5977_cov_21.0000_Ji53	75.77850000000001	37.2663	below_af				no_alignment
+vOTU2329	False				no_alignment				no_alignment
+vOTU2330	False	k141_1078345_length_8043_cov_6.0000_WA26	81.0069	28.1754	below_af				no_alignment
+vOTU2331	False				no_alignment				no_alignment
+vOTU2332	False				no_alignment				no_alignment
+vOTU2333	False				no_alignment				no_alignment
+vOTU2334	False	k141_55980_length_14904_cov_8.0000_Ji64	81.6099	54.8418	related				no_alignment
+vOTU2335	False				no_alignment				no_alignment
+vOTU2336	False	k141_1232122_length_16703_cov_14.0000_Ji64	82.14829999999999	42.6865	below_af				no_alignment
+vOTU2337	False	k141_187430_length_41679_cov_14.1110_Yu31	77.57849999999999	50.4199	related				no_alignment
+vOTU2338	False				no_alignment				no_alignment
+vOTU2339	False				no_alignment				no_alignment
+vOTU2340	False				no_alignment				no_alignment
+vOTU2341	False				no_alignment				no_alignment
+vOTU2342	False				no_alignment				no_alignment
+vOTU2344	False	k141_706978_length_31531_cov_15.5150_H25	81.9786	51.309400000000004	related				no_alignment
+vOTU2345	False	k141_1617392_length_10842_cov_174.0000_S25	83.0366	99.90299999999999	related				no_alignment
+vOTU2346	False				no_alignment				no_alignment
+vOTU2347	False				no_alignment				no_alignment
+vOTU2348	False				no_alignment				no_alignment
+vOTU2349	False				no_alignment				no_alignment
+vOTU2350	False				no_alignment				no_alignment
+vOTU2351	False				no_alignment				no_alignment
+vOTU2352	False				no_alignment				no_alignment
+vOTU2353	False				no_alignment				no_alignment
+vOTU2354	False				no_alignment				no_alignment
+vOTU2355	False	k141_1123471_length_33976_cov_17.9950_S21	82.9639	74.5142	related				no_alignment
+vOTU2356	False				no_alignment				no_alignment
+vOTU2357	False				no_alignment				no_alignment
+vOTU2358	False				no_alignment				no_alignment
+vOTU2359	False				no_alignment				no_alignment
+vOTU2360	False				no_alignment				no_alignment
+vOTU2361	False				no_alignment				no_alignment
+vOTU2362	False	k141_1794344_length_11907_cov_8.0000_H26	81.87870000000001	48.654799999999994	below_af				no_alignment
+vOTU2363	False	k141_2440793_length_10749_cov_13.9730_Ji64	85.5235	46.126400000000004	below_af				no_alignment
+vOTU2364	False	k141_87674_length_6386_cov_16.0000_nx4	87.641	66.094	related				no_alignment
+vOTU2365	False				no_alignment				no_alignment
+vOTU2366	False				no_alignment				no_alignment
+vOTU2367	False				no_alignment				no_alignment
+vOTU2368	False				no_alignment				no_alignment
+vOTU2369	False	k141_1571115_length_18668_cov_12.9872_Ji64	81.1354	37.1392	below_af				no_alignment
+vOTU2370	False	k141_830380_length_5770_cov_44.9721_Ji64	82.1053	10.5127	below_af				no_alignment
+vOTU2371	False				no_alignment				no_alignment
+vOTU2372	False				no_alignment				no_alignment
+vOTU2373	False				no_alignment				no_alignment
+vOTU2375	False				no_alignment				no_alignment
+vOTU2376	False				no_alignment				no_alignment
+vOTU2377	False				no_alignment				no_alignment
+vOTU2378	False				no_alignment				no_alignment
+vOTU2379	False				no_alignment				no_alignment
+vOTU2381	False				no_alignment				no_alignment
+vOTU2382	False	k141_358623_length_32077_cov_28.0503_S21	94.92190000000001	99.9675	related				no_alignment
+vOTU2383	False				no_alignment				no_alignment
+vOTU2384	False				no_alignment				no_alignment
+vOTU2385	False	k141_1345178_length_9956_cov_26.4065_Ji85	83.1224	84.8633	related				no_alignment
+vOTU2386	False				no_alignment				no_alignment
+vOTU2387	False				no_alignment				no_alignment
+vOTU2388	False				no_alignment				no_alignment
+vOTU2389	False				no_alignment				no_alignment
+vOTU2390	False	k141_1571971_length_37900_cov_22.0389_CQ2	81.0078	25.2282	below_af				no_alignment
+vOTU2391	False				no_alignment				no_alignment
+vOTU2392	False				no_alignment				no_alignment
+vOTU2393	False	k141_2354245_length_30750_cov_9.0502_nx12	82.3503	72.416	related				no_alignment
+vOTU2394	False	k141_2582235_length_5427_cov_26.0000_YN6	90.8053	100.0	related				no_alignment
+vOTU2395	False				no_alignment				no_alignment
+vOTU2396	False				no_alignment				no_alignment
+vOTU2397	False				no_alignment				no_alignment
+vOTU2398	False				no_alignment				no_alignment
+vOTU2399	False				no_alignment				no_alignment
+vOTU2400	False				no_alignment				no_alignment
+vOTU2401	False	k141_1067608_length_27142_cov_9.9407_H25	81.6193	59.7386	related				no_alignment
+vOTU2402	False				no_alignment				no_alignment
+vOTU2403	False				no_alignment				no_alignment
+vOTU2404	False	k141_837295_length_59702_cov_9.7329_H26	91.0442	87.9987	related				no_alignment
+vOTU2405	False	k141_1166294_length_55361_cov_38.9429_GX7	80.5456	45.5526	below_af				no_alignment
+vOTU2406	False				no_alignment				no_alignment
+vOTU2407	False				no_alignment				no_alignment
+vOTU2408	False	k141_585258_length_19403_cov_109.1352_Ji64	82.2667	73.6016	related				no_alignment
+vOTU2409	False				no_alignment				no_alignment
+vOTU2410	False				no_alignment				no_alignment
+vOTU2411	False	k141_972287_length_12337_cov_7.0000_H26	89.35640000000001	92.6302	related				no_alignment
+vOTU2412	False				no_alignment				no_alignment
+vOTU2414	False	k141_587456_length_8686_cov_87.0000_WA10	76.22250000000001	73.0341	related				no_alignment
+vOTU2415	False				no_alignment				no_alignment
+vOTU2416	False	k141_2069038_length_6592_cov_26.4495_NM8	91.8582	99.86890000000001	related				no_alignment
+vOTU2417	False				no_alignment				no_alignment
+vOTU2419	False				no_alignment				no_alignment
+vOTU2420	False	k141_1989706_length_8015_cov_7.0000_H21	77.8852	54.2979	related				no_alignment
+vOTU2421	False	k141_1442169_length_14343_cov_11.0000_Ji64	86.9541	58.614999999999995	related				no_alignment
+vOTU2422	False	k141_1983319_length_12150_cov_188.0000_Ji64	78.1752	81.7077	related				no_alignment
+vOTU2423	False	k141_450917_length_22494_cov_98.2794_GX7	76.39590000000001	12.939200000000001	below_af				no_alignment
+vOTU2424	False	k141_388803_length_11704_cov_8.0000_GU4	91.1484	99.8357	related				no_alignment
+vOTU2425	False				no_alignment				no_alignment
+vOTU2426	False				no_alignment				no_alignment
+vOTU2427	False				no_alignment				no_alignment
+vOTU2429	False				no_alignment				no_alignment
+vOTU2430	False				no_alignment				no_alignment
+vOTU2431	False	k141_186073_length_5352_cov_182.8419_nx4	92.0016	86.3816	related				no_alignment
+vOTU2432	False				no_alignment				no_alignment
+vOTU2433	False	k141_359773_length_64885_cov_78.8344_S21	90.1251	76.3331	related				no_alignment
+vOTU2435	False	k141_3386071_length_29170_cov_15.0000_L38	81.2944	41.7188	below_af				no_alignment
+vOTU2436	False				no_alignment				no_alignment
+vOTU2439	False				no_alignment				no_alignment
+vOTU2440	False				no_alignment				no_alignment
+vOTU2441	False				no_alignment				no_alignment
+vOTU2442	False				no_alignment				no_alignment
+vOTU2443	False				no_alignment				no_alignment
+vOTU2444	False	k141_2424385_length_125713_cov_33.4245_GU4	81.4726	68.513	related				no_alignment
+vOTU2445	False				no_alignment				no_alignment
+vOTU2446	False	k141_189685_length_52518_cov_21.4867_HN2	84.9925	87.467	related				no_alignment
+vOTU2447	False				no_alignment				no_alignment
+vOTU2448	False				no_alignment				no_alignment
+vOTU2449	False				no_alignment				no_alignment
+vOTU2450	False	k141_211553_length_7697_cov_15.3408_S25	94.7838	100.0	related				no_alignment
+vOTU2451	False				no_alignment				no_alignment
+vOTU2452	False	k141_1422515_length_22845_cov_33.6991_Ji64	83.5696	62.995999999999995	related				no_alignment
+vOTU2453	False				no_alignment				no_alignment
+vOTU2454	False				no_alignment				no_alignment
+vOTU2455	False				no_alignment				no_alignment
+vOTU2456	False	k141_1907657_length_8020_cov_11.9146_GX7	82.366	74.6856	related				no_alignment
+vOTU2457	False				no_alignment				no_alignment
+vOTU2458	False	k141_1108726_length_23971_cov_16.2310_GS41	75.6107	81.2976	related				no_alignment
+vOTU2459	False				no_alignment				no_alignment
+vOTU2460	False				no_alignment				no_alignment
+vOTU2461	False	k141_1173927_length_11732_cov_22.2140_GX7	78.1383	38.7877	below_af				no_alignment
+vOTU2462	False	k141_940555_length_7815_cov_128.0808_GU14	75.2688	24.652099999999997	below_af				no_alignment
+vOTU2463	False				no_alignment				no_alignment
+vOTU2464	False	k141_1292248_length_18779_cov_9.0000_Ji64	92.3996	99.90050000000001	related				no_alignment
+vOTU2465	False				no_alignment				no_alignment
+vOTU2466	False				no_alignment				no_alignment
+vOTU2467	False				no_alignment				no_alignment
+vOTU2468	False				no_alignment				no_alignment
+vOTU2469	False				no_alignment				no_alignment
+vOTU2470	False				no_alignment				no_alignment
+vOTU2471	False	k141_999688_length_10270_cov_16.5421_GU4	85.4012	93.9867	related				no_alignment
+vOTU2472	False				no_alignment				no_alignment
+vOTU2473	False	k141_777955_length_7086_cov_155.6441_S21	85.8801	51.5282	related				no_alignment
+vOTU2474	False				no_alignment				no_alignment
+vOTU2475	False				no_alignment				no_alignment
+vOTU2476	False				no_alignment				no_alignment
+vOTU2477	False				no_alignment				no_alignment
+vOTU2478	False	k141_1111396_length_112986_cov_18.0000_GS41	85.614	47.3737	below_af				no_alignment
+vOTU2479	False				no_alignment				no_alignment
+vOTU2480	False	k141_1118100_length_32851_cov_30.0000_GS37	89.9471	81.7365	related				no_alignment
+vOTU2481	False				no_alignment				no_alignment
+vOTU2482	False				no_alignment				no_alignment
+vOTU2483	False				no_alignment				no_alignment
+vOTU2484	False	k141_348117_length_10616_cov_22.5668_H25	79.5562	91.48089999999999	related				no_alignment
+vOTU2485	False				no_alignment				no_alignment
+vOTU2486	False				no_alignment				no_alignment
+vOTU2487	False	k141_921689_length_45563_cov_18.5468_SH13	79.04759999999999	31.479000000000003	below_af				no_alignment
+vOTU2488	False				no_alignment				no_alignment
+vOTU0006	True				no_alignment				no_alignment
+vOTU0008	True				no_alignment				no_alignment
+vOTU0009	True	k141_524113_length_5586_cov_17.4457_JL27	90.8481	11.0122	below_af				no_alignment
+vOTU0011	True	k141_1280467_length_7141_cov_10.4041_GU4	98.70020000000001	12.732399999999998	below_af				no_alignment
+vOTU0018	True	k141_714172_length_48514_cov_14.0000_Ji41	99.9979	99.9979	species				no_alignment
+vOTU0030	True				no_alignment				no_alignment
+vOTU0082	True				no_alignment				no_alignment
+vOTU0085	True	k141_1219546_length_20276_cov_14.8999_Ji10|provirus_3_10775	83.6657	32.7958	below_af				no_alignment
+vOTU0101	True				no_alignment				no_alignment
+vOTU0103	True				no_alignment				no_alignment
+vOTU0126	True				no_alignment				no_alignment
+vOTU0146	True				no_alignment				no_alignment
+vOTU0169	True				no_alignment				no_alignment
+vOTU0207	True	k141_311046_length_5174_cov_11.8603_JX15	75.5425	28.8763	below_af				no_alignment
+vOTU0220	True				no_alignment				no_alignment
+vOTU0226	True				no_alignment				no_alignment
+vOTU0231	True				no_alignment				no_alignment
+vOTU0267	True				no_alignment				no_alignment
+vOTU0284	True				no_alignment				no_alignment
+vOTU0312	True	k141_659086_length_37566_cov_46.7707_GS55	74.8787	19.7361	below_af				no_alignment
+vOTU0318	True				no_alignment				no_alignment
+vOTU0358	True	k141_2125421_length_5008_cov_1222.0000_Ji10	80.8564	46.719699999999996	below_af				no_alignment
+vOTU0426	True				no_alignment				no_alignment
+vOTU0440	True				no_alignment				no_alignment
+vOTU0441	True				no_alignment				no_alignment
+vOTU0446	True				no_alignment				no_alignment
+vOTU0453	True				no_alignment				no_alignment
+vOTU0516	True	k141_1249399_length_14652_cov_99.4911_H1	77.0	9.84529	below_af				no_alignment
+vOTU0518	True				no_alignment				no_alignment
+vOTU0643	True				no_alignment				no_alignment
+vOTU0664	True				no_alignment				no_alignment
+vOTU0734	True				no_alignment				no_alignment
+vOTU0793	True				no_alignment				no_alignment
+vOTU0797	True	k141_2779063_length_5680_cov_5.0000_JL6	88.92989999999999	7.97258	below_af				no_alignment
+vOTU0843	True	k141_940667_length_18387_cov_496.7964_JL27	97.7938	100.0	species				no_alignment
+vOTU0875	True				no_alignment				no_alignment
+vOTU0898	True				no_alignment				no_alignment
+vOTU0936	True				no_alignment				no_alignment
+vOTU0945	True	k141_3293093_length_5593_cov_257.0000_SD66	81.8665	41.0073	below_af				no_alignment
+vOTU1004	False				no_alignment				no_alignment
+vOTU1026	False	k141_942820_length_112960_cov_19.9945_GU7|provirus_77181_112958	73.599	16.5533	below_af				no_alignment
+vOTU1031	False				no_alignment				no_alignment
+vOTU1058	False				no_alignment				no_alignment
+vOTU1097	False				no_alignment				no_alignment
+vOTU1106	False				no_alignment				no_alignment
+vOTU1197	False	k141_1673160_length_26908_cov_8.0000_GU7	94.1321	100.0	related				no_alignment
+vOTU1377	False				no_alignment				no_alignment
+vOTU1378	False				no_alignment				no_alignment
+vOTU1479	False				no_alignment				no_alignment
+vOTU1496	False				no_alignment				no_alignment
+vOTU1515	False				no_alignment				no_alignment
+vOTU1580	False				no_alignment				no_alignment
+vOTU1838	False				no_alignment				no_alignment
+vOTU1893	False				no_alignment				no_alignment
+vOTU1898	False				no_alignment				no_alignment
+vOTU1905	False	k141_1536848_length_12215_cov_58.8943_JX15	81.7204	15.8271	below_af				no_alignment
+vOTU1926	False				no_alignment				no_alignment
+vOTU1979	False				no_alignment				no_alignment
+vOTU2029	False	k141_296586_length_6342_cov_39.7760_JX15	94.7681	100.0	related				no_alignment
+vOTU2038	False	k141_1204330_length_5318_cov_741.0000_JX15	82.4579	37.3921	below_af				no_alignment
+vOTU2104	False	k141_1145111_length_5422_cov_5.3927_JL7	99.6879	77.4086	related				no_alignment
+vOTU2209	False				no_alignment				no_alignment
+vOTU2237	False	k141_1204330_length_5318_cov_741.0000_JX15	94.2767	100.0	related				no_alignment
+vOTU2289	False	k141_1198841_length_6180_cov_491.0000_JX15	92.50319999999999	75.31099999999999	related				no_alignment
+vOTU2418	False				no_alignment				no_alignment
