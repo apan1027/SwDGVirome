@@ -66,6 +66,7 @@ Thumbs.db
 !/analyses/data/.gitkeep
 !/analyses/data/00-raw/
 /analyses/data/00-raw/*
+!/analyses/data/00-raw/d12-supplementary-tables-and-fig-s9/
 !/analyses/data/00-raw/d00-resource/
 /analyses/data/00-raw/d00-resource/*
 !/analyses/data/00-raw/d00-resource/imgvr_source.tsv
@@ -92,13 +93,13 @@ Thumbs.db
 /analyses/data/10-figs7-folA-candidate/*
 !/analyses/data/10-figs7-folA-candidate/preview_png/
 /analyses/data/10-figs7-folA-candidate/preview_png/*
-!/analyses/data/10-figs7-folA-candidate/preview_png/FigS7a_vOTU0027_genomic_context.png
-!/analyses/data/10-figs7-folA-candidate/preview_png/FigS7b_folA_structure.png
+!/analyses/data/10-figs7-folA-candidate/preview_png/FigS8a_vOTU0027_genomic_context.png
+!/analyses/data/10-figs7-folA-candidate/preview_png/FigS8b_folA_structure.png
 !/analyses/data/11-figs8-public-reference/
 /analyses/data/11-figs8-public-reference/*
 !/analyses/data/11-figs8-public-reference/preview_png/
 /analyses/data/11-figs8-public-reference/preview_png/*
-!/analyses/data/11-figs8-public-reference/preview_png/FigS8_public_reference_coverage_compact.png
+!/analyses/data/11-figs8-public-reference/preview_png/FigS9_public_reference_coverage_compact.png
 !/analyses/data/16-amg-targeted-validation/
 /analyses/data/16-amg-targeted-validation/*
 !/analyses/data/16-amg-targeted-validation/structures/

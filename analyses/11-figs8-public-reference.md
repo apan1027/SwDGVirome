@@ -1,8 +1,8 @@
-11-figs8-public-reference
+Step 11: Figure S9 — published reference coverage
 ================
 today
 
-**Updated: 2026-09-22 15:20:23 CET.**
+**Updated: 2026-11-28 22:33:40 CET.**
 
 ``` r
 suppressPackageStartupMessages({
@@ -64,7 +64,7 @@ coverage_colour <- function(x) {
   rgb <- colour_ramp(x / 100)
   grDevices::rgb(rgb[, 1], rgb[, 2], rgb[, 3], maxColorValue = 255)
 }
-draw_s8 <- function() {
+draw_s9 <- function() {
   grid::pushViewport(grid::viewport(gp = grid::gpar(fontfamily = "Arial", col = "#1A2026")))
   on.exit(grid::popViewport())
   left <- .205; bottom <- .13; top <- .82; gap <- .018
@@ -110,15 +110,15 @@ draw_s8 <- function() {
 }
 ```
 
-### Task 3: Export Figure S8
+### Task 3: Export Figure S9
 
 ``` r
 tiff_dir <- path_target("tiff_panels")
 preview_dir <- path_target("preview_png")
 dir.create(tiff_dir, recursive = TRUE, showWarnings = FALSE)
 dir.create(preview_dir, recursive = TRUE, showWarnings = FALSE)
-stem <- "FigS8_public_reference_coverage_compact"
-save_s8 <- function(filename, tiff = TRUE) {
+stem <- "FigS9_public_reference_coverage_compact"
+save_s9 <- function(filename, tiff = TRUE) {
   if (tiff) {
     ragg::agg_tiff(filename, width = panel_width, height = panel_height, units = "in",
                    res = 600, background = "white", compression = "lzw", bitsize = 8)
@@ -128,20 +128,20 @@ save_s8 <- function(filename, tiff = TRUE) {
   }
   on.exit(grDevices::dev.off(), add = TRUE)
   grid::grid.newpage()
-  draw_s8()
+  draw_s9()
 }
-save_s8(file.path(tiff_dir, paste0(stem, ".tiff")))
-save_s8(file.path(preview_dir, paste0(stem, ".png")), tiff = FALSE)
-utils::write.csv(plot_data, path_target("FigS8_values_used.csv"), row.names = FALSE)
+save_s9(file.path(tiff_dir, paste0(stem, ".tiff")))
+save_s9(file.path(preview_dir, paste0(stem, ".png")), tiff = FALSE)
+utils::write.csv(plot_data, path_target("FigS9_values_used.csv"), row.names = FALSE)
 utils::write.csv(data.frame(file = basename(input_file), md5 = unname(tools::md5sum(input_file))),
-                 path_target("FigS8_input_manifest.csv"), row.names = FALSE)
-writeLines(capture.output(sessionInfo()), path_target("FigS8_sessionInfo.txt"))
+                 path_target("FigS9_input_manifest.csv"), row.names = FALSE)
+writeLines(capture.output(sessionInfo()), path_target("FigS9_sessionInfo.txt"))
 ```
 
-<img src="data/11-figs8-public-reference/preview_png/FigS8_public_reference_coverage_compact.png" alt="" width="1370" />
+<img src="data/11-figs8-public-reference/preview_png/FigS9_public_reference_coverage_compact.png" alt="" width="1370" />
 \### Task 4: Export Table S2 public-reference matches
 
-This table exports the archived sequence-match records. Figure S8
+This table exports the archived sequence-match records. Figure S9
 reports published coverage for the same six references; the two inputs
 remain separate. No nucleotide alignment or read mapping is rerun here.
 
@@ -190,7 +190,7 @@ local({
       "Average nucleotide identity (%). Query is a representative in the present 962-vOTU primary catalogue; reference is a deposited Äspö contig.",
       "Query aligned (%) and Reference aligned (%) use the query and reference lengths as separate denominators. Values are on a 0-100 scale.",
       "Existing alignment records meeting ANI >=95% and query-aligned fraction >=85% were retained. No new alignment or cross-study species dereplication was performed for this comparison.",
-      "Multiple current representatives can match different parts of the same longer reference. Nine matched representatives and six references do not establish either nine or six shared viral species. Published reference coverage across external libraries is shown in Fig. S8.",
+      "Multiple current representatives can match different parts of the same longer reference. Nine matched representatives and six references do not establish either nine or six shared viral species. Published reference coverage across external libraries is shown in Fig. S9.",
       "Numerical values retain the precision of the source records. Percentage columns display two decimal places; a zero displays as 0. Lengths are integer base pairs."
     ), stringsAsFactors = FALSE
   )
@@ -243,7 +243,7 @@ local({
 Table S2. Sequence matches linking the primary catalogue to published
 Äspö contigs.
 
-    ## Verified Excel export: 9 representatives, 6 references; /Users/pan/Library/CloudStorage/OneDrive-HelmholtzZentrumMünchen/Documents/Project 6_Sweden water p0057/p0057projthis/SwDGVirome/analyses/data/11-figs8-public-reference/Table_S2_public_reference_matches.xlsx
+    ## Verified Excel export: 9 representatives, 6 references; data/11-figs8-public-reference/Table_S2_public_reference_matches.xlsx
 
 ## Files written
 
@@ -253,9 +253,9 @@ projthis::proj_dir_info(path_target(), tz = "CET") %>% knitr::kable()
 
 | path                                   | type      |  size | modification_time   |
 |:---------------------------------------|:----------|------:|:--------------------|
-| FigS8_input_manifest.csv               | file      |    83 | 2026-09-22 15:20:29 |
-| FigS8_sessionInfo.txt                  | file      | 6.83K | 2026-09-22 15:20:29 |
-| FigS8_values_used.csv                  | file      | 4.31K | 2026-09-22 15:20:29 |
-| Table_S2_public_reference_matches.xlsx | file      | 8.85K | 2026-09-22 15:20:30 |
-| preview_png                            | directory |    96 | 2026-09-22 14:51:32 |
-| tiff_panels                            | directory |    96 | 2026-09-22 14:51:32 |
+| FigS9_input_manifest.csv               | file      |    83 | 2026-11-28 22:33:41 |
+| FigS9_sessionInfo.txt                  | file      |  6.9K | 2026-11-28 22:33:41 |
+| FigS9_values_used.csv                  | file      | 4.31K | 2026-11-28 22:33:41 |
+| Table_S2_public_reference_matches.xlsx | file      | 8.85K | 2026-11-28 22:33:42 |
+| preview_png                            | directory |    96 | 2026-11-28 22:33:41 |
+| tiff_panels                            | directory |    96 | 2026-11-28 22:33:41 |

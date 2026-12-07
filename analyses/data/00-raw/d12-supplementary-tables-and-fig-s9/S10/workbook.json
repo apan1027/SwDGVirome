@@ -1,0 +1,62 @@
+{
+  "readme": [
+    [
+      "table",
+      "Table S10"
+    ],
+    [
+      "online_resource",
+      11
+    ],
+    [
+      "subject",
+      "Host predictions and the published Aspo HRL community baseline"
+    ],
+    [],
+    [
+      "sheet",
+      "rows",
+      "source"
+    ],
+    [
+      "iphop",
+      24,
+      "analyses/data/31-revision-stats/S7-iphop-confidence.tsv"
+    ],
+    [
+      "literature_baseline",
+      31,
+      "analyses/manuscript/review-report/revision-r1/evidence/aspo-literature-baseline.tsv"
+    ]
+  ],
+  "columns": {
+    "iphop": [
+      "sample",
+      "catalogue",
+      "prediction_level",
+      "catalogue_size",
+      "detected_n",
+      "confidence_ge80_catalogue_n",
+      "confidence_ge80_detected_n",
+      "confidence_ge80_detected_pct"
+    ],
+    "literature_baseline": [
+      "ref_number",
+      "first_author",
+      "year",
+      "journal",
+      "doi",
+      "site",
+      "depth_m",
+      "water_type",
+      "fraction_sampled",
+      "method",
+      "reported_lineages",
+      "patescibacteria_pct",
+      "campylobacterota_pct",
+      "desulfobacterota_pct",
+      "source_quote",
+      "source_location"
+    ]
+  }
+}

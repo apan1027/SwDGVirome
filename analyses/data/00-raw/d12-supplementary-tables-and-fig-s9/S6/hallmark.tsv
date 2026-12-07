@@ -1,0 +1,4 @@
+sample_id	marker	layer	selection	orfs	reads	mapped_reads	ppm_mapped
+DA	phrog	viral	all_viral_layer	51	11816	5393540	2190.8
+DA	phrog	viral	excl_lambda_vOTU0018	50	10201	5393540	1891.3
+DA	phrog	viral	excl_26_reference_associated	46	9708	5393540	1799.9

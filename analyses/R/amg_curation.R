@@ -166,7 +166,7 @@ build_amg_evidence <- function(analysis_dir, output_dir = NULL) {
     list("targeted_tmalign_results.csv", "query", c("reference","comparison","tm_score_norm_query","tm_score_norm_reference","aligned_length","rmsd_angstrom","seq_identity_over_alignment","tool","access_utc"), "Targeted structural alignment", "Query identity and original TM-align output cross-checked for the 1SUR and 1RX2 comparisons"),
     list("targeted_structure_assessment.csv", "target", c("kind","method","n_residues","mean_plddt","median_plddt","min_plddt","max_plddt","frac_plddt_gt70","frac_plddt_gt90","source","access_utc"), "Structure model quality", "Candidate-sequence model; predicted structure does not establish activity"),
     list("targeted_annotation_hits.csv", "protein_id", c("database","hit_id","hit_description","evalue","bitscore","percent_identity","query_coverage","target_coverage","query_len","target_len","is_best_hit"), "Archived targeted annotation hit", "Archived extraction; recheck identity/length against current source records; not automatically adopted as a functional conclusion"),
-    list("targeted_tree_placement.csv", "query_tip", c("gene_set","rooting","ancestor_level","n_other_tips","support_shalrt_ufboot","clade_composition","nearest_characterised_reference","nearest_characterised_distance","tree_file"), "Targeted phylogenetic placement", "Archived targeted tree analysis; distinct from historical Figure S6 trees"),
+    list("targeted_tree_placement.csv", "query_tip", c("gene_set","rooting","ancestor_level","n_other_tips","support_shalrt_ufboot","clade_composition","nearest_characterised_reference","nearest_characterised_distance","tree_file"), "Targeted phylogenetic placement", "Archived targeted tree analysis; distinct from the original phylogenetic trees (now Fig. S7)"),
     list("additional_candidate_orfs.csv", "protein_id", c("protein_length_aa","observed_aa_length","start_position","end_position","strand","starts_with_M","internal_stop","ambiguous_residues","sequence_available","length_consistent_with_coords","sequence_source_file"), "Targeted sequence identity", "Archived ORF identity and sequence checks"),
     list("additional_axisB_family_assignment.csv", "protein_id", c("protein_length_aa","best_pfam_family","best_pfam_accession","pfam_evalue","pfam_bitscore","pfam_n_envelopes","pfam_hmm_spans","pfam_envelope_spans","pfam_domain_ievalues","pfam_domain_bitscores","pfam_model_coverage","pfam_query_coverage","domain_completeness","other_pfam_cutga","permissive_only_pfam","distinct_kegg_orthologues"), "Additional HMMER domain evidence", "Raw HMMER domain outputs cross-checked; pfam_bitscore is the full-sequence score; old functional verdicts excluded"),
     list("additional_axisC_function_summary.csv", "protein_id", c("candidate_length_aa","best_reference_accession","reference_length_aa","sequence_identity_pct","query_coverage_pct","reference_coverage_pct","key_positions_checked","key_positions_conserved","key_residues_present","key_residues_absent","tm_score_norm_reference","tm_score_norm_query","rmsd_angstrom","aligned_residues","structure_status","experimental_data_for_this_orf"), "Additional functional comparison", "Archived summary; raw rfbA/acpP TM-align output unavailable in this package; low-identity residue mappings require caution"),
@@ -229,8 +229,11 @@ build_amg_evidence <- function(analysis_dir, output_dir = NULL) {
     "data/00-raw/d04-amg-curation/targeted_mec_proxy_pfam_scan.csv", j, proxy$query[j],
     "REFERENCE PROXY ONLY: not a recovered candidate sequence or direct candidate domain scan")
 
+  gene_label <- frozen$gene_label
+  truncated <- endsWith(gene_label, "...") & !is.na(gene_label) & amg_present(frozen$dbids)
+  gene_label[truncated] <- frozen$dbids[truncated]
   summary <- data.frame(vOTU_id = keys$vOTU_id, protein_id = keys$protein_id,
-    annotation_label = frozen$gene_label, annotation_tools = "", original_KO_EC = "",
+    annotation_label = gene_label, annotation_tools = "", original_KO_EC = "",
     reporting_status = "Unresolved candidate AMG",
     function_assessment = "Automated annotation recorded; specific biochemical function not established by an individual targeted assessment.",
     auxiliary_role = "Not established", review_scope = "Annotation and genomic-context screening",

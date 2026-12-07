@@ -1,8 +1,8 @@
-# 10-figs7-folA-candidate
+Step 10: Figure S8 — folA candidate
+================
+today
 
-2026-09-15
-
-**Updated: 2026-09-15 15:12:15 CET.**
+**Updated: 2026-11-28 22:33:24 CET.**
 
 ``` r
 suppressPackageStartupMessages({
@@ -16,7 +16,7 @@ suppressPackageStartupMessages({
 
 ## Tasks
 
-### Task 1: Read the archived Figure S7 inputs
+### Task 1: Read the archived Figure S8 inputs
 
 Panel a is redrawn from the per-ORF coordinate/annotation table. Panel b
 is assembled from the archived PyMOL structural overlay and TM-align
@@ -36,7 +36,7 @@ evidence_dir <- here::here("data", "16-amg-targeted-validation")
 orf_file <- file.path(evidence_dir, "tables", "genomic_context_orfs.csv")
 score_file <- file.path(evidence_dir, "tables", "superposition_verification.csv")
 if (!all(file.exists(c(orf_file, score_file)))) {
-  stop("Missing S7 input tables in: ", evidence_dir)
+  stop("Missing S8 input tables in: ", evidence_dir)
 }
 
 orf_all <- utils::read.csv(orf_file, stringsAsFactors = FALSE, check.names = FALSE)
@@ -81,7 +81,7 @@ panel_height <- 3.35
 ### Task 2: Define the two panel drawing functions
 
 ``` r
-draw_s7a <- function(orfs) {
+draw_s8a <- function(orfs) {
   colours <- c(
     viral_structural = "#2C7FB8", viral_replication = "#7B3294",
     metabolic_candidate = "#E66101", hypothetical = "#D9D9D9"
@@ -203,7 +203,7 @@ draw_s7a <- function(orfs) {
   legend_item(.785, .085, colours[4], "hypothetical")
 }
 
-draw_s7b <- function(structure_image, metrics) {
+draw_s8b <- function(structure_image, metrics) {
   grid::pushViewport(grid::viewport(gp = grid::gpar(fontfamily = "Times New Roman")))
   on.exit(grid::popViewport())
   grid::grid.text(
@@ -266,29 +266,23 @@ save_panel <- function(draw_function, stem) {
   write_one(file.path(preview_dir, paste0(stem, ".png")), 200, FALSE)
 }
 
-save_panel(function() draw_s7a(orfs), "FigS7a_vOTU0027_genomic_context")
-save_panel(function() draw_s7b(structure_image, metrics), "FigS7b_folA_structure")
+save_panel(function() draw_s8a(orfs), "FigS8a_vOTU0027_genomic_context")
+save_panel(function() draw_s8b(structure_image, metrics), "FigS8b_folA_structure")
 
 # Small audit outputs: the exact records and inputs used for these panels.
-utils::write.csv(orfs, path_target("FigS7a_ORF_coordinates_used.csv"), row.names = FALSE)
-utils::write.csv(metrics, path_target("FigS7b_structure_metrics_used.csv"), row.names = FALSE)
+utils::write.csv(orfs, path_target("FigS8a_ORF_coordinates_used.csv"), row.names = FALSE)
+utils::write.csv(metrics, path_target("FigS8b_structure_metrics_used.csv"), row.names = FALSE)
 input_files <- c(orf_file, score_file, structure_file)
 utils::write.csv(
   data.frame(input = input_files, md5 = unname(tools::md5sum(input_files))),
-  path_target("FigS7_input_manifest.csv"), row.names = FALSE
+  path_target("FigS8_input_manifest.csv"), row.names = FALSE
 )
-writeLines(capture.output(sessionInfo()), path_target("FigS7_sessionInfo.txt"))
+writeLines(capture.output(sessionInfo()), path_target("FigS8_sessionInfo.txt"))
 ```
 
 ### Preview
 
-<img
-src="data/10-figs7-folA-candidate/preview_png/FigS7a_vOTU0027_genomic_context.png"
-style="width:100.0%" />
-
-<img
-src="data/10-figs7-folA-candidate/preview_png/FigS7b_folA_structure.png"
-style="width:100.0%" />
+<img src="data/10-figs7-folA-candidate/preview_png/FigS8a_vOTU0027_genomic_context.png" alt="" width="100%" /><img src="data/10-figs7-folA-candidate/preview_png/FigS8b_folA_structure.png" alt="" width="100%" />
 
 ## Files written
 
@@ -301,9 +295,9 @@ projthis::proj_dir_info(path_target(), tz = "CET") %>% knitr::kable()
 
 | path                              | type      |   size | modification_time   |
 |:----------------------------------|:----------|-------:|:--------------------|
-| FigS7_input_manifest.csv          | file      |    538 | 2026-09-15 15:12:24 |
-| FigS7_sessionInfo.txt             | file      |  6.83K | 2026-09-15 15:12:24 |
-| FigS7a_ORF_coordinates_used.csv   | file      | 26.71K | 2026-09-15 15:12:24 |
-| FigS7b_structure_metrics_used.csv | file      |    833 | 2026-09-15 15:12:24 |
-| preview_png                       | directory |    128 | 2026-09-15 15:12:24 |
-| tiff_panels                       | directory |    128 | 2026-09-15 15:12:23 |
+| FigS8_input_manifest.csv          | file      |    514 | 2026-11-28 22:33:39 |
+| FigS8_sessionInfo.txt             | file      |  6.83K | 2026-11-28 22:33:39 |
+| FigS8a_ORF_coordinates_used.csv   | file      | 26.71K | 2026-11-28 22:33:39 |
+| FigS8b_structure_metrics_used.csv | file      |    833 | 2026-11-28 22:33:39 |
+| preview_png                       | directory |    128 | 2026-11-28 22:33:39 |
+| tiff_panels                       | directory |    128 | 2026-11-28 22:33:38 |

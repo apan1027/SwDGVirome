@@ -1,0 +1,5 @@
+sample_id	integration_excision_reads	integrase_reads	ribosomal_reads	rna_polymerase_reads	integration_excision_to_ribosomal	integrase_to_ribosomal	integration_excision_to_rna_polymerase	integration_excision_to_ribosomal_fold_vs_bs	integration_excision_to_ribosomal_rank_desc	integrase_to_ribosomal_fold_vs_bs	integrase_to_ribosomal_rank_desc	integration_excision_to_rna_polymerase_fold_vs_bs	integration_excision_to_rna_polymerase_rank_desc
+BS	11303	9280	827	130	13.667472793228537	11.221281741233375	86.94615384615385	1.0	1	1.0	1	1.0	1
+SA	48383	18354	5990	5840	8.07729549248748	3.0641068447412354	8.284760273972603	0.5909867621239623	4	0.2730621078233838	4	0.09528610418618405	4
+IA	64959	22421	5822	5115	11.157506011679835	3.8510821023703197	12.699706744868035	0.8163547263256855	3	0.3431944933901136	3	0.14606404289417363	3
+DA	77459	35365	6251	3968	12.391457366821308	5.657494800831867	19.520917338709676	0.9066385244944901	2	0.5041754526172364	2	0.22451731876778358	2

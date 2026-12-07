@@ -1,0 +1,147 @@
+{
+  "readme": [
+    [
+      "table",
+      "Table S8"
+    ],
+    [
+      "online_resource",
+      9
+    ],
+    [
+      "subject",
+      "Candidate auxiliary metabolic genes"
+    ],
+    [],
+    [
+      "sheet",
+      "rows",
+      "source"
+    ],
+    [
+      "carriers",
+      241,
+      "analyses/data/31-revision-stats/S4-amg-records.tsv"
+    ],
+    [
+      "contig_length",
+      4,
+      "analyses/data/31-revision-stats/S4-amg-contig-length.tsv"
+    ],
+    [
+      "labels",
+      78,
+      "analyses/data/31-revision-stats/S4-amg-label-map.tsv"
+    ],
+    [
+      "gene_ranks",
+      320,
+      "Fig. 4b per-library TPM matrix (64 annotation labels)"
+    ],
+    [
+      "pathway_ranks",
+      49,
+      "analyses/manuscript/review-report/revision-r1/evidence/fig4a-pathway-ranks.tsv"
+    ],
+    [
+      "function_vs_distribution",
+      24,
+      "Fig. 4b TPM matrix and functional assignments listed in this workbook"
+    ],
+    [],
+    [
+      "gene_ranks",
+      "Ranking",
+      "Each scenario uses the sum of the displayed TPM values from the included libraries. “none” reproduces Fig. 4b. Excluding BS gives Fig. S6b. Equal sums share the lowest numerical rank in their tie group."
+    ],
+    [
+      "function_vs_distribution",
+      "Gene labels",
+      "Includes all Fig. 4b labels plus additional candidates from the functional comparison. Rank and top20 refer to the four-library Fig. 4b ranking."
+    ],
+    [
+      "contig_length",
+      "Length sensitivity",
+      "These rankings compare contig-length cutoffs within the separate annotation sensitivity analysis. The 5,000 bp row provides the baseline for that sheet. Use gene_ranks for Fig. 4b and Fig. S6b."
+    ]
+  ],
+  "columns": {
+    "carriers": [
+      "vOTU_id",
+      "contig_id",
+      "contig_length",
+      "protein_id",
+      "gene_label",
+      "dbids",
+      "annotation_sources",
+      "descriptions"
+    ],
+    "contig_length": [
+      "cutoff_bp",
+      "raw_annotation_rows",
+      "unique_protein_dbid_records",
+      "unique_protein_gene_records",
+      "unique_proteins",
+      "carrier_votu_n",
+      "min_length",
+      "median_length",
+      "q25_length",
+      "q75_length",
+      "iqr_length",
+      "top20_n",
+      "top20_ordered",
+      "retained_vs_primary",
+      "entered_vs_primary",
+      "exited_vs_primary"
+    ],
+    "labels": [
+      "dbid",
+      "db_desc",
+      "gene_label"
+    ],
+    "gene_ranks": [
+      "gene_label",
+      "tpm_sum",
+      "rank",
+      "top20",
+      "excluded_sample",
+      "baseline_top20",
+      "membership_change",
+      "tpm_BS",
+      "tpm_SA",
+      "tpm_IA",
+      "tpm_DA"
+    ],
+    "pathway_ranks": [
+      "pathway_id",
+      "pathway_name",
+      "kegg_class",
+      "tpm_BS",
+      "tpm_SA",
+      "tpm_IA",
+      "tpm_DA",
+      "tpm_four_sample",
+      "tpm_three_aquifer",
+      "rank_four_sample",
+      "rank_three_aquifer",
+      "tied_at_this_rank",
+      "tie_group_size",
+      "n_samples_detected_TPM_gt_0"
+    ],
+    "function_vs_distribution": [
+      "gene_label",
+      "BS",
+      "DA",
+      "IA",
+      "SA",
+      "rank",
+      "top20",
+      "functional_group",
+      "distribution_order",
+      "highest_tpm_sample",
+      "highest_sample_pct_of_sum",
+      "dbids",
+      "descriptions"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+pathway_id	pathway_name	kegg_class	tpm_BS	tpm_SA	tpm_IA	tpm_DA	tpm_four_sample	tpm_three_aquifer	rank_four_sample	rank_three_aquifer	tied_at_this_rank	tie_group_size
+map01100	Metabolic pathways	Global and overview maps	167805.7473	204500.1854	17560.9217	344045.7047	733912.559	566106.8118	1	1	no	1
+map01120	Microbial metabolism in diverse environments	Global and overview maps	19774.2521	10868.3464	0.0	178557.5237	209200.1221	189425.87	2	2	no	1
+map00920	Sulfur metabolism	Energy metabolism	13453.5964	9813.1094	0.0	178539.6626	201806.3684	188352.772	3	3	yes	2
+map01320	Sulfur cycle	Global and overview maps	13453.5964	9813.1094	0.0	178539.6626	201806.3684	188352.772	3	3	yes	2
+map00270	Cysteine and methionine metabolism	Amino acid metabolism	17510.8114	64807.0865	15003.6898	45083.6339	142405.2217	124894.4103	5	5	no	1
+map01232	Nucleotide metabolism	Global and overview maps	41235.6009	7179.9027	43.6591	77515.9507	125975.1134	84739.5124	6	7	no	1
+map00240	Pyrimidine metabolism	Nucleotide metabolism	40347.8964	7131.7207	21.9727	77515.9507	125017.5405	84669.6441	7	8	no	1
+map01110	Biosynthesis of secondary metabolites	Global and overview maps	14499.7012	78327.2493	2069.7614	5366.1491	100262.8611	85763.1598	8	6	no	1
+map00983	Drug metabolism - other enzymes	Xenobiotics biodegradation and metabolism	6252.4399	1648.1354	0.0	77456.2837	85356.8589	79104.419	9	9	no	1
+map01240	Biosynthesis of cofactors	Global and overview maps	24411.0318	28527.5339	1276.0339	24131.6766	78346.2762	53935.2444	10	10	no	1
+map01250	Biosynthesis of nucleotide sugars	Global and overview maps	26665.7533	31002.5512	276.3785	5361.2656	63305.9486	36640.1953	11	11	no	1
+map00541	Biosynthesis of various nucleotide sugars	Glycan biosynthesis and metabolism	22729.2278	30167.0725	253.4876	5281.0038	58430.7917	35701.5639	12	12	no	1
+map00540	Lipopolysaccharide biosynthesis	Glycan biosynthesis and metabolism	10111.9391	32475.9241	143.2937	0.0	42731.157	32619.2178	13	16	no	1
+map00521	Streptomycin biosynthesis	Biosynthesis of other secondary metabolites	2550.2505	27525.1411	199.362	5255.8947	35530.6482	32980.3978	14	13	yes	3
+map00523	Polyketide sugar unit biosynthesis	Metabolism of terpenoids and polyketides	2550.2505	27525.1411	199.362	5255.8947	35530.6482	32980.3978	14	13	yes	3
+map00525	Acarbose and validamycin biosynthesis	Biosynthesis of other secondary metabolites	2550.2505	27525.1411	199.362	5255.8947	35530.6482	32980.3978	14	13	yes	3
+map01055	Biosynthesis of vancomycin group antibiotics	Metabolism of terpenoids and polyketides	2014.2574	27525.1411	199.362	0.0	29738.7605	27724.5031	17	17	no	1
+map00860	Porphyrin metabolism	Metabolism of cofactors and vitamins	5848.6903	20078.6811	1201.9861	229.687	27359.0446	21510.3543	18	18	no	1
+map00670	One carbon pool by folate	Metabolism of cofactors and vitamins	10801.467	1108.5113	7.8645	13132.8026	25050.6454	14249.1784	19	20	no	1
+map00230	Purine metabolism	Nucleotide metabolism	19619.7657	3148.2979	21.6864	2.668	22792.418	3172.6522	20	28	no	1
+map00998	Biosynthesis of various antibiotics	Biosynthesis of other secondary metabolites	716.8688	19594.8334	712.4352	0.0	21024.1375	20307.2687	21	19	no	1
+map00790	Folate biosynthesis	Metabolism of cofactors and vitamins	5884.0705	270.2444	7.8645	13163.7085	19325.8879	13441.8174	22	21	no	1
+map00572	Arabinogalactan biosynthesis - Mycobacterium	Glycan biosynthesis and metabolism	14513.6386	2721.7327	0.0	0.0	17235.3712	2721.7327	23	29	no	1
+map00520	Amino sugar and nucleotide sugar metabolism	Glycan biosynthesis and metabolism	9375.0518	1614.1564	22.8909	5336.1565	16348.2555	6973.2038	24	25	no	1
+map00740	Riboflavin metabolism	Metabolism of cofactors and vitamins	1257.9736	118.2525	0.0	13106.3833	14482.6094	13224.6358	25	22	no	1
+map00130	Ubiquinone and other terpenoid-quinone biosynthesis	Metabolism of cofactors and vitamins	5984.3385	7165.2699	21.606	110.2544	13281.4688	7297.1304	26	24	no	1
+map00730	Thiamine metabolism	Metabolism of cofactors and vitamins	0.0	0.0	0.0	10651.3796	10651.3796	10651.3796	27	23	no	1
+map00250	Alanine, aspartate and glutamate metabolism	Amino acid metabolism	4008.7509	4991.6646	53.2313	0.0	9053.6468	5044.8959	28	26	no	1
+map01230	Biosynthesis of amino acids	Global and overview maps	3653.5256	4979.4568	31.5449	0.0	8664.5273	5011.0017	29	27	no	1
+map00760	Nicotinate and nicotinamide metabolism	Metabolism of cofactors and vitamins	7755.7761	768.3286	31.3415	0.0	8555.4462	799.6701	30	34	no	1
+map00040	Pentose and glucuronate interconversions	Carbohydrate metabolism	5788.1765	1019.2628	0.0	17.8611	6825.3004	1037.1239	31	32	no	1
+map00053	Ascorbate and aldarate metabolism	Carbohydrate metabolism	5804.487	905.823	22.8909	5.3096	6738.5105	934.0234	32	33	no	1
+map00051	Fructose and mannose metabolism	Carbohydrate metabolism	4459.8284	630.364	27.0628	12.5546	5129.8098	669.9814	33	35	no	1
+map00571	Lipoarabinomannan (LAM) biosynthesis	Glycan biosynthesis and metabolism	2811.6137	1220.9403	0.0	16.0896	4048.6436	1237.0299	34	30	no	1
+map00510	N-Glycan biosynthesis	Glycan biosynthesis and metabolism	1653.1812	917.2374	56.3668	183.0418	2809.8273	1156.646	35	31	no	1
+map00052	Galactose metabolism	Carbohydrate metabolism	2288.8197	309.4824	0.0	0.0	2598.3021	309.4824	36	37	no	1
+map00561	Glycerolipid metabolism	Lipid metabolism	2191.5536	173.946	7.8645	28.6626	2402.0266	210.4731	37	40	no	1
+map00550	Peptidoglycan biosynthesis	Glycan biosynthesis and metabolism	1789.3747	327.4095	0.0	32.8143	2149.5985	360.2239	38	36	no	1
+map00330	Arginine and proline metabolism	Amino acid metabolism	1394.5109	114.2671	0.0	0.0	1508.778	114.2671	39	45	no	1
+map01040	Biosynthesis of unsaturated fatty acids	Lipid metabolism	830.9212	240.5085	0.0	0.0	1071.4297	240.5085	40	38	yes	2
+map01212	Fatty acid metabolism	Global and overview maps	830.9212	240.5085	0.0	0.0	1071.4297	240.5085	40	38	yes	2
+map00410	beta-Alanine metabolism	Metabolism of other amino acids	901.9538	127.1452	22.8909	5.3096	1057.2996	155.3457	42	42	yes	2
+map00430	Taurine and hypotaurine metabolism	Metabolism of other amino acids	901.9538	127.1452	22.8909	5.3096	1057.2996	155.3457	42	42	yes	2
+map00552	Teichoic acid biosynthesis	Glycan biosynthesis and metabolism	790.4267	131.0482	7.8645	0.0	929.3394	138.9127	44	44	no	1
+map00480	Glutathione metabolism	Metabolism of other amino acids	754.4117	162.773	0.0	0.0	917.1847	162.773	45	41	no	1
+map00010	Glycolysis / Gluconeogenesis	Carbohydrate metabolism	532.4792	35.9741	0.0	0.0	568.4533	35.9741	46	46	yes	4
+map00260	Glycine, serine and threonine metabolism	Amino acid metabolism	532.4792	35.9741	0.0	0.0	568.4533	35.9741	46	46	yes	4
+map00680	Methane metabolism	Energy metabolism	532.4792	35.9741	0.0	0.0	568.4533	35.9741	46	46	yes	4
+map01200	Carbon metabolism	Global and overview maps	532.4792	35.9741	0.0	0.0	568.4533	35.9741	46	46	yes	4

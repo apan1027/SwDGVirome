@@ -1,0 +1,6 @@
+reference	query_id	target_id	ani_pct	query_af_pct	species	related	tier
+GWVC	vOTU0018	k141_714172_length_48514_cov_14.0000_Ji41	100.0	100.0	True	True	species
+GWVC	vOTU0374	k141_523066_length_9301_cov_454.7067_Ji64	96.52	86.22	True	True	species
+GWVC	vOTU0427	k141_276259_length_15712_cov_10.0000_Ji64	95.41	99.79	True	True	species
+GWVC	vOTU0670	k141_1785177_length_10560_cov_28.6221_S25	95.23	99.95	True	True	species
+GWVC	vOTU0843	k141_940667_length_18387_cov_496.7964_JL27	97.88	99.8	True	True	species
